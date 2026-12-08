@@ -15279,9 +15279,9 @@
       "value": null,
       "items": null,
       "fields": {
-        "inContainer": true,
-        "containerId": "b294679975b1e77d497f0b1592a7f50dd75a7c603086a97fae43a1d8b4ff1627",
-        "containerIdStatus": "found",
+        "inContainer": false,
+        "containerId": null,
+        "containerIdStatus": "not-in-mountinfo",
         "libc": "glibc"
       }
     },
@@ -15426,10 +15426,10 @@
             "pipx",
             "pip"
           ],
-          "packageManager": "pip",
-          "manualInstall": "pip install --user it2",
+          "packageManager": "pipx",
+          "manualInstall": "pipx install it2",
           "setupRecovery": {
-            "manualCommand": "pip install --user it2",
+            "manualCommand": "pipx install it2",
             "options": [
               {
                 "label": "Try again",
@@ -15447,7 +15447,7 @@
                 "description": "Skip teammate spawning for now"
               }
             ],
-            "packageManager": "pip"
+            "packageManager": "pipx"
           }
         }
       }
@@ -15485,7 +15485,8 @@
       "items": null,
       "fields": {
         "packageManagers": [
-          "npm"
+          "npm",
+          "yarn"
         ],
         "runtimes": [
           "node"
@@ -15500,8 +15501,8 @@
       "fields": {
         "bundled": true,
         "entry": null,
-        "execPath": "/tmp/si-2596414711/node",
-        "selfCommand": "/tmp/si-2596414711/node",
+        "execPath": "<runtime>/node",
+        "selfCommand": "<runtime>/node",
         "selfCommandOverridden": false
       }
     },

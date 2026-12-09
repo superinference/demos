@@ -1,7 +1,28 @@
 {
-  "generated": "2026-12-08T15:08:53Z",
+  "generated": "2026-12-09T10:35:11Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "testing-20261209-103105",
+      "title": "Write Module With Unit Tests",
+      "description": "AMI writes a small Python module plus a unittest suite in the current directory, runs the tests, and prints a compact pass/fail summary to the terminal.",
+      "date": "2026-12-09T10:31:08Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261209-103105",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.0,
+      "cast": "testing-20261209-103105/testing-20261209-103105.cast",
+      "gif": "testing-20261209-103105/testing-20261209-103105.gif",
+      "thumb": "testing-20261209-103105/testing-20261209-103105.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261209-103105/testing-20261209-103105.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261209-103105/testing-20261209-103105.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261209-103105/testing-20261209-103105.png"
+    },
     {
       "id": "integrations-20261113-181414-g5-25",
       "title": "Impeccable Button Restyle Demo",

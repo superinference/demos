@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-09T17:20:59Z",
+  "generated": "2026-12-09T18:13:58Z",
   "repo": "superinference/demos",
   "demos": [
     {
-      "id": "integrations-20261209-170755",
+      "id": "integrations-20261209-180707",
       "title": "deploy a small GPU model on RunPod from the TUI with /provision runpod, check its status, watch the agent switch onto it, and solve a task on the rented GPU",
       "description": "deploy a small GPU model on RunPod from the TUI with /provision runpod, check its status, watch the agent switch onto it, and solve a task on the rented GPU",
-      "date": "2026-12-09T17:07:55Z",
+      "date": "2026-12-09T18:07:07Z",
       "categories": [
         "Integrations"
       ],
-      "scene": "integrations-20261209-170755",
+      "scene": "integrations-20261209-180707",
       "provider": "deepseek",
       "model": "deepseek-chat",
       "cols": 100,
       "rows": 30,
-      "duration": 687.8,
-      "cast": "integrations-20261209-170755/integrations-20261209-170755.cast",
-      "gif": "integrations-20261209-170755/integrations-20261209-170755.gif",
-      "thumb": "integrations-20261209-170755/integrations-20261209-170755.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261209-170755/integrations-20261209-170755.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261209-170755/integrations-20261209-170755.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261209-170755/integrations-20261209-170755.png"
+      "duration": 337.8,
+      "cast": "integrations-20261209-180707/integrations-20261209-180707.cast",
+      "gif": "integrations-20261209-180707/integrations-20261209-180707.gif",
+      "thumb": "integrations-20261209-180707/integrations-20261209-180707.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261209-180707/integrations-20261209-180707.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261209-180707/integrations-20261209-180707.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261209-180707/integrations-20261209-180707.png"
     },
     {
       "id": "testing-20261209-103105",

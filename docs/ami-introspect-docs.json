@@ -11,6 +11,7 @@
         "exit"
       ],
       "description": "Exit the CLI",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -22,6 +23,7 @@
         "reset"
       ],
       "description": "Clear conversation history and free up context (start a fresh session)",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -30,6 +32,7 @@
       "usage": "/compact [last N | from N | up_to N] [instructions]",
       "aliases": [],
       "description": "Compact conversation (reduce context size); from/up_to N summarize around a chosen message",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -38,6 +41,7 @@
       "usage": "/provider [name]",
       "aliases": [],
       "description": "List providers or switch to a provider",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -46,12 +50,14 @@
       "usage": "/model [name]",
       "aliases": [],
       "description": "List models for current provider or switch model",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/model session [name|reset]",
           "args": "session [name|reset]",
-          "description": "Pin a session-scoped model override (distinct from the configured default; survives restart, undone by selecting a model normally); reset clears it; no arg shows the current override"
+          "description": "Pin a session-scoped model override (distinct from the configured default; survives restart, undone by selecting a model normally); reset clears it; no arg shows the current override",
+          "options": []
         }
       ]
     },
@@ -60,6 +66,7 @@
       "usage": "/cost",
       "aliases": [],
       "description": "Show cumulative token usage and cost",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -70,6 +77,7 @@
         "stats"
       ],
       "description": "Detailed usage breakdown (/stats is a Claude-compatible alias)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -78,6 +86,7 @@
       "usage": "/insights",
       "aliases": [],
       "description": "LLM coaching report on your past sessions (goals, friction, suggestions); `/insights html` writes a shareable HTML report",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -86,6 +95,7 @@
       "usage": "/year [YYYY]",
       "aliases": [],
       "description": "Year in Review — a curated annual recap of your usage (sessions, spend, top models/projects); no year = this year",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -94,6 +104,7 @@
       "usage": "/suggest",
       "aliases": [],
       "description": "Predict your likely next message from the conversation and offer it as a suggestion",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -102,6 +113,7 @@
       "usage": "/btw",
       "aliases": [],
       "description": "Ask a quick side question answered by a forked tool-less agent without interrupting the main agent",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -110,6 +122,7 @@
       "usage": "/lorem-ipsum [token_count]",
       "aliases": [],
       "description": "Generate token-budgeted filler text for long-context testing (default 10k tokens, capped at 500k) and load it into the composer",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -118,12 +131,14 @@
       "usage": "/session [verbose]",
       "aliases": [],
       "description": "Show current session info; verbose adds fork parent, created-at, pid",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/session name [text]",
           "args": "name [text]",
-          "description": "Name this live session (shown to peers in /ps); no arg shows the current name"
+          "description": "Name this live session (shown to peers in /ps); no arg shows the current name",
+          "options": []
         }
       ]
     },
@@ -132,6 +147,7 @@
       "usage": "/session-env",
       "aliases": [],
       "description": "Show the persisted session environment (venv/conda/exports) carried across bash commands",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -140,6 +156,7 @@
       "usage": "/env",
       "aliases": [],
       "description": "Set/list/unset session-scoped env vars applied to bash child processes (not the REPL)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -148,6 +165,7 @@
       "usage": "/sessions [all] [<count>]",
       "aliases": [],
       "description": "List saved sessions (all: across every project; count: show that many of the most-recent instead of the default window)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -156,6 +174,7 @@
       "usage": "/queue",
       "aliases": [],
       "description": "Show messages queued while the agent is busy",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -164,6 +183,7 @@
       "usage": "/drop <id> | log",
       "aliases": [],
       "description": "Remove a queued message (log: show the queue journal)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -172,6 +192,7 @@
       "usage": "/drain",
       "aliases": [],
       "description": "Clear all queued messages",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -182,6 +203,7 @@
         "peers"
       ],
       "description": "List live concurrent AMI CLI sessions (peers) running on this machine",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -190,6 +212,7 @@
       "usage": "/attach [id]",
       "aliases": [],
       "description": "List daemon-hosted live sessions, or cold-attach one by id (reports the in-process fallback when no daemon is running)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -200,6 +223,7 @@
         "continue"
       ],
       "description": "Resume a previous session by id, exact custom title, or free-text search term (no arg: latest)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -208,6 +232,7 @@
       "usage": "/rename [name]",
       "aliases": [],
       "description": "Rename the session (no name regenerates one from the conversation)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -216,6 +241,7 @@
       "usage": "/tag [tag]",
       "aliases": [],
       "description": "Tag the current session (searchable); no arg shows the current tag",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -224,6 +250,7 @@
       "usage": "/fork [messageId]",
       "aliases": [],
       "description": "Branch the conversation into a new session (optionally up to a message)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -232,6 +259,7 @@
       "usage": "/branch [name]",
       "aliases": [],
       "description": "Branch the current conversation into a new session (optional custom name); original stays resumable",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -240,12 +268,14 @@
       "usage": "/memory [edit [user|project]]",
       "aliases": [],
       "description": "Show loaded memories and instructions, or open a memory/instruction file in your external editor ($VISUAL/$EDITOR)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/memory open [user|project|auto]",
           "args": "open [user|project|auto]",
-          "description": "Open a memory directory (created lazily if absent) in your external editor — user/project instruction folders, or auto for the background auto-memory folder"
+          "description": "Open a memory directory (created lazily if absent) in your external editor — user/project instruction folders, or auto for the background auto-memory folder",
+          "options": []
         }
       ]
     },
@@ -254,6 +284,7 @@
       "usage": "/auto-memory [on|off]",
       "aliases": [],
       "description": "Show or toggle automatic session-memory extraction (persisted to user settings)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -262,6 +293,7 @@
       "usage": "/remember [context]",
       "aliases": [],
       "description": "Review auto-memory and propose promoting entries to AGENTS.md / AGENTS.local.md / shared memory; also flags outdated, conflicting, and duplicate entries across layers (proposals only — nothing is changed without approval)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -270,6 +302,7 @@
       "usage": "/dream [context]",
       "aliases": [],
       "description": "Run a memory-consolidation (\"dream\") pass now: reflect over recent work and session transcripts and synthesize durable, well-indexed memories (optional extra context steers the pass)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -278,6 +311,7 @@
       "usage": "/ide [open]",
       "aliases": [],
       "description": "Show the external editor AMI would launch, or open this project in it ($VISUAL/$EDITOR)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -286,6 +320,7 @@
       "usage": "/editor [<file>]",
       "aliases": [],
       "description": "Open a named file in your external editor ($VISUAL/$EDITOR); no arg shows the resolved editor",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -294,6 +329,7 @@
       "usage": "/skills",
       "aliases": [],
       "description": "List available skills",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -302,42 +338,50 @@
       "usage": "/skill <name>",
       "aliases": [],
       "description": "Show the content of a named skill",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/skill <name> --references | --reference <path>",
           "args": "<name> --references | --reference <path>",
-          "description": "List a skill's companion reference files, or load one on demand (version-matched to the installed skill)"
+          "description": "List a skill's companion reference files, or load one on demand (version-matched to the installed skill)",
+          "options": []
         },
         {
           "usage": "/skill create <name> [description]",
           "args": "create <name> [description]",
-          "description": "Scaffold a new project skill at .ami/skills/<name>/SKILL.md (guided authoring)"
+          "description": "Scaffold a new project skill at .ami/skills/<name>/SKILL.md (guided authoring)",
+          "options": []
         },
         {
           "usage": "/skill install <url>",
           "args": "install <url>",
-          "description": "Install skills from a URL catalog or GitHub repo (add --only a,b for a subset)"
+          "description": "Install skills from a URL catalog or GitHub repo (add --only a,b for a subset)",
+          "options": []
         },
         {
           "usage": "/skill list-installed",
           "args": "list-installed",
-          "description": "List URL-installed skill catalogs"
+          "description": "List URL-installed skill catalogs",
+          "options": []
         },
         {
           "usage": "/skill remove <name>",
           "args": "remove <name>",
-          "description": "Remove an installed skill"
+          "description": "Remove an installed skill",
+          "options": []
         },
         {
           "usage": "/skill improve [--preview] <name>",
           "args": "improve [--preview] <name>",
-          "description": "Write conversation-learned corrections back into a project skill (--preview shows the proposed edits for review without writing)"
+          "description": "Write conversation-learned corrections back into a project skill (--preview shows the proposed edits for review without writing)",
+          "options": []
         },
         {
           "usage": "/skill update",
           "args": "update",
-          "description": "Re-pull all installed skill catalogs"
+          "description": "Re-pull all installed skill catalogs",
+          "options": []
         }
       ]
     },
@@ -346,6 +390,7 @@
       "usage": "/skillify [description]",
       "aliases": [],
       "description": "Capture this session into a reusable SKILL.md (interactive skill authoring)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -354,6 +399,7 @@
       "usage": "/maintain-docs [context]",
       "aliases": [],
       "description": "Update project documentation in place to reflect the current state, following a terse docs philosophy (overviews/architecture/entry-points, not a changelog); optional text narrows which docs to update",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -362,6 +408,7 @@
       "usage": "/magic-docs [file]",
       "aliases": [],
       "description": "Update a markdown file marked with a first-line `# MAGIC DOC: <title>` header in place from the conversation (an optional italic line beneath the header steers how it is updated); no arg lists the Magic Docs tracked this session",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -370,6 +417,7 @@
       "usage": "/agents [<source>|show <name>|edit <name>|create [<method> [<description>]]|delete <name>]",
       "aliases": [],
       "description": "List available agents (filter by source: built-in|plugin|user|project), inspect one with its model + permission-filtered tool catalog via \"show <name>\", open a file-backed agent's definition in your $EDITOR via \"edit <name>\", start a new agent via \"create\" (method: generate|manual; \"create generate <description>\" has the model author the agent definition — add --save [--scope project|user] to write it to disk, --memory user|project|local to give it persistent memory, or --edit to save and open it in your $EDITOR), or remove a file-backed agent via \"delete <name> --yes\" (a bare delete shows a confirmation prompt first; built-in/plugin/managed agents are read-only)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -380,6 +428,7 @@
         "bashes"
       ],
       "description": "Manage background agent tasks and bash jobs (list, show, kill, stop)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -388,6 +437,7 @@
       "usage": "/output-style <name>",
       "aliases": [],
       "description": "Set response output style (default, concise, explanatory, learning, or a custom file style)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -396,6 +446,7 @@
       "usage": "/language [<language>|default]",
       "aliases": [],
       "description": "Show or set the preferred response language (e.g. Japanese, Español); no arg shows the current value, default clears to English; persists across restarts",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -404,6 +455,7 @@
       "usage": "/brief [on|off]",
       "aliases": [],
       "description": "Toggle brief-only output mode (concise responses); no arg flips it, on/off set it explicitly",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -412,6 +464,7 @@
       "usage": "/output-gate [on|off]",
       "aliases": [],
       "description": "Toggle output-gating mode: hide plain text and route all user-facing output through the user_message tool (requires AMI_OUTPUT_GATE)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -420,6 +473,7 @@
       "usage": "/undo [<id>|list]",
       "aliases": [],
       "description": "Restore the last file checkpoint, or an earlier one by id (list shows available ids; --dry-run previews without applying)",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -428,6 +482,7 @@
       "usage": "/analytics",
       "aliases": [],
       "description": "Show analytics event summary",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -436,6 +491,7 @@
       "usage": "/profile",
       "aliases": [],
       "description": "Show performance profiler summary",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -444,6 +500,7 @@
       "usage": "/superinference",
       "aliases": [],
       "description": "SuperInference status (belief, entropy, EIG, would-stop)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -454,6 +511,7 @@
         "effort"
       ],
       "description": "Toggle thinking/reasoning-effort mode (off, low, medium, high, max, auto); an explicit level is saved to user settings (survives restart), auto is session-only; /effort is a Claude-compatible alias",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -462,6 +520,7 @@
       "usage": "/vim",
       "aliases": [],
       "description": "Toggle between Vim and Normal composer editing modes",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -472,6 +531,7 @@
         "sh"
       ],
       "description": "Hand the terminal to an interactive sub-shell (no arg) or run a command through $SHELL with the live TTY (pagers, $EDITOR, interactive git); `--panel` opens a persistent tmux-backed shell that survives toggles (Alt+J to return); the TUI is restored on return",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -480,6 +540,7 @@
       "usage": "/config [set <key> <value>]",
       "aliases": [],
       "description": "Show resolved configuration, set a config key, undo the last set (/config undo), or search keys (/config search <query>)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -488,6 +549,7 @@
       "usage": "/settings [status|config|usage]",
       "aliases": [],
       "description": "Alias for /config (view config; /settings set <key> <value>); a section keyword opens that pane (status | config | usage)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -496,6 +558,7 @@
       "usage": "/sandbox [exclude <cmd>]",
       "aliases": [],
       "description": "Show bash sandbox status/exemptions, or stage an exemption",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -504,6 +567,7 @@
       "usage": "/statusline [<command> | import | off]",
       "aliases": [],
       "description": "Set a custom status-line command (its stdout renders in the band), import one from your shell PS1, show it, or clear it",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -512,6 +576,7 @@
       "usage": "/providers",
       "aliases": [],
       "description": "List supported providers, env vars, and setup",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -523,6 +588,7 @@
         "login"
       ],
       "description": "EXPERIMENTAL subscription logins (alias /login <provider>): sign in to Codex/Claude/Gemini/Antigravity/Grok subscriptions or custom providers, tune per-provider base URL, headers, user agent, betas, TLS and models, import/export sub2api bundles",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -531,6 +597,7 @@
       "usage": "/auth-status",
       "aliases": [],
       "description": "Show the live interactive cloud-auth status (running login, streamed output, last error)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -539,6 +606,7 @@
       "usage": "/update [apply] [latest|stable|<version>] [--force] | history [N]",
       "aliases": [],
       "description": "Check for a newer release and show how to install it; `apply` runs the install in-process and reports progress (pick the latest/stable channel or pin a version like 1.2.3); `--force` reinstalls the current version even when already up to date; `history [N]` lists recent releases newest-first so you can roll back with `apply <version>`",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -547,6 +615,7 @@
       "usage": "/version",
       "aliases": [],
       "description": "Print the version this running session is on (interactive + non-interactive)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -555,6 +624,7 @@
       "usage": "/architect [model|off]",
       "aliases": [],
       "description": "Set architect model for dual-model (plan + execute) mode",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -563,77 +633,92 @@
       "usage": "/frito",
       "aliases": [],
       "description": "Free-tier provider routing and cost optimization (FRITO)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/frito on",
           "args": "on",
-          "description": "Enable cost-optimized routing"
+          "description": "Enable cost-optimized routing",
+          "options": []
         },
         {
           "usage": "/frito off",
           "args": "off",
-          "description": "Disable — use configured provider only"
+          "description": "Disable — use configured provider only",
+          "options": []
         },
         {
           "usage": "/frito setup",
           "args": "setup",
-          "description": "Interactive setup wizard"
+          "description": "Interactive setup wizard",
+          "options": []
         },
         {
           "usage": "/frito add <provider>",
           "args": "add <provider>",
-          "description": "Add a provider (shows signup URL + key format)"
+          "description": "Add a provider (shows signup URL + key format)",
+          "options": []
         },
         {
           "usage": "/frito remove <provider>",
           "args": "remove <provider>",
-          "description": "Remove a provider from the pool"
+          "description": "Remove a provider from the pool",
+          "options": []
         },
         {
           "usage": "/frito status",
           "args": "status",
-          "description": "Quota + cost breakdown per provider"
+          "description": "Quota + cost breakdown per provider",
+          "options": []
         },
         {
           "usage": "/frito rotate",
           "args": "rotate",
-          "description": "Force switch to next available provider"
+          "description": "Force switch to next available provider",
+          "options": []
         },
         {
           "usage": "/frito models",
           "args": "models",
-          "description": "List all models with tier, quality, cost"
+          "description": "List all models with tier, quality, cost",
+          "options": []
         },
         {
           "usage": "/frito savings",
           "args": "savings",
-          "description": "Cumulative savings vs reference provider"
+          "description": "Cumulative savings vs reference provider",
+          "options": []
         },
         {
           "usage": "/frito quality <level>",
           "args": "quality <level>",
-          "description": "Set quality: min | balanced | max"
+          "description": "Set quality: min | balanced | max",
+          "options": []
         },
         {
           "usage": "/frito validate",
           "args": "validate",
-          "description": "Auth-check all configured API keys"
+          "description": "Auth-check all configured API keys",
+          "options": []
         },
         {
           "usage": "/frito reset",
           "args": "reset",
-          "description": "Reset savings and quota counters"
+          "description": "Reset savings and quota counters",
+          "options": []
         },
         {
           "usage": "/frito example",
           "args": "example",
-          "description": "Show example frito.json with all providers"
+          "description": "Show example frito.json with all providers",
+          "options": []
         },
         {
           "usage": "/frito schema",
           "args": "schema",
-          "description": "Show the frito.json config JSON Schema (field types + descriptions)"
+          "description": "Show the frito.json config JSON Schema (field types + descriptions)",
+          "options": []
         }
       ]
     },
@@ -642,202 +727,242 @@
       "usage": "/provision",
       "aliases": [],
       "description": "Ephemeral GPU sessions & shared agent compute (SuperInference)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/provision start <model> [gpu=] [provider=] [quant=] [policy=]",
           "args": "start <model> [gpu=] [provider=] [quant=] [policy=]",
-          "description": "Provision an ephemeral GPU session and load a model"
+          "description": "Provision an ephemeral GPU session and load a model",
+          "options": []
         },
         {
           "usage": "/provision list [state=live|all]",
           "args": "list [state=live|all]",
-          "description": "List compute sessions"
+          "description": "List compute sessions",
+          "options": []
         },
         {
           "usage": "/provision status <id>",
           "args": "status <id>",
-          "description": "Show a session snapshot"
+          "description": "Show a session snapshot",
+          "options": []
         },
         {
           "usage": "/provision info <id>",
           "args": "info <id>",
-          "description": "Detailed session info (logical + attachments)"
+          "description": "Detailed session info (logical + attachments)",
+          "options": []
         },
         {
           "usage": "/provision stop <id> [force]",
           "args": "stop <id> [force]",
-          "description": "Stop a session (graceful unless force)"
+          "description": "Stop a session (graceful unless force)",
+          "options": []
         },
         {
           "usage": "/provision restart <id>",
           "args": "restart <id>",
-          "description": "Reprovision fresh compute, then release the old"
+          "description": "Reprovision fresh compute, then release the old",
+          "options": []
         },
         {
           "usage": "/provision pause <id>",
           "args": "pause <id>",
-          "description": "Release the GPU but keep the logical session"
+          "description": "Release the GPU but keep the logical session",
+          "options": []
         },
         {
           "usage": "/provision resume <id>",
           "args": "resume <id>",
-          "description": "Reprovision a paused logical session"
+          "description": "Reprovision a paused logical session",
+          "options": []
         },
         {
           "usage": "/provision attach <id> [label=]",
           "args": "attach <id> [label=]",
-          "description": "Attach a terminal (shared compute)"
+          "description": "Attach a terminal (shared compute)",
+          "options": []
         },
         {
           "usage": "/provision detach <attachmentId>",
           "args": "detach <attachmentId>",
-          "description": "Detach a terminal"
+          "description": "Detach a terminal",
+          "options": []
         },
         {
           "usage": "/provision extend <id> by=<2h|30m>",
           "args": "extend <id> by=<2h|30m>",
-          "description": "Extend max lifetime (capped by platform)"
+          "description": "Extend max lifetime (capped by platform)",
+          "options": []
         },
         {
           "usage": "/provision heartbeat <id>",
           "args": "heartbeat <id>",
-          "description": "Send a keep-alive heartbeat"
+          "description": "Send a keep-alive heartbeat",
+          "options": []
         },
         {
           "usage": "/provision cost [logical=|compute=]",
           "args": "cost [logical=|compute=]",
-          "description": "Show cost totals and billing records"
+          "description": "Show cost totals and billing records",
+          "options": []
         },
         {
           "usage": "/provision logs [id] [limit=] [model=|provider=|gpu=]",
           "args": "logs [id] [limit=] [model=|provider=|gpu=]",
-          "description": "Infrastructure events (per-session, or system-wide filtered by model/provider/gpu)"
+          "description": "Infrastructure events (per-session, or system-wide filtered by model/provider/gpu)",
+          "options": []
         },
         {
           "usage": "/provision health <id>",
           "args": "health <id>",
-          "description": "Run health checks against a session"
+          "description": "Run health checks against a session",
+          "options": []
         },
         {
           "usage": "/provision doctor",
           "args": "doctor",
-          "description": "System-wide control-plane diagnostics"
+          "description": "System-wide control-plane diagnostics",
+          "options": []
         },
         {
           "usage": "/provision model <list | info <model> | load <model> | unload <id> | switch <id> <model>>",
           "args": "model <list | info <model> | load <model> | unload <id> | switch <id> <model>>",
-          "description": "Model registry + model operations"
+          "description": "Model registry + model operations",
+          "options": []
         },
         {
           "usage": "/provision gpu <list | info <gpu> | select <model> [gpu=] [quant=] | auto <model> [quant=]>",
           "args": "gpu <list | info <gpu> | select <model> [gpu=] [quant=] | auto <model> [quant=]>",
-          "description": "GPU registry + selection preview"
+          "description": "GPU registry + selection preview",
+          "options": []
         },
         {
           "usage": "/provision exec <id> <command>",
           "args": "exec <id> <command>",
-          "description": "Return endpoint connection details for a session"
+          "description": "Return endpoint connection details for a session",
+          "options": []
         },
         {
           "usage": "/provision reconcile",
           "args": "reconcile",
-          "description": "Run a reconciliation sweep (self-healing GC)"
+          "description": "Run a reconciliation sweep (self-healing GC)",
+          "options": []
         },
         {
           "usage": "/provision cleanup",
           "args": "cleanup",
-          "description": "Alias for reconcile"
+          "description": "Alias for reconcile",
+          "options": []
         },
         {
           "usage": "/provision recover <id>",
           "args": "recover <id>",
-          "description": "Recover a lost/failed session onto fresh compute"
+          "description": "Recover a lost/failed session onto fresh compute",
+          "options": []
         },
         {
           "usage": "/provision terminate <id>",
           "args": "terminate <id>",
-          "description": "Force-terminate a session (admin)"
+          "description": "Force-terminate a session (admin)",
+          "options": []
         },
         {
           "usage": "/provision configure [key=value ...]",
           "args": "configure [key=value ...]",
-          "description": "Update control-plane configuration"
+          "description": "Update control-plane configuration",
+          "options": []
         },
         {
           "usage": "/provision auth [provider] [key]",
           "args": "auth [provider] [key]",
-          "description": "Authenticate a compute backend (RunPod, Modal, …); stored encrypted"
+          "description": "Authenticate a compute backend (RunPod, Modal, …); stored encrypted",
+          "options": []
         },
         {
           "usage": "/provision auth all logout",
           "args": "auth all logout",
-          "description": "Forget every stored provider credential in one call"
+          "description": "Forget every stored provider credential in one call",
+          "options": []
         },
         {
           "usage": "/provision mcp <provider>",
           "args": "mcp <provider>",
-          "description": "Connect an infrastructure MCP server (runpod) to the current session"
+          "description": "Connect an infrastructure MCP server (runpod) to the current session",
+          "options": []
         },
         {
           "usage": "/provision switch <base-url> model=<model> [key=] [provider=]",
           "args": "switch <base-url> model=<model> [key=] [provider=]",
-          "description": "Switch inference endpoint to a provisioned URL (pod or serverless)"
+          "description": "Switch inference endpoint to a provisioned URL (pod or serverless)",
+          "options": []
         },
         {
           "usage": "/provision release",
           "args": "release",
-          "description": "Release all tracked provisioned resources (pods, endpoints)"
+          "description": "Release all tracked provisioned resources (pods, endpoints)",
+          "options": []
         },
         {
           "usage": "/provision runpod start <model> [gpu=] [context=]",
           "args": "runpod start <model> [gpu=] [context=]",
-          "description": "Deploy a model on RunPod (auto GPU, vLLM, wait, switch — fully deterministic)"
+          "description": "Deploy a model on RunPod (auto GPU, vLLM, wait, switch — fully deterministic)",
+          "options": []
         },
         {
           "usage": "/provision runpod list",
           "args": "runpod list",
-          "description": "List running RunPod pods"
+          "description": "List running RunPod pods",
+          "options": []
         },
         {
           "usage": "/provision runpod switch <pod-id>",
           "args": "runpod switch <pod-id>",
-          "description": "Switch inference to a running RunPod pod"
+          "description": "Switch inference to a running RunPod pod",
+          "options": []
         },
         {
           "usage": "/provision runpod stop <pod-id>",
           "args": "runpod stop <pod-id>",
-          "description": "Terminate a RunPod pod"
+          "description": "Terminate a RunPod pod",
+          "options": []
         },
         {
           "usage": "/provision runpod status <pod-id>",
           "args": "runpod status <pod-id>",
-          "description": "Pod status and model readiness"
+          "description": "Pod status and model readiness",
+          "options": []
         },
         {
           "usage": "/provision runpod gpus",
           "args": "runpod gpus",
-          "description": "List available GPUs with pricing and auto-selection tiers"
+          "description": "List available GPUs with pricing and auto-selection tiers",
+          "options": []
         },
         {
           "usage": "/provision runpod share <pod-id>",
           "args": "runpod share <pod-id>",
-          "description": "Generate a share token for teammates to join this pod"
+          "description": "Generate a share token for teammates to join this pod",
+          "options": []
         },
         {
           "usage": "/provision runpod join <share-token>",
           "args": "runpod join <share-token>",
-          "description": "Connect to a shared pod using a token"
+          "description": "Connect to a shared pod using a token",
+          "options": []
         },
         {
           "usage": "/provision runpod sessions",
           "args": "runpod sessions",
-          "description": "List active RunPod sessions (owned and joined)"
+          "description": "List active RunPod sessions (owned and joined)",
+          "options": []
         },
         {
           "usage": "/provision runpod leave <pod-id>",
           "args": "runpod leave <pod-id>",
-          "description": "Disconnect from a shared pod"
+          "description": "Disconnect from a shared pod",
+          "options": []
         }
       ]
     },
@@ -846,6 +971,7 @@
       "usage": "/diff [branch|base|turn]",
       "aliases": [],
       "description": "Show git diff (uncommitted changes, or diff against a branch); /diff base shows a PR-like diff of all changes since the default branch diverged (incl. working tree; base ref overridable via AMI_BASE_REF); /diff turn shows per-turn diffs of what the agent changed each turn",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -854,6 +980,7 @@
       "usage": "/diff-review [ref]",
       "aliases": [],
       "description": "Open an interactive per-line diff review: navigate the working-tree diff (or vs a ref), attach notes to lines, then batch them as instructions to a chosen fleet agent",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -862,6 +989,7 @@
       "usage": "/fleet",
       "aliases": [],
       "description": "Open the navigable attention-bucketed fleet overlay: browse AMI instances + subagents grouped by whether they need you, with scope switching, 1-9 jump, next-needs-you, and an MRU jump palette",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -870,6 +998,7 @@
       "usage": "/commit",
       "aliases": [],
       "description": "Create a commit (no message → draft one from the diff)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -880,6 +1009,7 @@
         "pr"
       ],
       "description": "Commit, push, and open or update a pull request",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -888,6 +1018,7 @@
       "usage": "/copy [N] [--file]",
       "aliases": [],
       "description": "Copy the Nth-newest assistant reply (default: latest), reporting char + line counts; --file also writes it to .ami/copy/ (a single code block as copy<ext>, else response.md). /copy --list [N] lists the reply's code blocks with descriptions; /copy --block M [N] [--file] copies just the Mth code block; /copy --always persists the copyFullResponse preference (skip the picker from now on; revert via /config); /copy --cancel cleanly aborts the picker (copies nothing)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -896,6 +1027,7 @@
       "usage": "/review [target|prs] [--effort <level>] [--fix] [--comment]",
       "aliases": [],
       "description": "Review changes via the code-review skill (no target reviews the working-tree diff); /review prs (or --list) lists open pull requests to pick one; /review <number> reviews a PR",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -904,6 +1036,7 @@
       "usage": "/security-review",
       "aliases": [],
       "description": "Security-only review of the pending branch changes (high-confidence, exploitable vulns)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -912,6 +1045,7 @@
       "usage": "/pr-comments [focus]",
       "aliases": [],
       "description": "Fetch and format the current GitHub PR comments (issue + review threads, diff context)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -920,6 +1054,7 @@
       "usage": "/export [json|png|svg|clipboard|clipboard png|stdout|preview|path] [verbose] [cols=N] [chunk=N]",
       "aliases": [],
       "description": "Export conversation to markdown, JSON, a PNG image, an SVG image, copy it to the clipboard (text, or as a PNG image with `clipboard png`), or dump it to the terminal scrollback with `stdout`; `/export preview [json|png|svg]` shows the default filename + save directory without writing; add `verbose` (alias `full`) for full message bodies, `cols=N` to word-wrap to N columns, `chunk=N` to set the streaming batch size; for PNG/image exports add render knobs `scale=N`, `pad=N` (or `padx=`/`pady=`), `radius=N`, `bg=#rrggbb`, `fg=#rrggbb`",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -928,6 +1063,7 @@
       "usage": "/hooks [refresh]",
       "aliases": [],
       "description": "Show registered hooks; `/hooks refresh` re-reads the hook config from disk mid-session",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -936,6 +1072,7 @@
       "usage": "/plan [show|open|edit|<description>]",
       "aliases": [],
       "description": "Toggle plan mode; show the current plan, open or edit it in $EDITOR, or seed a goal",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -944,6 +1081,7 @@
       "usage": "/context",
       "aliases": [],
       "description": "Show context window usage",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -954,6 +1092,7 @@
         "inbox"
       ],
       "description": "Inspect pending inter-agent/peer messages waiting in this session's mailbox (count, revision, previews)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -962,6 +1101,7 @@
       "usage": "/swarm-permissions [list|cleanup|approve|reject|status|request]",
       "aliases": [],
       "description": "Durable cross-process swarm permission console: list pending requests (oldest first), approve/reject them, check status, park a request, or sweep old resolutions",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -970,6 +1110,7 @@
       "usage": "/files",
       "aliases": [],
       "description": "List files currently read into context",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -978,6 +1119,7 @@
       "usage": "/worktrees [reap]",
       "aliases": [],
       "description": "List .ami/worktrees with disk usage and the reaping plan (merged/stale → delete, uncommitted/local-file protected); `reap` deletes the reapable ones",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -986,6 +1128,7 @@
       "usage": "/cli-tools",
       "aliases": [],
       "description": "List the command-line tools (git, aws, npm, …) this session has invoked via bash",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -996,6 +1139,7 @@
         "todo"
       ],
       "description": "Show the current session task list (read-only; the user-facing view of the model's todo list)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1004,6 +1148,7 @@
       "usage": "/fast [on|off]",
       "aliases": [],
       "description": "Toggle fast mode (reduce thinking); on forces fast, off restores deliberate thinking",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1012,6 +1157,7 @@
       "usage": "/doctor [prompt-audit|connectivity|sessions]",
       "aliases": [],
       "description": "Run diagnostic checks (prompt-audit: audit CLAUDE.md for outdated patterns; connectivity: live provider-reachability probe; sessions: scan local AMI processes for hang/stuck symptoms)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1020,6 +1166,7 @@
       "usage": "/keybindings",
       "aliases": [],
       "description": "Show keyboard shortcuts",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1028,6 +1175,7 @@
       "usage": "/terminal-setup",
       "aliases": [],
       "description": "Check Shift+Enter / multiline key support for your terminal; `apply` rewrites macOS Terminal.app to enable it",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1036,6 +1184,7 @@
       "usage": "/notify [channel]",
       "aliases": [],
       "description": "Inspect or switch the turn-completion notification channel (auto, dbus, iterm2, iterm2_with_bell, kitty, ghostty, terminal_bell, off); no arg shows the current channel + options",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1044,6 +1193,7 @@
       "usage": "/theme [name|preview <name>|save|cancel]",
       "aliases": [],
       "description": "Set, or live-preview then save/cancel, the terminal theme",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1052,6 +1202,7 @@
       "usage": "/syntax [on|off|toggle]",
       "aliases": [],
       "description": "Toggle syntax highlighting of code blocks & diffs; no arg shows current state",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1060,6 +1211,7 @@
       "usage": "/color [name]",
       "aliases": [],
       "description": "Set the session accent color; no arg shows the current color and options",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1068,6 +1220,7 @@
       "usage": "/buddy [pet]",
       "aliases": [],
       "description": "Interact with the session companion; no arg shows who is around, \"pet\" pets them (requires SUPERINFERENCE_COMPANION_NAME/SPECIES)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1076,6 +1229,7 @@
       "usage": "/add-dir [path] [--remember]",
       "aliases": [],
       "description": "Add directory to search context (--remember persists it across sessions)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1084,6 +1238,7 @@
       "usage": "/remove-dir <path> [--yes]",
       "aliases": [],
       "description": "Revoke a directory previously added with /add-dir (narrow the workspace); shows a confirm-required preview first, --yes applies the revocation",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1092,97 +1247,116 @@
       "usage": "/mcp",
       "aliases": [],
       "description": "Manage MCP server connections",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/mcp approve <name>",
           "args": "approve <name>",
-          "description": "Approve a pending project-tier MCP server"
+          "description": "Approve a pending project-tier MCP server",
+          "options": []
         },
         {
           "usage": "/mcp approve all [--future]",
           "args": "approve all [--future]",
-          "description": "Approve every pending project-tier MCP server at once (--future also auto-approves future project servers this session)"
+          "description": "Approve every pending project-tier MCP server at once (--future also auto-approves future project servers this session)",
+          "options": []
         },
         {
           "usage": "/mcp reject [<name>|all]",
           "args": "reject [<name>|all]",
-          "description": "Reject a pending project-tier MCP server (or all) so it is torn down and not re-prompted"
+          "description": "Reject a pending project-tier MCP server (or all) so it is torn down and not re-prompted",
+          "options": []
         },
         {
           "usage": "/mcp add <name> <command|url>",
           "args": "add <name> <command|url>",
-          "description": "Add an MCP server (--transport stdio|sse|http, -e K=V env, --header K:V, -s local|project|user scope; --client-secret-env NAME / --client-secret-keychain ACCOUNT stores a remote server auth secret as a ${secret:...} reference — never in argv or the plaintext config — optionally with --auth-header/--auth-scheme; a .mcpb/.dxt bundle path/URL is extracted and its MCP server generated, --config K=V supplies the bundle's user_config)"
+          "description": "Add an MCP server (--transport stdio|sse|http, -e K=V env, --header K:V, -s local|project|user scope; --client-secret-env NAME / --client-secret-keychain ACCOUNT stores a remote server auth secret as a ${secret:...} reference — never in argv or the plaintext config — optionally with --auth-header/--auth-scheme; a .mcpb/.dxt bundle path/URL is extracted and its MCP server generated, --config K=V supplies the bundle's user_config)",
+          "options": []
         },
         {
           "usage": "/mcp add-json <name> <json>",
           "args": "add-json <name> <json>",
-          "description": "Add an MCP server from a full JSON config (transport/url/env/headers/oauth)"
+          "description": "Add an MCP server from a full JSON config (transport/url/env/headers/oauth)",
+          "options": []
         },
         {
           "usage": "/mcp import <file>",
           "args": "import <file>",
-          "description": "Bulk-import MCP servers from an external config file ({ mcpServers: {…} } or a bare map): bare lists them with collision flags, --all or explicit names import them (-s scope), auto-renaming any name clash to name_1/name_2"
+          "description": "Bulk-import MCP servers from an external config file ({ mcpServers: {…} } or a bare map): bare lists them with collision flags, --all or explicit names import them (-s scope), auto-renaming any name clash to name_1/name_2",
+          "options": []
         },
         {
           "usage": "/mcp remove <name>",
           "args": "remove <name>",
-          "description": "Remove an MCP server (-s local|project|user scope)"
+          "description": "Remove an MCP server (-s local|project|user scope)",
+          "options": []
         },
         {
           "usage": "/mcp get <name>",
           "args": "get <name>",
-          "description": "Show one MCP server's scope, transport, endpoint, and env/header names (secrets redacted)"
+          "description": "Show one MCP server's scope, transport, endpoint, and env/header names (secrets redacted)",
+          "options": []
         },
         {
           "usage": "/mcp show <name>",
           "args": "show <name>",
-          "description": "Show one MCP server's live connection + auth/login status with an actionable authenticate hint"
+          "description": "Show one MCP server's live connection + auth/login status with an actionable authenticate hint",
+          "options": []
         },
         {
           "usage": "/mcp enable|disable [<name>|all]",
           "args": "enable|disable [<name>|all]",
-          "description": "Toggle a configured MCP server on/off without removing it (-s project|user scope; a kill-switch for a misbehaving server)"
+          "description": "Toggle a configured MCP server on/off without removing it (-s project|user scope; a kill-switch for a misbehaving server)",
+          "options": []
         },
         {
           "usage": "/mcp reconnect <name>",
           "args": "reconnect <name>",
-          "description": "Force a single MCP server to reconnect in the live session"
+          "description": "Force a single MCP server to reconnect in the live session",
+          "options": []
         },
         {
           "usage": "/mcp stop <name>",
           "args": "stop <name>",
-          "description": "Tear down a live MCP server connection without removing it (keeps the config)"
+          "description": "Tear down a live MCP server connection without removing it (keeps the config)",
+          "options": []
         },
         {
           "usage": "/mcp restart <name>",
           "args": "restart <name>",
-          "description": "Stop then re-establish a live MCP server connection"
+          "description": "Stop then re-establish a live MCP server connection",
+          "options": []
         },
         {
           "usage": "/mcp start <name>",
           "args": "start <name>",
-          "description": "Connect a stopped or lazy-connect MCP server in the live session"
+          "description": "Connect a stopped or lazy-connect MCP server in the live session",
+          "options": []
         },
         {
           "usage": "/mcp tools <name>",
           "args": "tools <name>",
-          "description": "List one MCP server's tools (per-server scoping) with their safety badges"
+          "description": "List one MCP server's tools (per-server scoping) with their safety badges",
+          "options": []
         },
         {
           "usage": "/mcp tool <name> <tool>",
           "args": "tool <name> <tool>",
-          "description": "Show one MCP tool's description + input-parameter schema"
+          "description": "Show one MCP tool's description + input-parameter schema",
+          "options": []
         },
         {
           "usage": "/mcp auth <name>",
           "args": "auth <name>",
-          "description": "Pre-authenticate a lazy-connect OAuth (http/sse) MCP server ahead of first use, without connecting it (no-op with a re-login hint when already logged in; add --force to re-login anyway)"
+          "description": "Pre-authenticate a lazy-connect OAuth (http/sse) MCP server ahead of first use, without connecting it (no-op with a re-login hint when already logged in; add --force to re-login anyway)",
+          "options": []
         },
         {
           "usage": "/mcp logout <name>",
           "args": "logout <name>",
-          "description": "Clear a server's stored OAuth login (best-effort server-side revoke + purge the cached token) without forgetting the server, so the next use re-runs the consent flow"
+          "description": "Clear a server's stored OAuth login (best-effort server-side revoke + purge the cached token) without forgetting the server, so the next use re-runs the consent flow",
+          "options": []
         }
       ]
     },
@@ -1191,6 +1365,7 @@
       "usage": "/background",
       "aliases": [],
       "description": "Send session to background (optional label: /background <name>)",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -1199,6 +1374,7 @@
       "usage": "/foreground [id]",
       "aliases": [],
       "description": "Resume the backgrounded session, or foreground a specific background task by id (/foreground <id>)",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -1207,6 +1383,7 @@
       "usage": "/flows",
       "aliases": [],
       "description": "Monitor, stop, and save background workflow runs (/flows · /flows <id> · /flows stop <id> · /flows save <runId> <name>)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1215,6 +1392,7 @@
       "usage": "/mode [ask|edit|agent]",
       "aliases": [],
       "description": "Show or switch chat mode",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1223,6 +1401,7 @@
       "usage": "/search [--here] [--recent] [--debug] <query>",
       "aliases": [],
       "description": "Full-text search across sessions (--here searches only the current conversation; --recent orders newest-first; --debug shows the pipeline trace)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1231,6 +1410,7 @@
       "usage": "/index",
       "aliases": [],
       "description": "Rebuild the workspace symbol index",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1239,6 +1419,7 @@
       "usage": "/symbols <query>",
       "aliases": [],
       "description": "Search symbols in the workspace index",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1247,6 +1428,7 @@
       "usage": "/findfile <query>",
       "aliases": [],
       "description": "Fuzzy-search workspace file paths (nucleo/fzf-v2 ranking)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1255,6 +1437,7 @@
       "usage": "/serve [port]",
       "aliases": [],
       "description": "Start HTTP API server (default port 4096; flags: --host, --auth-token, --unix, --idle-timeout, --request-timeout, --max-sessions, --workspace, --name, --insecure, --qr, --qr-large)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1263,6 +1446,7 @@
       "usage": "/skillbook",
       "aliases": [],
       "description": "Manage learned strategies (list, add, search, tag, remove)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1271,6 +1455,7 @@
       "usage": "/recap [llm]",
       "aliases": [],
       "description": "Summarize current conversation state (add llm for an AI \"while you were away\" recap)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1279,6 +1464,7 @@
       "usage": "/summary",
       "aliases": [],
       "description": "Force an on-demand session-memory extraction now (writes the notes file and reports where it lives)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1289,6 +1475,7 @@
         "checkpoint"
       ],
       "description": "Restore the conversation (and, with code|both, the code) to an earlier point; with no argument, opens an interactive picker of your past turns to rewind to; --dry-run previews the dropped turns + file churn (changed files, +insertions/-deletions) without changing anything",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -1297,6 +1484,7 @@
       "usage": "/loop [interval] <prompt>",
       "aliases": [],
       "description": "Create, list, or stop recurring tasks (interval defaults to 10m)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1305,6 +1493,7 @@
       "usage": "/goal [text]",
       "aliases": [],
       "description": "Set or view the session goal",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1313,6 +1502,7 @@
       "usage": "/status [connectivity]",
       "aliases": [],
       "description": "Session dashboard (model, context, cost, goal); connectivity adds a live API-reachability probe",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1323,6 +1513,7 @@
         "allowed-tools"
       ],
       "description": "Show/modify permission mode, rules, shadowed-rule and recent-denial review; set the mode (add --save to make it your persistent default — user-global, or project-scoped with --save project; \"default --save\" drops the saved default); allow/deny/ask-before/remove a rule (ask TIGHTENS by forcing a prompt; optionally persist it to a settings tier with --save); filter the (alphabetically sorted) rule list by a case-insensitive substring; approve denied commands by number (add allow rule, no re-run) or retry them (allow + re-attempt, all or by number); dump the default/effective classifier patterns, list rule save destinations, or get an LLM critique of your rules (optionally against a chosen --model)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1331,6 +1522,7 @@
       "usage": "/yolo [on|off]",
       "aliases": [],
       "description": "Shorthand for auto-allow permissions: on switches to auto-allow, off returns to ask; with no argument shows the current state",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1339,6 +1531,7 @@
       "usage": "/safe-mode [audit|scan]",
       "aliases": [],
       "description": "Show safe mode status and blocked project-local resources; audit enumerates the concrete dangerous settings this workspace declares, per source file; scan does a project-settings trust pre-flight (per-source escalation vectors + trust indicators)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1347,6 +1540,7 @@
       "usage": "/debug [issue|on]",
       "aliases": [],
       "description": "Diagnose the current session: tail the session log, show recent errors + settings paths, and guide a fix (`/debug on` enables debug logging mid-session)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1355,6 +1549,7 @@
       "usage": "/privacy",
       "aliases": [],
       "description": "Show the current privacy posture (telemetry/nonessential-traffic opt-out) and which env var to unset to re-enable",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1365,6 +1560,7 @@
         "signout"
       ],
       "description": "Sign out: securely wipe ALL stored credentials (keychain / credentials file) and invalidate the auth caches",
+      "options": [],
       "supportsNonInteractive": false,
       "subcommands": []
     },
@@ -1373,6 +1569,7 @@
       "usage": "/admission",
       "aliases": [],
       "description": "Show tool/MCP/skill/hook admission log (register/connect/load decisions)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1381,6 +1578,7 @@
       "usage": "/attention-log [clear]",
       "aliases": [],
       "description": "Show the finish-drop breadcrumb log (why an agent turn-completion ping was dropped), by cause; clear empties it",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1389,6 +1587,7 @@
       "usage": "/recover [rollback <path> | repair <section>...]",
       "aliases": [],
       "description": "List retained state recovery points (export revisions + rotated backups), roll the session/project state back to a named one (current state is quarantined first), or repair named corrupt top-level state sections in place",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1400,82 +1599,98 @@
         "plugins"
       ],
       "description": "Manage plugins and marketplaces (aliases: /plugins, /marketplace)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
         {
           "usage": "/plugin marketplace add <source>",
           "args": "marketplace add <source>",
-          "description": "Add a plugin marketplace (GitHub owner/repo, URL, or local path)"
+          "description": "Add a plugin marketplace (GitHub owner/repo, URL, or local path)",
+          "options": []
         },
         {
           "usage": "/plugin marketplace list",
           "args": "marketplace list",
-          "description": "List registered marketplaces and the plugins they offer"
+          "description": "List registered marketplaces and the plugins they offer",
+          "options": []
         },
         {
           "usage": "/plugin marketplace remove <name>",
           "args": "marketplace remove <name>",
-          "description": "Remove a registered marketplace"
+          "description": "Remove a registered marketplace",
+          "options": []
         },
         {
           "usage": "/plugin marketplace update [name]",
           "args": "marketplace update [name]",
-          "description": "Refresh a registered marketplace (no name → refresh all)"
+          "description": "Refresh a registered marketplace (no name → refresh all)",
+          "options": []
         },
         {
           "usage": "/plugin install <source> [--scope user|project|local]",
           "args": "install <source> [--scope user|project|local]",
-          "description": "Install a plugin by marketplace name, or directly from GitHub (owner/repo)/URL (default scope: user)"
+          "description": "Install a plugin by marketplace name, or directly from GitHub (owner/repo)/URL (default scope: user)",
+          "options": []
         },
         {
           "usage": "/plugin discover",
           "args": "discover",
-          "description": "List every plugin across all added marketplaces (popularity-ordered)"
+          "description": "List every plugin across all added marketplaces (popularity-ordered)",
+          "options": []
         },
         {
           "usage": "/plugin reconcile",
           "args": "reconcile",
-          "description": "Cross-check installed plugins against their marketplaces; auto-remove delisted ones (supply-chain)"
+          "description": "Cross-check installed plugins against their marketplaces; auto-remove delisted ones (supply-chain)",
+          "options": []
         },
         {
           "usage": "/plugin list",
           "args": "list",
-          "description": "List installed plugins with their skills and commands"
+          "description": "List installed plugins with their skills and commands",
+          "options": []
         },
         {
           "usage": "/plugin disable <name> [--scope user|project|local]",
           "args": "disable <name> [--scope user|project|local]",
-          "description": "Disable an installed plugin (keep it installed, suppress its skills/agents)"
+          "description": "Disable an installed plugin (keep it installed, suppress its skills/agents)",
+          "options": []
         },
         {
           "usage": "/plugin enable <name> [--scope user|project|local]",
           "args": "enable <name> [--scope user|project|local]",
-          "description": "Re-enable a previously disabled plugin"
+          "description": "Re-enable a previously disabled plugin",
+          "options": []
         },
         {
           "usage": "/plugin remove <name> [--scope user|project|local]",
           "args": "remove <name> [--scope user|project|local]",
-          "description": "Remove an installed plugin (searches all scopes by default)"
+          "description": "Remove an installed plugin (searches all scopes by default)",
+          "options": []
         },
         {
           "usage": "/plugin update [name] [--scope user|project|local|managed]",
           "args": "update [name] [--scope user|project|local|managed]",
-          "description": "Re-pull a git-sourced plugin (no name → update ALL installed plugins, isolating per-plugin failures; skips up-to-date ones)"
+          "description": "Re-pull a git-sourced plugin (no name → update ALL installed plugins, isolating per-plugin failures; skips up-to-date ones)",
+          "options": []
         },
         {
           "usage": "/plugin configure <name> [key=value …] [--reconfigure|--skip]",
           "args": "configure <name> [key=value …] [--reconfigure|--skip]",
-          "description": "Configure an installed plugin's options (no key=value → show the schema + current values; sensitive values are never echoed back)"
+          "description": "Configure an installed plugin's options (no key=value → show the schema + current values; sensitive values are never echoed back)",
+          "options": []
         },
         {
           "usage": "/plugin validate <path>",
           "args": "validate <path>",
-          "description": "Validate a plugin.json / marketplace.json manifest (structured errors + warnings)"
+          "description": "Validate a plugin.json / marketplace.json manifest (structured errors + warnings)",
+          "options": []
         },
         {
           "usage": "/plugin doctor",
           "args": "doctor",
-          "description": "Diagnose plugin/marketplace load failures with remediation (alias: /plugin errors)"
+          "description": "Diagnose plugin/marketplace load failures with remediation (alias: /plugin errors)",
+          "options": []
         }
       ]
     },
@@ -1484,6 +1699,7 @@
       "usage": "/reload-plugins",
       "aliases": [],
       "description": "Re-run plugin/skill discovery (reload installed skills and agents)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1492,6 +1708,7 @@
       "usage": "/init [--dry-run|--merge] [--with skills|hooks|both]",
       "aliases": [],
       "description": "Generate an AGENTS.md project scaffold (--dry-run previews; --merge adds missing sections to an existing file); --with also scaffolds a starter project skill (.ami/skills/) and/or a hooks skeleton (.ami/settings.json)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1500,6 +1717,7 @@
       "usage": "/init-verifiers",
       "aliases": [],
       "description": "Detect app type(s) and plan verifier skills (Playwright/CLI/API) with per-type allowed tools",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1510,6 +1728,7 @@
         "feedback"
       ],
       "description": "Draft a pre-filled GitHub bug report / feedback issue (secrets redacted, environment attached) (alias: /feedback)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1518,6 +1737,7 @@
       "usage": "/environment",
       "aliases": [],
       "description": "Show a platform/terminal/version + git-state report (branch, short commit, remote, sync, local changes) — the same snapshot /bug attaches",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1526,6 +1746,7 @@
       "usage": "/release-notes [since <version>]",
       "aliases": [],
       "description": "Show versioned changelog bullets for the latest release (\"what's new\"); `since <version>` limits the history to versions newer than the one given",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1534,6 +1755,7 @@
       "usage": "/setting-sources",
       "aliases": [],
       "description": "List the config sources (managed/user/project) that are active and where they load from",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1542,6 +1764,7 @@
       "usage": "/heapdump [N]",
       "aliases": [],
       "description": "Write a V8 heap snapshot + memory diagnostics to disk for memory-leak diagnosis",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     },
@@ -1550,6 +1773,7 @@
       "usage": "/help [filter]",
       "aliases": [],
       "description": "Show this help message (optionally filtered)",
+      "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
     }
@@ -1566,97 +1790,116 @@
           "usage": "/mcp",
           "aliases": [],
           "description": "Manage MCP server connections",
+          "options": [],
           "supportsNonInteractive": true,
           "subcommands": [
             {
               "usage": "/mcp approve <name>",
               "args": "approve <name>",
-              "description": "Approve a pending project-tier MCP server"
+              "description": "Approve a pending project-tier MCP server",
+              "options": []
             },
             {
               "usage": "/mcp approve all [--future]",
               "args": "approve all [--future]",
-              "description": "Approve every pending project-tier MCP server at once (--future also auto-approves future project servers this session)"
+              "description": "Approve every pending project-tier MCP server at once (--future also auto-approves future project servers this session)",
+              "options": []
             },
             {
               "usage": "/mcp reject [<name>|all]",
               "args": "reject [<name>|all]",
-              "description": "Reject a pending project-tier MCP server (or all) so it is torn down and not re-prompted"
+              "description": "Reject a pending project-tier MCP server (or all) so it is torn down and not re-prompted",
+              "options": []
             },
             {
               "usage": "/mcp add <name> <command|url>",
               "args": "add <name> <command|url>",
-              "description": "Add an MCP server (--transport stdio|sse|http, -e K=V env, --header K:V, -s local|project|user scope; --client-secret-env NAME / --client-secret-keychain ACCOUNT stores a remote server auth secret as a ${secret:...} reference — never in argv or the plaintext config — optionally with --auth-header/--auth-scheme; a .mcpb/.dxt bundle path/URL is extracted and its MCP server generated, --config K=V supplies the bundle's user_config)"
+              "description": "Add an MCP server (--transport stdio|sse|http, -e K=V env, --header K:V, -s local|project|user scope; --client-secret-env NAME / --client-secret-keychain ACCOUNT stores a remote server auth secret as a ${secret:...} reference — never in argv or the plaintext config — optionally with --auth-header/--auth-scheme; a .mcpb/.dxt bundle path/URL is extracted and its MCP server generated, --config K=V supplies the bundle's user_config)",
+              "options": []
             },
             {
               "usage": "/mcp add-json <name> <json>",
               "args": "add-json <name> <json>",
-              "description": "Add an MCP server from a full JSON config (transport/url/env/headers/oauth)"
+              "description": "Add an MCP server from a full JSON config (transport/url/env/headers/oauth)",
+              "options": []
             },
             {
               "usage": "/mcp import <file>",
               "args": "import <file>",
-              "description": "Bulk-import MCP servers from an external config file ({ mcpServers: {…} } or a bare map): bare lists them with collision flags, --all or explicit names import them (-s scope), auto-renaming any name clash to name_1/name_2"
+              "description": "Bulk-import MCP servers from an external config file ({ mcpServers: {…} } or a bare map): bare lists them with collision flags, --all or explicit names import them (-s scope), auto-renaming any name clash to name_1/name_2",
+              "options": []
             },
             {
               "usage": "/mcp remove <name>",
               "args": "remove <name>",
-              "description": "Remove an MCP server (-s local|project|user scope)"
+              "description": "Remove an MCP server (-s local|project|user scope)",
+              "options": []
             },
             {
               "usage": "/mcp get <name>",
               "args": "get <name>",
-              "description": "Show one MCP server's scope, transport, endpoint, and env/header names (secrets redacted)"
+              "description": "Show one MCP server's scope, transport, endpoint, and env/header names (secrets redacted)",
+              "options": []
             },
             {
               "usage": "/mcp show <name>",
               "args": "show <name>",
-              "description": "Show one MCP server's live connection + auth/login status with an actionable authenticate hint"
+              "description": "Show one MCP server's live connection + auth/login status with an actionable authenticate hint",
+              "options": []
             },
             {
               "usage": "/mcp enable|disable [<name>|all]",
               "args": "enable|disable [<name>|all]",
-              "description": "Toggle a configured MCP server on/off without removing it (-s project|user scope; a kill-switch for a misbehaving server)"
+              "description": "Toggle a configured MCP server on/off without removing it (-s project|user scope; a kill-switch for a misbehaving server)",
+              "options": []
             },
             {
               "usage": "/mcp reconnect <name>",
               "args": "reconnect <name>",
-              "description": "Force a single MCP server to reconnect in the live session"
+              "description": "Force a single MCP server to reconnect in the live session",
+              "options": []
             },
             {
               "usage": "/mcp stop <name>",
               "args": "stop <name>",
-              "description": "Tear down a live MCP server connection without removing it (keeps the config)"
+              "description": "Tear down a live MCP server connection without removing it (keeps the config)",
+              "options": []
             },
             {
               "usage": "/mcp restart <name>",
               "args": "restart <name>",
-              "description": "Stop then re-establish a live MCP server connection"
+              "description": "Stop then re-establish a live MCP server connection",
+              "options": []
             },
             {
               "usage": "/mcp start <name>",
               "args": "start <name>",
-              "description": "Connect a stopped or lazy-connect MCP server in the live session"
+              "description": "Connect a stopped or lazy-connect MCP server in the live session",
+              "options": []
             },
             {
               "usage": "/mcp tools <name>",
               "args": "tools <name>",
-              "description": "List one MCP server's tools (per-server scoping) with their safety badges"
+              "description": "List one MCP server's tools (per-server scoping) with their safety badges",
+              "options": []
             },
             {
               "usage": "/mcp tool <name> <tool>",
               "args": "tool <name> <tool>",
-              "description": "Show one MCP tool's description + input-parameter schema"
+              "description": "Show one MCP tool's description + input-parameter schema",
+              "options": []
             },
             {
               "usage": "/mcp auth <name>",
               "args": "auth <name>",
-              "description": "Pre-authenticate a lazy-connect OAuth (http/sse) MCP server ahead of first use, without connecting it (no-op with a re-login hint when already logged in; add --force to re-login anyway)"
+              "description": "Pre-authenticate a lazy-connect OAuth (http/sse) MCP server ahead of first use, without connecting it (no-op with a re-login hint when already logged in; add --force to re-login anyway)",
+              "options": []
             },
             {
               "usage": "/mcp logout <name>",
               "args": "logout <name>",
-              "description": "Clear a server's stored OAuth login (best-effort server-side revoke + purge the cached token) without forgetting the server, so the next use re-runs the consent flow"
+              "description": "Clear a server's stored OAuth login (best-effort server-side revoke + purge the cached token) without forgetting the server, so the next use re-runs the consent flow",
+              "options": []
             }
           ]
         }
@@ -1688,202 +1931,242 @@
           "usage": "/provision",
           "aliases": [],
           "description": "Ephemeral GPU sessions & shared agent compute (SuperInference)",
+          "options": [],
           "supportsNonInteractive": true,
           "subcommands": [
             {
               "usage": "/provision start <model> [gpu=] [provider=] [quant=] [policy=]",
               "args": "start <model> [gpu=] [provider=] [quant=] [policy=]",
-              "description": "Provision an ephemeral GPU session and load a model"
+              "description": "Provision an ephemeral GPU session and load a model",
+              "options": []
             },
             {
               "usage": "/provision list [state=live|all]",
               "args": "list [state=live|all]",
-              "description": "List compute sessions"
+              "description": "List compute sessions",
+              "options": []
             },
             {
               "usage": "/provision status <id>",
               "args": "status <id>",
-              "description": "Show a session snapshot"
+              "description": "Show a session snapshot",
+              "options": []
             },
             {
               "usage": "/provision info <id>",
               "args": "info <id>",
-              "description": "Detailed session info (logical + attachments)"
+              "description": "Detailed session info (logical + attachments)",
+              "options": []
             },
             {
               "usage": "/provision stop <id> [force]",
               "args": "stop <id> [force]",
-              "description": "Stop a session (graceful unless force)"
+              "description": "Stop a session (graceful unless force)",
+              "options": []
             },
             {
               "usage": "/provision restart <id>",
               "args": "restart <id>",
-              "description": "Reprovision fresh compute, then release the old"
+              "description": "Reprovision fresh compute, then release the old",
+              "options": []
             },
             {
               "usage": "/provision pause <id>",
               "args": "pause <id>",
-              "description": "Release the GPU but keep the logical session"
+              "description": "Release the GPU but keep the logical session",
+              "options": []
             },
             {
               "usage": "/provision resume <id>",
               "args": "resume <id>",
-              "description": "Reprovision a paused logical session"
+              "description": "Reprovision a paused logical session",
+              "options": []
             },
             {
               "usage": "/provision attach <id> [label=]",
               "args": "attach <id> [label=]",
-              "description": "Attach a terminal (shared compute)"
+              "description": "Attach a terminal (shared compute)",
+              "options": []
             },
             {
               "usage": "/provision detach <attachmentId>",
               "args": "detach <attachmentId>",
-              "description": "Detach a terminal"
+              "description": "Detach a terminal",
+              "options": []
             },
             {
               "usage": "/provision extend <id> by=<2h|30m>",
               "args": "extend <id> by=<2h|30m>",
-              "description": "Extend max lifetime (capped by platform)"
+              "description": "Extend max lifetime (capped by platform)",
+              "options": []
             },
             {
               "usage": "/provision heartbeat <id>",
               "args": "heartbeat <id>",
-              "description": "Send a keep-alive heartbeat"
+              "description": "Send a keep-alive heartbeat",
+              "options": []
             },
             {
               "usage": "/provision cost [logical=|compute=]",
               "args": "cost [logical=|compute=]",
-              "description": "Show cost totals and billing records"
+              "description": "Show cost totals and billing records",
+              "options": []
             },
             {
               "usage": "/provision logs [id] [limit=] [model=|provider=|gpu=]",
               "args": "logs [id] [limit=] [model=|provider=|gpu=]",
-              "description": "Infrastructure events (per-session, or system-wide filtered by model/provider/gpu)"
+              "description": "Infrastructure events (per-session, or system-wide filtered by model/provider/gpu)",
+              "options": []
             },
             {
               "usage": "/provision health <id>",
               "args": "health <id>",
-              "description": "Run health checks against a session"
+              "description": "Run health checks against a session",
+              "options": []
             },
             {
               "usage": "/provision doctor",
               "args": "doctor",
-              "description": "System-wide control-plane diagnostics"
+              "description": "System-wide control-plane diagnostics",
+              "options": []
             },
             {
               "usage": "/provision model <list | info <model> | load <model> | unload <id> | switch <id> <model>>",
               "args": "model <list | info <model> | load <model> | unload <id> | switch <id> <model>>",
-              "description": "Model registry + model operations"
+              "description": "Model registry + model operations",
+              "options": []
             },
             {
               "usage": "/provision gpu <list | info <gpu> | select <model> [gpu=] [quant=] | auto <model> [quant=]>",
               "args": "gpu <list | info <gpu> | select <model> [gpu=] [quant=] | auto <model> [quant=]>",
-              "description": "GPU registry + selection preview"
+              "description": "GPU registry + selection preview",
+              "options": []
             },
             {
               "usage": "/provision exec <id> <command>",
               "args": "exec <id> <command>",
-              "description": "Return endpoint connection details for a session"
+              "description": "Return endpoint connection details for a session",
+              "options": []
             },
             {
               "usage": "/provision reconcile",
               "args": "reconcile",
-              "description": "Run a reconciliation sweep (self-healing GC)"
+              "description": "Run a reconciliation sweep (self-healing GC)",
+              "options": []
             },
             {
               "usage": "/provision cleanup",
               "args": "cleanup",
-              "description": "Alias for reconcile"
+              "description": "Alias for reconcile",
+              "options": []
             },
             {
               "usage": "/provision recover <id>",
               "args": "recover <id>",
-              "description": "Recover a lost/failed session onto fresh compute"
+              "description": "Recover a lost/failed session onto fresh compute",
+              "options": []
             },
             {
               "usage": "/provision terminate <id>",
               "args": "terminate <id>",
-              "description": "Force-terminate a session (admin)"
+              "description": "Force-terminate a session (admin)",
+              "options": []
             },
             {
               "usage": "/provision configure [key=value ...]",
               "args": "configure [key=value ...]",
-              "description": "Update control-plane configuration"
+              "description": "Update control-plane configuration",
+              "options": []
             },
             {
               "usage": "/provision auth [provider] [key]",
               "args": "auth [provider] [key]",
-              "description": "Authenticate a compute backend (RunPod, Modal, …); stored encrypted"
+              "description": "Authenticate a compute backend (RunPod, Modal, …); stored encrypted",
+              "options": []
             },
             {
               "usage": "/provision auth all logout",
               "args": "auth all logout",
-              "description": "Forget every stored provider credential in one call"
+              "description": "Forget every stored provider credential in one call",
+              "options": []
             },
             {
               "usage": "/provision mcp <provider>",
               "args": "mcp <provider>",
-              "description": "Connect an infrastructure MCP server (runpod) to the current session"
+              "description": "Connect an infrastructure MCP server (runpod) to the current session",
+              "options": []
             },
             {
               "usage": "/provision switch <base-url> model=<model> [key=] [provider=]",
               "args": "switch <base-url> model=<model> [key=] [provider=]",
-              "description": "Switch inference endpoint to a provisioned URL (pod or serverless)"
+              "description": "Switch inference endpoint to a provisioned URL (pod or serverless)",
+              "options": []
             },
             {
               "usage": "/provision release",
               "args": "release",
-              "description": "Release all tracked provisioned resources (pods, endpoints)"
+              "description": "Release all tracked provisioned resources (pods, endpoints)",
+              "options": []
             },
             {
               "usage": "/provision runpod start <model> [gpu=] [context=]",
               "args": "runpod start <model> [gpu=] [context=]",
-              "description": "Deploy a model on RunPod (auto GPU, vLLM, wait, switch — fully deterministic)"
+              "description": "Deploy a model on RunPod (auto GPU, vLLM, wait, switch — fully deterministic)",
+              "options": []
             },
             {
               "usage": "/provision runpod list",
               "args": "runpod list",
-              "description": "List running RunPod pods"
+              "description": "List running RunPod pods",
+              "options": []
             },
             {
               "usage": "/provision runpod switch <pod-id>",
               "args": "runpod switch <pod-id>",
-              "description": "Switch inference to a running RunPod pod"
+              "description": "Switch inference to a running RunPod pod",
+              "options": []
             },
             {
               "usage": "/provision runpod stop <pod-id>",
               "args": "runpod stop <pod-id>",
-              "description": "Terminate a RunPod pod"
+              "description": "Terminate a RunPod pod",
+              "options": []
             },
             {
               "usage": "/provision runpod status <pod-id>",
               "args": "runpod status <pod-id>",
-              "description": "Pod status and model readiness"
+              "description": "Pod status and model readiness",
+              "options": []
             },
             {
               "usage": "/provision runpod gpus",
               "args": "runpod gpus",
-              "description": "List available GPUs with pricing and auto-selection tiers"
+              "description": "List available GPUs with pricing and auto-selection tiers",
+              "options": []
             },
             {
               "usage": "/provision runpod share <pod-id>",
               "args": "runpod share <pod-id>",
-              "description": "Generate a share token for teammates to join this pod"
+              "description": "Generate a share token for teammates to join this pod",
+              "options": []
             },
             {
               "usage": "/provision runpod join <share-token>",
               "args": "runpod join <share-token>",
-              "description": "Connect to a shared pod using a token"
+              "description": "Connect to a shared pod using a token",
+              "options": []
             },
             {
               "usage": "/provision runpod sessions",
               "args": "runpod sessions",
-              "description": "List active RunPod sessions (owned and joined)"
+              "description": "List active RunPod sessions (owned and joined)",
+              "options": []
             },
             {
               "usage": "/provision runpod leave <pod-id>",
               "args": "runpod leave <pod-id>",
-              "description": "Disconnect from a shared pod"
+              "description": "Disconnect from a shared pod",
+              "options": []
             }
           ]
         }
@@ -1922,6 +2205,7 @@
   "dimensions": [
     {
       "name": "introspectionEnums",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -3203,6 +3487,7 @@
     },
     {
       "name": "version",
+      "description": null,
       "kind": "scalar",
       "value": "0.8.0",
       "items": null,
@@ -3210,6 +3495,7 @@
     },
     {
       "name": "providers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -5016,6 +5302,7 @@
     },
     {
       "name": "commands",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -6488,6 +6775,7 @@
     },
     {
       "name": "tools",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -6767,6 +7055,7 @@
     },
     {
       "name": "composerPrefixes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -6800,6 +7089,7 @@
     },
     {
       "name": "flags",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -7338,6 +7628,7 @@
     },
     {
       "name": "shortFlagAliases",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -7391,6 +7682,7 @@
     },
     {
       "name": "permissionModes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -7420,6 +7712,7 @@
     },
     {
       "name": "permissionUpdateDestinations",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -7443,6 +7736,7 @@
     },
     {
       "name": "permissionRuleSources",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -7475,6 +7769,7 @@
     },
     {
       "name": "autoModeCircuit",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7484,6 +7779,7 @@
     },
     {
       "name": "sessionOwnership",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7502,6 +7798,7 @@
     },
     {
       "name": "pluginAutoupdate",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7542,6 +7839,7 @@
     },
     {
       "name": "pluginSecurity",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7650,6 +7948,7 @@
     },
     {
       "name": "backgroundHousekeeping",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7672,6 +7971,7 @@
     },
     {
       "name": "resumeRecovery",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7754,6 +8054,7 @@
     },
     {
       "name": "deepLinkRegistration",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7770,6 +8071,7 @@
     },
     {
       "name": "hangWatchdog",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7796,6 +8098,7 @@
     },
     {
       "name": "autonomyConsent",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7816,6 +8119,7 @@
     },
     {
       "name": "spendThresholdAck",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7828,6 +8132,7 @@
     },
     {
       "name": "processHardening",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7851,6 +8156,7 @@
     },
     {
       "name": "subprocessEnvIsolation",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7947,6 +8253,7 @@
     },
     {
       "name": "bashHeadlessRender",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -7994,6 +8301,7 @@
     },
     {
       "name": "sessionEnvironment",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8022,6 +8330,7 @@
     },
     {
       "name": "connectionLiveness",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8047,6 +8356,7 @@
     },
     {
       "name": "backgroundWorkflows",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8074,6 +8384,7 @@
     },
     {
       "name": "sessionGrantScopes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8088,6 +8399,7 @@
     },
     {
       "name": "safetyCheckKinds",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8123,6 +8435,7 @@
     },
     {
       "name": "thinkingLevels",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8146,6 +8459,7 @@
     },
     {
       "name": "reviewEffortLevels",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8169,6 +8483,7 @@
     },
     {
       "name": "catalogApiSurfaces",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8192,6 +8507,7 @@
     },
     {
       "name": "catalogSdkKinds",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8212,6 +8528,7 @@
     },
     {
       "name": "teammateExecution",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8286,6 +8603,7 @@
     },
     {
       "name": "parityConfigKnobs",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8395,6 +8713,7 @@
     },
     {
       "name": "toolResultProvenance",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8413,6 +8732,7 @@
     },
     {
       "name": "launchConfigKnobs",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8459,6 +8779,7 @@
     },
     {
       "name": "parityFeatureKnobs",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8545,6 +8866,7 @@
     },
     {
       "name": "modelAliases",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8574,6 +8896,7 @@
     },
     {
       "name": "modelShortKeys",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8617,6 +8940,7 @@
     },
     {
       "name": "modelProviderStrings",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8667,6 +8991,7 @@
     },
     {
       "name": "modelOverrides",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -8685,6 +9010,7 @@
     },
     {
       "name": "modelEnvToggles",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8718,6 +9044,7 @@
     },
     {
       "name": "bedrockAuth",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -8756,6 +9083,7 @@
     },
     {
       "name": "skills",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9219,6 +9547,7 @@
     },
     {
       "name": "pluginCommands",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [],
@@ -9226,6 +9555,7 @@
     },
     {
       "name": "bundledSkillsLibrary",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9238,6 +9568,7 @@
     },
     {
       "name": "subscriptionLogin",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9384,6 +9715,7 @@
     },
     {
       "name": "skillStubDisclosure",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9394,6 +9726,7 @@
     },
     {
       "name": "capabilityCoverage",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9455,6 +9788,7 @@
     },
     {
       "name": "pluginResolution",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9484,6 +9818,7 @@
     },
     {
       "name": "anthropicBetas",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9519,6 +9854,7 @@
     },
     {
       "name": "recentApiRequests",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9529,6 +9865,7 @@
     },
     {
       "name": "outputFormats",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9549,6 +9886,7 @@
     },
     {
       "name": "inputFormats",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9563,6 +9901,7 @@
     },
     {
       "name": "modes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9580,6 +9919,7 @@
     },
     {
       "name": "composerModes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9598,6 +9938,7 @@
     },
     {
       "name": "themes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9630,6 +9971,7 @@
     },
     {
       "name": "engineEvents",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9755,6 +10097,7 @@
     },
     {
       "name": "extendedEngineEvents",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9784,6 +10127,7 @@
     },
     {
       "name": "agentSupervision",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -9806,6 +10150,7 @@
     },
     {
       "name": "compactionSummaryStreamModes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9820,6 +10165,7 @@
     },
     {
       "name": "runResultSummaryFields",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9864,6 +10210,7 @@
     },
     {
       "name": "exitReasons",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9917,6 +10264,7 @@
     },
     {
       "name": "streamChunkTypes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9940,6 +10288,7 @@
     },
     {
       "name": "sessionStates",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9957,6 +10306,7 @@
     },
     {
       "name": "sessionKinds",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -9977,6 +10327,7 @@
     },
     {
       "name": "saveHookAdditionalContextEnv",
+      "description": null,
       "kind": "scalar",
       "value": "AMI_SAVE_HOOK_ADDITIONAL_CONTEXT",
       "items": null,
@@ -9984,6 +10335,7 @@
     },
     {
       "name": "bashClassifications",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10001,6 +10353,7 @@
     },
     {
       "name": "notificationChannels",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10030,6 +10383,7 @@
     },
     {
       "name": "blockingNotifyReasons",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10044,6 +10398,7 @@
     },
     {
       "name": "idleNotifyReasons",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10055,6 +10410,7 @@
     },
     {
       "name": "messageIdleNotifThresholdMs",
+      "description": null,
       "kind": "scalar",
       "value": 60000,
       "items": null,
@@ -10062,6 +10418,7 @@
     },
     {
       "name": "messageIdleNotifThresholdEnv",
+      "description": null,
       "kind": "scalar",
       "value": "AMI_MESSAGE_IDLE_NOTIF_THRESHOLD_MS",
       "items": null,
@@ -10069,6 +10426,7 @@
     },
     {
       "name": "preventSleep",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -10085,6 +10443,7 @@
     },
     {
       "name": "preventSleepModes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10102,6 +10461,7 @@
     },
     {
       "name": "preventSleepLifecycleKinds",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10122,6 +10482,7 @@
     },
     {
       "name": "preventSleepEnv",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -10134,6 +10495,7 @@
     },
     {
       "name": "errorCategories",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10187,6 +10549,7 @@
     },
     {
       "name": "hookEvents",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10285,6 +10648,7 @@
     },
     {
       "name": "hookConfigTypes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10305,6 +10669,7 @@
     },
     {
       "name": "elicitationActions",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10322,6 +10687,7 @@
     },
     {
       "name": "hookTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10345,6 +10711,7 @@
     },
     {
       "name": "protectedHookEvents",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10371,6 +10738,7 @@
     },
     {
       "name": "passthroughHookEvents",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10397,6 +10765,7 @@
     },
     {
       "name": "mcpTransports",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10423,6 +10792,7 @@
     },
     {
       "name": "promptIntents",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10455,6 +10825,7 @@
     },
     {
       "name": "promptScopes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10475,6 +10846,7 @@
     },
     {
       "name": "promptTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10492,6 +10864,7 @@
     },
     {
       "name": "outputStyles",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10512,6 +10885,7 @@
     },
     {
       "name": "securityPatterns",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10759,6 +11133,7 @@
     },
     {
       "name": "memoryTypes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10779,6 +11154,7 @@
     },
     {
       "name": "memorySystem",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -10822,6 +11198,7 @@
     },
     {
       "name": "permissionAutoAnswer",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -10857,6 +11234,7 @@
     },
     {
       "name": "agentMemoryScopes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10874,6 +11252,7 @@
     },
     {
       "name": "managedMemoryPathKinds",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10894,6 +11273,7 @@
     },
     {
       "name": "reservedToolPrefixes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -10938,6 +11318,7 @@
     },
     {
       "name": "toolRegistryEnv",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -10949,6 +11330,7 @@
     },
     {
       "name": "codeLoadingVariables",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11017,6 +11399,7 @@
     },
     {
       "name": "codeLoadingPrefixes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11031,6 +11414,7 @@
     },
     {
       "name": "policySourceVariables",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11045,6 +11429,7 @@
     },
     {
       "name": "managedOnlyKeys",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11107,6 +11492,7 @@
     },
     {
       "name": "tierLockedKeys",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11127,6 +11513,7 @@
     },
     {
       "name": "managedModelAllowlist",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [],
@@ -11134,6 +11521,7 @@
     },
     {
       "name": "dangerousShellSettings",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11160,6 +11548,7 @@
     },
     {
       "name": "sensitiveEnvVars",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11192,6 +11581,7 @@
     },
     {
       "name": "scratchpad",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -11203,6 +11593,7 @@
     },
     {
       "name": "safeEnvVars",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11277,6 +11668,7 @@
     },
     {
       "name": "providerManagedEnvVars",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11324,6 +11716,7 @@
     },
     {
       "name": "networkTrustVars",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11350,6 +11743,7 @@
     },
     {
       "name": "envRejectReasons",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11370,6 +11764,7 @@
     },
     {
       "name": "envTrustTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11384,6 +11779,7 @@
     },
     {
       "name": "admissionActions",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11404,6 +11800,7 @@
     },
     {
       "name": "admissionOutcomes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11421,6 +11818,7 @@
     },
     {
       "name": "admissionSubjects",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11444,6 +11842,7 @@
     },
     {
       "name": "autonomySafetyBreakers",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -11476,6 +11875,7 @@
     },
     {
       "name": "pinCategories",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11496,6 +11896,7 @@
     },
     {
       "name": "selectionStrategies",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11513,6 +11914,7 @@
     },
     {
       "name": "provenanceTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11533,6 +11935,7 @@
     },
     {
       "name": "mcpClientStates",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11556,6 +11959,7 @@
     },
     {
       "name": "mcpTerminalErrorCodes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11588,6 +11992,7 @@
     },
     {
       "name": "mcpServerStates",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11617,6 +12022,7 @@
     },
     {
       "name": "mcpServeMethods",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11634,6 +12040,7 @@
     },
     {
       "name": "mcpServeServerInfo",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -11644,6 +12051,7 @@
     },
     {
       "name": "mcpServeMaxTrackedFiles",
+      "description": null,
       "kind": "scalar",
       "value": 100,
       "items": null,
@@ -11651,6 +12059,7 @@
     },
     {
       "name": "logTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11677,6 +12086,7 @@
     },
     {
       "name": "settingsTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11709,6 +12119,7 @@
     },
     {
       "name": "settingsTierLabels",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11773,6 +12184,7 @@
     },
     {
       "name": "settingsLayerOrder",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11805,6 +12217,7 @@
     },
     {
       "name": "settingsFilePaths",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -11817,6 +12230,7 @@
     },
     {
       "name": "activeConfigSources",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -11853,6 +12267,7 @@
     },
     {
       "name": "settingsSchema",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -12022,6 +12437,7 @@
     },
     {
       "name": "configSchema",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -12659,6 +13075,7 @@
     },
     {
       "name": "configSchemaUrl",
+      "description": null,
       "kind": "scalar",
       "value": "https://docs.superinference.org/schema/ami-config.json",
       "items": null,
@@ -12666,6 +13083,7 @@
     },
     {
       "name": "fileEncodings",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12686,6 +13104,7 @@
     },
     {
       "name": "blockedResources",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12718,6 +13137,7 @@
     },
     {
       "name": "cacheMissCauses",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12768,6 +13188,7 @@
     },
     {
       "name": "fuzzyMatchStrategies",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12797,6 +13218,7 @@
     },
     {
       "name": "envAccessTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12820,6 +13242,7 @@
     },
     {
       "name": "envOperations",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12837,6 +13260,7 @@
     },
     {
       "name": "skillTrustTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12857,6 +13281,7 @@
     },
     {
       "name": "agentSources",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12886,6 +13311,7 @@
     },
     {
       "name": "validInstallScopes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12903,6 +13329,7 @@
     },
     {
       "name": "pluginDelisting",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -12918,6 +13345,7 @@
     },
     {
       "name": "defaultMarketplace",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -12935,6 +13363,7 @@
     },
     {
       "name": "pluginStartupReconcile",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -12949,6 +13378,7 @@
     },
     {
       "name": "privacyLevels",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12966,6 +13396,7 @@
     },
     {
       "name": "privacy",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -12978,6 +13409,7 @@
     },
     {
       "name": "diagnosticSeverityNames",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -12998,6 +13430,7 @@
     },
     {
       "name": "taskStatus",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13021,6 +13454,7 @@
     },
     {
       "name": "taskTerminalStatus",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13038,6 +13472,7 @@
     },
     {
       "name": "taskTypes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13066,6 +13501,7 @@
     },
     {
       "name": "fileImagesKinds",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13083,6 +13519,7 @@
     },
     {
       "name": "mcpAuthStatus",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13103,6 +13540,7 @@
     },
     {
       "name": "mcpOAuthClientSecretEnv",
+      "description": null,
       "kind": "scalar",
       "value": "MCP_CLIENT_SECRET",
       "items": null,
@@ -13110,6 +13548,7 @@
     },
     {
       "name": "serviceTiers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13127,6 +13566,7 @@
     },
     {
       "name": "provisionDiagnosticEvents",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13150,6 +13590,7 @@
     },
     {
       "name": "sessionIdleDiagnosticEvent",
+      "description": null,
       "kind": "scalar",
       "value": "session_idle_30s",
       "items": null,
@@ -13157,6 +13598,7 @@
     },
     {
       "name": "mcpElicitationActions",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13174,6 +13616,7 @@
     },
     {
       "name": "mcpElicitationModes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13188,6 +13631,7 @@
     },
     {
       "name": "mcpLogLevels",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13220,6 +13664,7 @@
     },
     {
       "name": "ideAutoConnect",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13232,6 +13677,7 @@
     },
     {
       "name": "completionShells",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13246,6 +13692,7 @@
     },
     {
       "name": "toolSearch",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13281,6 +13728,7 @@
     },
     {
       "name": "agentListInMessages",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13291,6 +13739,7 @@
     },
     {
       "name": "subcommands",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13359,6 +13808,7 @@
     },
     {
       "name": "rewindFiles",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13372,6 +13822,7 @@
     },
     {
       "name": "inspectorTabs",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13430,6 +13881,7 @@
     },
     {
       "name": "usageViews",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13478,6 +13930,7 @@
     },
     {
       "name": "fleetModel",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13601,6 +14054,7 @@
     },
     {
       "name": "telemetryJournal",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13643,6 +14097,7 @@
     },
     {
       "name": "otlpTelemetry",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13690,6 +14145,7 @@
     },
     {
       "name": "settableConfigKeys",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13800,6 +14256,7 @@
     },
     {
       "name": "outputBounding",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -13822,6 +14279,7 @@
     },
     {
       "name": "envIntLimits",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13886,6 +14344,7 @@
     },
     {
       "name": "lspServers",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13906,6 +14365,7 @@
     },
     {
       "name": "lspConfigFiles",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13923,6 +14383,7 @@
     },
     {
       "name": "lspHealthNotifications",
+      "description": null,
       "kind": "scalar",
       "value": true,
       "items": null,
@@ -13930,6 +14391,7 @@
     },
     {
       "name": "terminalCapabilities",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -13986,6 +14448,7 @@
     },
     {
       "name": "terminalCapabilityDisableReasons",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [],
@@ -13993,6 +14456,7 @@
     },
     {
       "name": "terminalIdentity",
+      "description": null,
       "kind": "scalar",
       "value": "dumb",
       "items": null,
@@ -14000,6 +14464,7 @@
     },
     {
       "name": "stdinOverride",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -14010,6 +14475,7 @@
     },
     {
       "name": "jetbrainsPlugin",
+      "description": null,
       "kind": "scalar",
       "value": null,
       "items": null,
@@ -14017,6 +14483,7 @@
     },
     {
       "name": "terminalApp",
+      "description": null,
       "kind": "scalar",
       "value": null,
       "items": null,
@@ -14024,6 +14491,7 @@
     },
     {
       "name": "xtermJs",
+      "description": null,
       "kind": "scalar",
       "value": false,
       "items": null,
@@ -14031,6 +14499,7 @@
     },
     {
       "name": "preferredTerminal",
+      "description": null,
       "kind": "scalar",
       "value": null,
       "items": null,
@@ -14038,6 +14507,7 @@
     },
     {
       "name": "softwareBidiReordering",
+      "description": null,
       "kind": "scalar",
       "value": false,
       "items": null,
@@ -14045,6 +14515,7 @@
     },
     {
       "name": "experimentalEnvFlags",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -15198,6 +15669,7 @@
     },
     {
       "name": "processEnvDefaults",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -15212,6 +15684,7 @@
     },
     {
       "name": "startupMigrations",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15227,6 +15700,7 @@
     },
     {
       "name": "updateCheck",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15363,6 +15837,7 @@
     },
     {
       "name": "installMethod",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15373,6 +15848,7 @@
     },
     {
       "name": "capabilityGates",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -15415,6 +15891,7 @@
     },
     {
       "name": "colorTier",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15427,6 +15904,7 @@
     },
     {
       "name": "brandMascot",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15460,6 +15938,7 @@
     },
     {
       "name": "sandbox",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15472,6 +15951,7 @@
     },
     {
       "name": "speculationOverlay",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15492,6 +15972,7 @@
     },
     {
       "name": "runtimeEnvironment",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15504,6 +15985,7 @@
     },
     {
       "name": "amiThemes",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -15533,6 +16015,7 @@
     },
     {
       "name": "syntaxHighlight",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15544,6 +16027,7 @@
     },
     {
       "name": "standaloneAgent",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15551,6 +16035,7 @@
     },
     {
       "name": "startupGuards",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [
@@ -15577,6 +16062,7 @@
     },
     {
       "name": "accessibility",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15586,6 +16072,7 @@
     },
     {
       "name": "dangerousMode",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15595,6 +16082,7 @@
     },
     {
       "name": "teammateMode",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15671,6 +16159,7 @@
     },
     {
       "name": "settingsValidation",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15856,6 +16345,7 @@
     },
     {
       "name": "platformSupport",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15872,6 +16362,7 @@
     },
     {
       "name": "runtimeTooling",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15887,6 +16378,7 @@
     },
     {
       "name": "runtimeMode",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15900,6 +16392,7 @@
     },
     {
       "name": "shellIntegration",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15914,6 +16407,7 @@
     },
     {
       "name": "repository",
+      "description": null,
       "kind": "object",
       "value": null,
       "items": null,
@@ -15923,6 +16417,7 @@
     },
     {
       "name": "startupWarnings",
+      "description": null,
       "kind": "list",
       "value": null,
       "items": [

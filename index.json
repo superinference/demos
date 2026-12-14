@@ -1,7 +1,175 @@
 {
-  "generated": "2026-12-09T18:13:58Z",
+  "generated": "2026-12-14T17:47:09Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261214-174427",
+      "title": "Kali MCP Port Probe",
+      "description": "The agent uses the Kali MCP server to run an nmap scan against TCP port 54377 on 172.18.0.1, then prints a one-line summary of the port state and detected service.",
+      "date": "2026-12-14T17:44:37Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261214-174427",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 34.0,
+      "cast": "integrations-20261214-174427/integrations-20261214-174427.cast",
+      "gif": "integrations-20261214-174427/integrations-20261214-174427.gif",
+      "thumb": "integrations-20261214-174427/integrations-20261214-174427.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-174427/integrations-20261214-174427.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-174427/integrations-20261214-174427.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-174427/integrations-20261214-174427.png"
+    },
+    {
+      "id": "integrations-20261214-173036",
+      "title": "Cognitive README for Log Parser",
+      "description": "The agent invokes its cognitive-doc-design skill and writes a README.md for a small log-parsing utility, then prints the finished file to the terminal.",
+      "date": "2026-12-14T17:30:46Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261214-173036",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 34.9,
+      "cast": "integrations-20261214-173036/integrations-20261214-173036.cast",
+      "gif": "integrations-20261214-173036/integrations-20261214-173036.gif",
+      "thumb": "integrations-20261214-173036/integrations-20261214-173036.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-173036/integrations-20261214-173036.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-173036/integrations-20261214-173036.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-173036/integrations-20261214-173036.png"
+    },
+    {
+      "id": "automation-20261214-172527",
+      "title": "Roman Numeral Converter CLI",
+      "description": "Builds a small Python CLI that converts integers to Roman numerals and back, then runs it end to end on sample values to print a conversion table.",
+      "date": "2026-12-14T17:25:36Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261214-172527",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.8,
+      "cast": "automation-20261214-172527/automation-20261214-172527.cast",
+      "gif": "automation-20261214-172527/automation-20261214-172527.gif",
+      "thumb": "automation-20261214-172527/automation-20261214-172527.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261214-172527/automation-20261214-172527.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261214-172527/automation-20261214-172527.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261214-172527/automation-20261214-172527.png"
+    },
+    {
+      "id": "data-20261214-172432",
+      "title": "Marathon Split Pacing Report",
+      "description": "Invent a small inline JSON dataset of marathon runners' 5K split times, then compute per-runner pace consistency and a negative/positive split verdict, printing a ranked pacing report to the terminal.",
+      "date": "2026-12-14T17:24:41Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261214-172432",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.0,
+      "cast": "data-20261214-172432/data-20261214-172432.cast",
+      "gif": "data-20261214-172432/data-20261214-172432.gif",
+      "thumb": "data-20261214-172432/data-20261214-172432.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261214-172432/data-20261214-172432.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261214-172432/data-20261214-172432.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261214-172432/data-20261214-172432.png"
+    },
+    {
+      "id": "algorithms-20261214-172348",
+      "title": "Huffman Coding Compressor",
+      "description": "Builds a Huffman encoder from scratch, compresses a sample sentence into a prefix-free bit code, and prints the code table, encoded bits, and compression ratio.",
+      "date": "2026-12-14T17:23:57Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261214-172348",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 24.4,
+      "cast": "algorithms-20261214-172348/algorithms-20261214-172348.cast",
+      "gif": "algorithms-20261214-172348/algorithms-20261214-172348.gif",
+      "thumb": "algorithms-20261214-172348/algorithms-20261214-172348.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261214-172348/algorithms-20261214-172348.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261214-172348/algorithms-20261214-172348.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261214-172348/algorithms-20261214-172348.png"
+    },
+    {
+      "id": "testing-20261214-172139",
+      "title": "Semantic Version Comparator With Tests",
+      "description": "AMI writes a semantic-version comparison utility and a pytest suite covering prerelease precedence, build metadata, and invalid input, then runs the tests to show them pass.",
+      "date": "2026-12-14T17:21:49Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261214-172139",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.5,
+      "cast": "testing-20261214-172139/testing-20261214-172139.cast",
+      "gif": "testing-20261214-172139/testing-20261214-172139.gif",
+      "thumb": "testing-20261214-172139/testing-20261214-172139.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261214-172139/testing-20261214-172139.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261214-172139/testing-20261214-172139.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261214-172139/testing-20261214-172139.png"
+    },
+    {
+      "id": "refactoring-20261214-172028",
+      "title": "Optimize Anagram Grouping Algorithm",
+      "description": "Write a slow, brute-force anagram grouper that compares every word pair, then refactor it to a hash-map approach and prove identical grouped output plus a before/after timing speedup.",
+      "date": "2026-12-14T17:20:40Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261214-172028",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 40.3,
+      "cast": "refactoring-20261214-172028/refactoring-20261214-172028.cast",
+      "gif": "refactoring-20261214-172028/refactoring-20261214-172028.gif",
+      "thumb": "refactoring-20261214-172028/refactoring-20261214-172028.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261214-172028/refactoring-20261214-172028.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261214-172028/refactoring-20261214-172028.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261214-172028/refactoring-20261214-172028.png"
+    },
+    {
+      "id": "debugging-20261214-171933",
+      "title": "Fix Mutable Default Argument Bug",
+      "description": "A Python inventory-restock script silently shares one default list across calls, so items from earlier runs leak into later ones. AMI reproduces the wrong output, traces it to a mutable default argument, fixes it, and re-runs to show clean per-call results.",
+      "date": "2026-12-14T17:19:44Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261214-171933",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.0,
+      "cast": "debugging-20261214-171933/debugging-20261214-171933.cast",
+      "gif": "debugging-20261214-171933/debugging-20261214-171933.gif",
+      "thumb": "debugging-20261214-171933/debugging-20261214-171933.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261214-171933/debugging-20261214-171933.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261214-171933/debugging-20261214-171933.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261214-171933/debugging-20261214-171933.png"
+    },
     {
       "id": "integrations-20261209-180707",
       "title": "deploy a small GPU model on RunPod from the TUI with /provision runpod, check its status, watch the agent switch onto it, and solve a task on the rented GPU",

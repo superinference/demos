@@ -1,7 +1,133 @@
 {
-  "generated": "2026-12-14T17:47:09Z",
+  "generated": "2026-12-14T23:36:30Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261214-232059",
+      "title": "Cognitive Guide for CSV Metrics Tool",
+      "description": "AMI invokes its cognitive-doc-design skill to write a concise onboarding guide for a small CSV metrics summarizer, then runs the tool to print a sample summary table.",
+      "date": "2026-12-14T23:21:14Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261214-232059",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.7,
+      "cast": "integrations-20261214-232059/integrations-20261214-232059.cast",
+      "gif": "integrations-20261214-232059/integrations-20261214-232059.gif",
+      "thumb": "integrations-20261214-232059/integrations-20261214-232059.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-232059/integrations-20261214-232059.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-232059/integrations-20261214-232059.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261214-232059/integrations-20261214-232059.png"
+    },
+    {
+      "id": "automation-20261214-231242",
+      "title": "Cron Expression Explainer CLI",
+      "description": "Builds a single-file Python CLI that parses a cron expression and prints a human-readable schedule plus the next five run times, then runs it on an example.",
+      "date": "2026-12-14T23:12:50Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261214-231242",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 198.3,
+      "cast": "automation-20261214-231242/automation-20261214-231242.cast",
+      "gif": "automation-20261214-231242/automation-20261214-231242.gif",
+      "thumb": "automation-20261214-231242/automation-20261214-231242.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261214-231242/automation-20261214-231242.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261214-231242/automation-20261214-231242.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261214-231242/automation-20261214-231242.png"
+    },
+    {
+      "id": "data-20261214-231151",
+      "title": "Chess Opening Win Rates",
+      "description": "Invent a small inline dataset of chess games by opening and compute win/draw/loss rates plus a ranked opening table. Prints a concise report of the strongest openings by win rate.",
+      "date": "2026-12-14T23:12:00Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261214-231151",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.6,
+      "cast": "data-20261214-231151/data-20261214-231151.cast",
+      "gif": "data-20261214-231151/data-20261214-231151.gif",
+      "thumb": "data-20261214-231151/data-20261214-231151.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261214-231151/data-20261214-231151.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261214-231151/data-20261214-231151.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261214-231151/data-20261214-231151.png"
+    },
+    {
+      "id": "algorithms-20261214-231109",
+      "title": "N-Queens Backtracking Solver",
+      "description": "Implements a backtracking solver for the classic N-Queens problem from scratch and prints the first valid board plus the total solution count for N=8.",
+      "date": "2026-12-14T23:11:18Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261214-231109",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 23.2,
+      "cast": "algorithms-20261214-231109/algorithms-20261214-231109.cast",
+      "gif": "algorithms-20261214-231109/algorithms-20261214-231109.gif",
+      "thumb": "algorithms-20261214-231109/algorithms-20261214-231109.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261214-231109/algorithms-20261214-231109.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261214-231109/algorithms-20261214-231109.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261214-231109/algorithms-20261214-231109.png"
+    },
+    {
+      "id": "testing-20261214-231006",
+      "title": "Cron Expression Next-Run Calculator",
+      "description": "Builds a small cron expression parser that computes the next matching run time, with a pytest suite covering wildcards, steps, ranges, and invalid input. Tests run and pass, printing a summary table of upcoming run times.",
+      "date": "2026-12-14T23:10:15Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261214-231006",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 38.5,
+      "cast": "testing-20261214-231006/testing-20261214-231006.cast",
+      "gif": "testing-20261214-231006/testing-20261214-231006.gif",
+      "thumb": "testing-20261214-231006/testing-20261214-231006.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261214-231006/testing-20261214-231006.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261214-231006/testing-20261214-231006.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261214-231006/testing-20261214-231006.png"
+    },
+    {
+      "id": "debugging-20261214-230252",
+      "title": "Fix CSV Injection in Export",
+      "description": "A CSV export script lets spreadsheet formulas from user-supplied fields execute when opened in Excel. AMI reproduces the injection, neutralizes formula-triggering prefixes, and re-runs the export to show sanitized output.",
+      "date": "2026-12-14T23:03:03Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261214-230252",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.3,
+      "cast": "debugging-20261214-230252/debugging-20261214-230252.cast",
+      "gif": "debugging-20261214-230252/debugging-20261214-230252.gif",
+      "thumb": "debugging-20261214-230252/debugging-20261214-230252.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261214-230252/debugging-20261214-230252.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261214-230252/debugging-20261214-230252.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261214-230252/debugging-20261214-230252.png"
+    },
     {
       "id": "integrations-20261214-174427",
       "title": "Kali MCP Port Probe",

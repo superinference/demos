@@ -1,7 +1,175 @@
 {
-  "generated": "2026-12-16T15:14:56Z",
+  "generated": "2026-12-16T16:49:40Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261216-164644",
+      "title": "Kali MCP Nmap Port 52993 Probe",
+      "description": "Uses the Kali MCP server to run an nmap scan against TCP port 52993 on 172.18.0.1 and prints a one-line summary of the port state and detected service.",
+      "date": "2026-12-16T16:46:56Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-164644",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 33.0,
+      "cast": "integrations-20261216-164644/integrations-20261216-164644.cast",
+      "gif": "integrations-20261216-164644/integrations-20261216-164644.gif",
+      "thumb": "integrations-20261216-164644/integrations-20261216-164644.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-164644/integrations-20261216-164644.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-164644/integrations-20261216-164644.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-164644/integrations-20261216-164644.png"
+    },
+    {
+      "id": "integrations-20261216-162254",
+      "title": "Cognitive API Reference for Config Linter",
+      "description": "Invokes the cognitive-doc-design skill to write a concise API reference for a config linter in the current directory, then prints the finished document to the terminal.",
+      "date": "2026-12-16T16:23:03Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-162254",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 618.3,
+      "cast": "integrations-20261216-162254/integrations-20261216-162254.cast",
+      "gif": "integrations-20261216-162254/integrations-20261216-162254.gif",
+      "thumb": "integrations-20261216-162254/integrations-20261216-162254.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-162254/integrations-20261216-162254.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-162254/integrations-20261216-162254.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-162254/integrations-20261216-162254.png"
+    },
+    {
+      "id": "automation-20261216-161809",
+      "title": "CIDR Subnet Calculator CLI",
+      "description": "Builds a single-file Python CLI that splits a CIDR block into subnets and prints a host-usage table, then runs it on an example network.",
+      "date": "2026-12-16T16:18:18Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261216-161809",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.9,
+      "cast": "automation-20261216-161809/automation-20261216-161809.cast",
+      "gif": "automation-20261216-161809/automation-20261216-161809.gif",
+      "thumb": "automation-20261216-161809/automation-20261216-161809.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-161809/automation-20261216-161809.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-161809/automation-20261216-161809.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-161809/automation-20261216-161809.png"
+    },
+    {
+      "id": "data-20261216-161720",
+      "title": "Bicycle Race Stage Rankings",
+      "description": "Creates a small inline JSON dataset of cycling stage results, computes rider rankings and time gaps, and prints a clean formatted leaderboard to the terminal.",
+      "date": "2026-12-16T16:17:30Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261216-161720",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.5,
+      "cast": "data-20261216-161720/data-20261216-161720.cast",
+      "gif": "data-20261216-161720/data-20261216-161720.gif",
+      "thumb": "data-20261216-161720/data-20261216-161720.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-161720/data-20261216-161720.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-161720/data-20261216-161720.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-161720/data-20261216-161720.png"
+    },
+    {
+      "id": "algorithms-20261216-161620",
+      "title": "Red-Black Tree Insertion Demo",
+      "description": "Implements a red-black tree from scratch in Python with rotations and recoloring, then inserts a worked sequence of keys and prints the resulting tree structure with its black-height and in-order traversal.",
+      "date": "2026-12-16T16:16:31Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261216-161620",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.2,
+      "cast": "algorithms-20261216-161620/algorithms-20261216-161620.cast",
+      "gif": "algorithms-20261216-161620/algorithms-20261216-161620.gif",
+      "thumb": "algorithms-20261216-161620/algorithms-20261216-161620.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-161620/algorithms-20261216-161620.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-161620/algorithms-20261216-161620.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-161620/algorithms-20261216-161620.png"
+    },
+    {
+      "id": "testing-20261216-161411",
+      "title": "Soundex Phonetic Codec With Tests",
+      "description": "Builds a Soundex phonetic encoder that maps names to their four-character sound-alike code, plus a pytest suite covering vowel and H/W handling, duplicate-letter collapsing, and short names. The demo ends with the full test run passing.",
+      "date": "2026-12-16T16:14:21Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261216-161411",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.9,
+      "cast": "testing-20261216-161411/testing-20261216-161411.cast",
+      "gif": "testing-20261216-161411/testing-20261216-161411.gif",
+      "thumb": "testing-20261216-161411/testing-20261216-161411.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-161411/testing-20261216-161411.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-161411/testing-20261216-161411.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-161411/testing-20261216-161411.png"
+    },
+    {
+      "id": "refactoring-20261216-161236",
+      "title": "Refactor Slow Interval Merger",
+      "description": "Write a naive O(n²) interval merger that repeatedly rescans and rebuilds its list, then refactor it to a sorted single-pass sweep and prove the merged intervals are byte-identical while timing the speedup.",
+      "date": "2026-12-16T16:12:46Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261216-161236",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 63.2,
+      "cast": "refactoring-20261216-161236/refactoring-20261216-161236.cast",
+      "gif": "refactoring-20261216-161236/refactoring-20261216-161236.gif",
+      "thumb": "refactoring-20261216-161236/refactoring-20261216-161236.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-161236/refactoring-20261216-161236.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-161236/refactoring-20261216-161236.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-161236/refactoring-20261216-161236.png"
+    },
+    {
+      "id": "debugging-20261216-161140",
+      "title": "Fix State Bug in Vending Machine",
+      "description": "A vending machine simulator loses track of inserted coins after a failed purchase, so the balance resets incorrectly. AMI reproduces the failure, traces the state bug, fixes it, and re-runs to show the correct change and balance.",
+      "date": "2026-12-16T16:11:51Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261216-161140",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 32.3,
+      "cast": "debugging-20261216-161140/debugging-20261216-161140.cast",
+      "gif": "debugging-20261216-161140/debugging-20261216-161140.gif",
+      "thumb": "debugging-20261216-161140/debugging-20261216-161140.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-161140/debugging-20261216-161140.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-161140/debugging-20261216-161140.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-161140/debugging-20261216-161140.png"
+    },
     {
       "id": "integrations-20261216-151139",
       "title": "Kali MCP Nmap Port 53009 Probe",

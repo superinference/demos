@@ -1,7 +1,154 @@
 {
-  "generated": "2026-12-14T23:36:30Z",
+  "generated": "2026-12-16T02:07:34Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261216-020504",
+      "title": "CSV Sales Report Generator",
+      "description": "AMI writes a small Python script that parses a sample sales CSV, computes per-region totals and top products, and prints a formatted summary table.",
+      "date": "2026-12-16T02:05:26Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-020504",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.0,
+      "cast": "integrations-20261216-020504/integrations-20261216-020504.cast",
+      "gif": "integrations-20261216-020504/integrations-20261216-020504.gif",
+      "thumb": "integrations-20261216-020504/integrations-20261216-020504.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-020504/integrations-20261216-020504.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-020504/integrations-20261216-020504.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-020504/integrations-20261216-020504.png"
+    },
+    {
+      "id": "integrations-20261216-014144",
+      "title": "Cognitive API Reference for Data-Export Tool",
+      "description": "AMI invokes its cognitive-doc-design skill and writes a concise API reference for a data-export tool in the empty scratch directory, then prints the finished document to the terminal.",
+      "date": "2026-12-16T01:41:53Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-014144",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 617.4,
+      "cast": "integrations-20261216-014144/integrations-20261216-014144.cast",
+      "gif": "integrations-20261216-014144/integrations-20261216-014144.gif",
+      "thumb": "integrations-20261216-014144/integrations-20261216-014144.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-014144/integrations-20261216-014144.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-014144/integrations-20261216-014144.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-014144/integrations-20261216-014144.png"
+    },
+    {
+      "id": "automation-20261216-013635",
+      "title": "Semver Bump & Changelog CLI",
+      "description": "Builds a small Python CLI that parses a semantic version, applies a bump (major/minor/patch) from a conventional-commit log, and prints the new version plus a grouped changelog. Runs it end to end on a sample commit history.",
+      "date": "2026-12-16T01:36:44Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261216-013635",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 33.1,
+      "cast": "automation-20261216-013635/automation-20261216-013635.cast",
+      "gif": "automation-20261216-013635/automation-20261216-013635.gif",
+      "thumb": "automation-20261216-013635/automation-20261216-013635.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-013635/automation-20261216-013635.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-013635/automation-20261216-013635.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-013635/automation-20261216-013635.png"
+    },
+    {
+      "id": "data-20261216-013546",
+      "title": "Solar Flare Class Distribution",
+      "description": "Invent a small inline JSON dataset of solar flares and compute a ranked summary of flare classes, peak X-ray flux, and monthly counts printed as a clean terminal report.",
+      "date": "2026-12-16T01:35:55Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261216-013546",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.3,
+      "cast": "data-20261216-013546/data-20261216-013546.cast",
+      "gif": "data-20261216-013546/data-20261216-013546.gif",
+      "thumb": "data-20261216-013546/data-20261216-013546.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-013546/data-20261216-013546.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-013546/data-20261216-013546.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-013546/data-20261216-013546.png"
+    },
+    {
+      "id": "algorithms-20261216-013459",
+      "title": "Levenshtein Edit Distance Demo",
+      "description": "Implements the Levenshtein edit-distance dynamic program from scratch and prints the full DP table plus the optimal edit script transforming one word into another.",
+      "date": "2026-12-16T01:35:08Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261216-013459",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.0,
+      "cast": "algorithms-20261216-013459/algorithms-20261216-013459.cast",
+      "gif": "algorithms-20261216-013459/algorithms-20261216-013459.gif",
+      "thumb": "algorithms-20261216-013459/algorithms-20261216-013459.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-013459/algorithms-20261216-013459.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-013459/algorithms-20261216-013459.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-013459/algorithms-20261216-013459.png"
+    },
+    {
+      "id": "testing-20261216-013245",
+      "title": "IPv4 CIDR Subnet Calculator",
+      "description": "AMI writes a small IPv4 CIDR subnet calculator with a pytest suite covering edge cases like /32 hosts, /0, and invalid prefixes, then runs the tests and prints a passing summary.",
+      "date": "2026-12-16T01:32:55Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261216-013245",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 34.0,
+      "cast": "testing-20261216-013245/testing-20261216-013245.cast",
+      "gif": "testing-20261216-013245/testing-20261216-013245.gif",
+      "thumb": "testing-20261216-013245/testing-20261216-013245.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-013245/testing-20261216-013245.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-013245/testing-20261216-013245.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-013245/testing-20261216-013245.png"
+    },
+    {
+      "id": "debugging-20261216-012532",
+      "title": "Fix Stale Cache Invalidation Bug",
+      "description": "A small Python memoized price-lookup cache returns stale values after an update because the cache key ignores the record version. AMI reproduces the wrong output, diagnoses the stale-key root cause, fixes the invalidation, and re-runs to show correct results.",
+      "date": "2026-12-16T01:25:42Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261216-012532",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.9,
+      "cast": "debugging-20261216-012532/debugging-20261216-012532.cast",
+      "gif": "debugging-20261216-012532/debugging-20261216-012532.gif",
+      "thumb": "debugging-20261216-012532/debugging-20261216-012532.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-012532/debugging-20261216-012532.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-012532/debugging-20261216-012532.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-012532/debugging-20261216-012532.png"
+    },
     {
       "id": "integrations-20261214-232059",
       "title": "Cognitive Guide for CSV Metrics Tool",

@@ -1,7 +1,154 @@
 {
-  "generated": "2026-12-16T08:01:22Z",
+  "generated": "2026-12-16T14:35:57Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261216-143242",
+      "title": "Kali MCP Nmap Service Audit",
+      "description": "The agent uses the Kali MCP server to run an nmap service-version scan against TCP port 47295 on 172.18.0.1, then writes a short audit report file and prints the port state with a plain-language explanation of what it means.",
+      "date": "2026-12-16T14:32:55Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-143242",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 52.9,
+      "cast": "integrations-20261216-143242/integrations-20261216-143242.cast",
+      "gif": "integrations-20261216-143242/integrations-20261216-143242.gif",
+      "thumb": "integrations-20261216-143242/integrations-20261216-143242.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-143242/integrations-20261216-143242.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-143242/integrations-20261216-143242.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-143242/integrations-20261216-143242.png"
+    },
+    {
+      "id": "automation-20261216-140051",
+      "title": "INI Config Linter CLI",
+      "description": "Builds a small Python CLI that parses an INI config file, reports duplicate keys, missing sections, and invalid values, and prints a clean lint report.",
+      "date": "2026-12-16T14:01:10Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261216-140051",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 40.5,
+      "cast": "automation-20261216-140051/automation-20261216-140051.cast",
+      "gif": "automation-20261216-140051/automation-20261216-140051.gif",
+      "thumb": "automation-20261216-140051/automation-20261216-140051.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-140051/automation-20261216-140051.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-140051/automation-20261216-140051.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-140051/automation-20261216-140051.png"
+    },
+    {
+      "id": "data-20261216-135948",
+      "title": "Library Loan Overdue Report",
+      "description": "Creates a small inline JSON dataset of library book loans and computes overdue fines, per-branch totals, and a ranked report of the most overdue borrowers.",
+      "date": "2026-12-16T13:59:58Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261216-135948",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.7,
+      "cast": "data-20261216-135948/data-20261216-135948.cast",
+      "gif": "data-20261216-135948/data-20261216-135948.gif",
+      "thumb": "data-20261216-135948/data-20261216-135948.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-135948/data-20261216-135948.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-135948/data-20261216-135948.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-135948/data-20261216-135948.png"
+    },
+    {
+      "id": "algorithms-20261216-135854",
+      "title": "Trie Autocomplete From Scratch",
+      "description": "Implements a prefix trie with insert, prefix search, and top-k autocomplete ranking, then runs it on a small word list and prints the ranked suggestions for several prefixes.",
+      "date": "2026-12-16T13:59:04Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261216-135854",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.6,
+      "cast": "algorithms-20261216-135854/algorithms-20261216-135854.cast",
+      "gif": "algorithms-20261216-135854/algorithms-20261216-135854.gif",
+      "thumb": "algorithms-20261216-135854/algorithms-20261216-135854.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-135854/algorithms-20261216-135854.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-135854/algorithms-20261216-135854.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-135854/algorithms-20261216-135854.png"
+    },
+    {
+      "id": "testing-20261216-135636",
+      "title": "Luhn Checksum Validator With Tests",
+      "description": "AMI writes a credit-card Luhn checksum validator plus a pytest suite covering edge cases like non-digits, spaces, and single digits, then runs the tests and prints the passing summary.",
+      "date": "2026-12-16T13:56:45Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261216-135636",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.4,
+      "cast": "testing-20261216-135636/testing-20261216-135636.cast",
+      "gif": "testing-20261216-135636/testing-20261216-135636.gif",
+      "thumb": "testing-20261216-135636/testing-20261216-135636.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-135636/testing-20261216-135636.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-135636/testing-20261216-135636.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-135636/testing-20261216-135636.png"
+    },
+    {
+      "id": "refactoring-20261216-135528",
+      "title": "Optimize Naive Prime Sieve",
+      "description": "Refactors a slow trial-division prime finder into a sieve and proves the prime list is identical while showing a large before/after timing speedup.",
+      "date": "2026-12-16T13:55:39Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261216-135528",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 38.3,
+      "cast": "refactoring-20261216-135528/refactoring-20261216-135528.cast",
+      "gif": "refactoring-20261216-135528/refactoring-20261216-135528.gif",
+      "thumb": "refactoring-20261216-135528/refactoring-20261216-135528.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-135528/refactoring-20261216-135528.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-135528/refactoring-20261216-135528.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-135528/refactoring-20261216-135528.png"
+    },
+    {
+      "id": "debugging-20261216-135439",
+      "title": "Fix Roman Numeral Subtractive Bug",
+      "description": "A Roman numeral converter mishandles subtractive pairs like IV and IX, producing wrong values. AMI runs it, diagnoses the greedy left-to-right parsing flaw, fixes it, and re-runs to print the corrected conversions.",
+      "date": "2026-12-16T13:54:49Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261216-135439",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.8,
+      "cast": "debugging-20261216-135439/debugging-20261216-135439.cast",
+      "gif": "debugging-20261216-135439/debugging-20261216-135439.gif",
+      "thumb": "debugging-20261216-135439/debugging-20261216-135439.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-135439/debugging-20261216-135439.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-135439/debugging-20261216-135439.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-135439/debugging-20261216-135439.png"
+    },
     {
       "id": "integrations-20261216-075844",
       "title": "Kali MCP Nmap Service Fingerprint",

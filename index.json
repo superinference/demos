@@ -1,7 +1,175 @@
 {
-  "generated": "2026-12-16T14:35:57Z",
+  "generated": "2026-12-16T15:14:56Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261216-151139",
+      "title": "Kali MCP Nmap Port 53009 Probe",
+      "description": "Uses the Kali MCP server to run an nmap scan against TCP port 53009 on 172.18.0.1, then prints a one-line summary of the port state and detected service.",
+      "date": "2026-12-16T15:12:20Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-151139",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.2,
+      "cast": "integrations-20261216-151139/integrations-20261216-151139.cast",
+      "gif": "integrations-20261216-151139/integrations-20261216-151139.gif",
+      "thumb": "integrations-20261216-151139/integrations-20261216-151139.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-151139/integrations-20261216-151139.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-151139/integrations-20261216-151139.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-151139/integrations-20261216-151139.png"
+    },
+    {
+      "id": "integrations-20261216-145625",
+      "title": "Cognitive API Reference for Env Diff Tool",
+      "description": "Invokes the cognitive-doc-design skill to write a concise API reference for a small CLI tool that diffs environment files, then prints the finished reference to the terminal.",
+      "date": "2026-12-16T14:56:35Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-145625",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 165.5,
+      "cast": "integrations-20261216-145625/integrations-20261216-145625.cast",
+      "gif": "integrations-20261216-145625/integrations-20261216-145625.gif",
+      "thumb": "integrations-20261216-145625/integrations-20261216-145625.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-145625/integrations-20261216-145625.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-145625/integrations-20261216-145625.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-145625/integrations-20261216-145625.png"
+    },
+    {
+      "id": "automation-20261216-145145",
+      "title": "Markdown Table Formatter CLI",
+      "description": "Builds a small Python CLI that reads a messy pipe-delimited table from a file and prints it aligned into a clean Markdown table, with column widths computed from the data. Runs it end to end on a sample file and shows the formatted output.",
+      "date": "2026-12-16T14:51:54Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261216-145145",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.2,
+      "cast": "automation-20261216-145145/automation-20261216-145145.cast",
+      "gif": "automation-20261216-145145/automation-20261216-145145.gif",
+      "thumb": "automation-20261216-145145/automation-20261216-145145.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-145145/automation-20261216-145145.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-145145/automation-20261216-145145.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-145145/automation-20261216-145145.png"
+    },
+    {
+      "id": "data-20261216-145052",
+      "title": "Seismic Station Magnitude Report",
+      "description": "Invent a small inline JSON dataset of earthquake events recorded by regional seismic stations, then compute per-station event counts, mean and max magnitude, and a ranked summary table printed to the terminal.",
+      "date": "2026-12-16T14:51:02Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261216-145052",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.4,
+      "cast": "data-20261216-145052/data-20261216-145052.cast",
+      "gif": "data-20261216-145052/data-20261216-145052.gif",
+      "thumb": "data-20261216-145052/data-20261216-145052.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-145052/data-20261216-145052.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-145052/data-20261216-145052.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-145052/data-20261216-145052.png"
+    },
+    {
+      "id": "algorithms-20261216-145010",
+      "title": "Sieve of Eratosthenes Prime Counter",
+      "description": "Builds a Sieve of Eratosthenes from scratch in Python, then runs it on a worked example to list all primes below 100 and report the count and the largest prime found.",
+      "date": "2026-12-16T14:50:19Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261216-145010",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 23.5,
+      "cast": "algorithms-20261216-145010/algorithms-20261216-145010.cast",
+      "gif": "algorithms-20261216-145010/algorithms-20261216-145010.gif",
+      "thumb": "algorithms-20261216-145010/algorithms-20261216-145010.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-145010/algorithms-20261216-145010.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-145010/algorithms-20261216-145010.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-145010/algorithms-20261216-145010.png"
+    },
+    {
+      "id": "testing-20261216-144915",
+      "title": "Base32 Encoder With Tests",
+      "description": "Builds a small RFC 4648 Base32 encoder/decoder in the current directory with a focused pytest suite covering padding, round-trips, and invalid input, then runs the tests and prints the passing summary.",
+      "date": "2026-12-16T14:49:25Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261216-144915",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 32.2,
+      "cast": "testing-20261216-144915/testing-20261216-144915.cast",
+      "gif": "testing-20261216-144915/testing-20261216-144915.gif",
+      "thumb": "testing-20261216-144915/testing-20261216-144915.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-144915/testing-20261216-144915.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-144915/testing-20261216-144915.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-144915/testing-20261216-144915.png"
+    },
+    {
+      "id": "refactoring-20261216-144349",
+      "title": "Refactor Slow Run-Length Encoder",
+      "description": "AMI writes a naive quadratic run-length encoder for a log-compression task, then refactors it to a single linear pass and proves the encoded output is byte-identical while showing the before/after timing speedup.",
+      "date": "2026-12-16T14:43:59Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261216-144349",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 197.7,
+      "cast": "refactoring-20261216-144349/refactoring-20261216-144349.cast",
+      "gif": "refactoring-20261216-144349/refactoring-20261216-144349.gif",
+      "thumb": "refactoring-20261216-144349/refactoring-20261216-144349.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-144349/refactoring-20261216-144349.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-144349/refactoring-20261216-144349.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-144349/refactoring-20261216-144349.png"
+    },
+    {
+      "id": "debugging-20261216-144253",
+      "title": "Fix Timezone DST Shift Bug",
+      "description": "A meeting-scheduler script miscomputes UTC offsets across a daylight-saving transition, booking events an hour off. AMI reproduces the wrong times, diagnoses the naive-datetime arithmetic, fixes it with timezone-aware conversion, and re-runs to show correct UTC output.",
+      "date": "2026-12-16T14:43:03Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261216-144253",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 32.5,
+      "cast": "debugging-20261216-144253/debugging-20261216-144253.cast",
+      "gif": "debugging-20261216-144253/debugging-20261216-144253.gif",
+      "thumb": "debugging-20261216-144253/debugging-20261216-144253.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-144253/debugging-20261216-144253.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-144253/debugging-20261216-144253.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-144253/debugging-20261216-144253.png"
+    },
     {
       "id": "integrations-20261216-143242",
       "title": "Kali MCP Nmap Service Audit",

@@ -1,7 +1,196 @@
 {
-  "generated": "2026-12-16T02:07:34Z",
+  "generated": "2026-12-16T08:01:22Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261216-075844",
+      "title": "Kali MCP Nmap Service Fingerprint",
+      "description": "Uses the Kali MCP server to run an nmap -sV scan against TCP port 60049 on 172.18.0.1 and prints a concise report of the detected service and version.",
+      "date": "2026-12-16T07:58:55Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-075844",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.3,
+      "cast": "integrations-20261216-075844/integrations-20261216-075844.cast",
+      "gif": "integrations-20261216-075844/integrations-20261216-075844.gif",
+      "thumb": "integrations-20261216-075844/integrations-20261216-075844.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-075844/integrations-20261216-075844.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-075844/integrations-20261216-075844.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-075844/integrations-20261216-075844.png"
+    },
+    {
+      "id": "integrations-20261216-074621",
+      "title": "RFC for a Task Scheduler",
+      "description": "AMI invokes its cognitive-doc-design skill and writes a concise RFC for a task scheduler in the current directory, then prints the finished document to the terminal.",
+      "date": "2026-12-16T07:46:30Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261216-074621",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.9,
+      "cast": "integrations-20261216-074621/integrations-20261216-074621.cast",
+      "gif": "integrations-20261216-074621/integrations-20261216-074621.gif",
+      "thumb": "integrations-20261216-074621/integrations-20261216-074621.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-074621/integrations-20261216-074621.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-074621/integrations-20261216-074621.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261216-074621/integrations-20261216-074621.png"
+    },
+    {
+      "id": "miscellaneous-20261216-074058",
+      "title": "Regex Golf Course Generator",
+      "description": "Builds a self-contained Python tool that generates a par-3 regex golf course: a set of positive and negative test strings plus a reference solution, then scores a player's regex by how many characters it takes to match all positives and reject all negatives. It prints a readable scorecard with per-hole pass/fail and a final par comparison.",
+      "date": "2026-12-16T07:41:08Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261216-074058",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 197.7,
+      "cast": "miscellaneous-20261216-074058/miscellaneous-20261216-074058.cast",
+      "gif": "miscellaneous-20261216-074058/miscellaneous-20261216-074058.gif",
+      "thumb": "miscellaneous-20261216-074058/miscellaneous-20261216-074058.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261216-074058/miscellaneous-20261216-074058.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261216-074058/miscellaneous-20261216-074058.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261216-074058/miscellaneous-20261216-074058.png"
+    },
+    {
+      "id": "automation-20261216-073942",
+      "title": "JSON to YAML Converter CLI",
+      "description": "Builds a small Python CLI that converts a JSON config file into clean YAML, then runs it on a sample config and prints the converted output to the terminal.",
+      "date": "2026-12-16T07:39:52Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261216-073942",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 46.1,
+      "cast": "automation-20261216-073942/automation-20261216-073942.cast",
+      "gif": "automation-20261216-073942/automation-20261216-073942.gif",
+      "thumb": "automation-20261216-073942/automation-20261216-073942.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-073942/automation-20261216-073942.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-073942/automation-20261216-073942.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261216-073942/automation-20261216-073942.png"
+    },
+    {
+      "id": "data-20261216-073850",
+      "title": "Airline On-Time Performance Report",
+      "description": "Creates an inline JSON dataset of 12 domestic flights with scheduled and actual arrival times, then computes on-time rates, average delay, and the worst-performing route in a clean terminal report.",
+      "date": "2026-12-16T07:38:59Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261216-073850",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.1,
+      "cast": "data-20261216-073850/data-20261216-073850.cast",
+      "gif": "data-20261216-073850/data-20261216-073850.gif",
+      "thumb": "data-20261216-073850/data-20261216-073850.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-073850/data-20261216-073850.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-073850/data-20261216-073850.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261216-073850/data-20261216-073850.png"
+    },
+    {
+      "id": "algorithms-20261216-073804",
+      "title": "Convex Hull Gift Wrapping",
+      "description": "Implements the Jarvis march (gift wrapping) convex hull algorithm from scratch and prints the hull vertices of a worked point set in counter-clockwise order.",
+      "date": "2026-12-16T07:38:14Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261216-073804",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.0,
+      "cast": "algorithms-20261216-073804/algorithms-20261216-073804.cast",
+      "gif": "algorithms-20261216-073804/algorithms-20261216-073804.gif",
+      "thumb": "algorithms-20261216-073804/algorithms-20261216-073804.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-073804/algorithms-20261216-073804.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-073804/algorithms-20261216-073804.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261216-073804/algorithms-20261216-073804.png"
+    },
+    {
+      "id": "testing-20261216-073717",
+      "title": "Run-Length Encoder With Tests",
+      "description": "AMI writes a run-length encoder/decoder for strings, adds a pytest suite covering empty input, multi-digit run counts, and round-trip edge cases, then runs the tests and prints the passing summary.",
+      "date": "2026-12-16T07:37:27Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261216-073717",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.3,
+      "cast": "testing-20261216-073717/testing-20261216-073717.cast",
+      "gif": "testing-20261216-073717/testing-20261216-073717.gif",
+      "thumb": "testing-20261216-073717/testing-20261216-073717.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-073717/testing-20261216-073717.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-073717/testing-20261216-073717.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-073717/testing-20261216-073717.png"
+    },
+    {
+      "id": "refactoring-20261216-073556",
+      "title": "Refactor Slow Inventory Reorder Planner",
+      "description": "Refactors a slow, deeply nested inventory reorder planner into a clean data-driven version, then proves the reorder plan is byte-identical before and after.",
+      "date": "2026-12-16T07:36:05Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261216-073556",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 51.1,
+      "cast": "refactoring-20261216-073556/refactoring-20261216-073556.cast",
+      "gif": "refactoring-20261216-073556/refactoring-20261216-073556.gif",
+      "thumb": "refactoring-20261216-073556/refactoring-20261216-073556.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-073556/refactoring-20261216-073556.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-073556/refactoring-20261216-073556.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-073556/refactoring-20261216-073556.png"
+    },
+    {
+      "id": "debugging-20261216-073511",
+      "title": "Fix Interval Merge Boundary Bug",
+      "description": "A Python script merges overlapping meeting intervals but mishandles touching intervals and unsorted input, dropping or duplicating slots. AMI reproduces the wrong schedule, diagnoses the comparison and sort bug, fixes it, and re-runs to print the correct merged schedule.",
+      "date": "2026-12-16T07:35:20Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261216-073511",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 25.4,
+      "cast": "debugging-20261216-073511/debugging-20261216-073511.cast",
+      "gif": "debugging-20261216-073511/debugging-20261216-073511.gif",
+      "thumb": "debugging-20261216-073511/debugging-20261216-073511.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-073511/debugging-20261216-073511.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-073511/debugging-20261216-073511.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261216-073511/debugging-20261216-073511.png"
+    },
     {
       "id": "integrations-20261216-020504",
       "title": "CSV Sales Report Generator",

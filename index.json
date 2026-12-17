@@ -1,7 +1,154 @@
 {
-  "generated": "2026-12-16T16:49:40Z",
+  "generated": "2026-12-17T12:19:17Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261217-121549",
+      "title": "Kali Nmap Port 39249 Probe",
+      "description": "Uses the Kali MCP server to run an nmap scan against TCP port 39249 on 172.18.0.1, then prints a single-line summary of the port state and detected service.",
+      "date": "2026-12-17T12:16:00Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261217-121549",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.1,
+      "cast": "integrations-20261217-121549/integrations-20261217-121549.cast",
+      "gif": "integrations-20261217-121549/integrations-20261217-121549.gif",
+      "thumb": "integrations-20261217-121549/integrations-20261217-121549.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261217-121549/integrations-20261217-121549.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261217-121549/integrations-20261217-121549.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261217-121549/integrations-20261217-121549.png"
+    },
+    {
+      "id": "integrations-20261217-120326",
+      "title": "Cognitive README for Cron Scheduler",
+      "description": "Invokes the cognitive-doc-design skill to write a README.md for a cron-style job scheduler, then prints the finished file to the terminal.",
+      "date": "2026-12-17T12:03:36Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261217-120326",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.9,
+      "cast": "integrations-20261217-120326/integrations-20261217-120326.cast",
+      "gif": "integrations-20261217-120326/integrations-20261217-120326.gif",
+      "thumb": "integrations-20261217-120326/integrations-20261217-120326.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261217-120326/integrations-20261217-120326.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261217-120326/integrations-20261217-120326.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261217-120326/integrations-20261217-120326.png"
+    },
+    {
+      "id": "automation-20261217-115718",
+      "title": "Base64 & Hex Encoder CLI",
+      "description": "Builds a small Python CLI that encodes and decodes text between plain, Base64, and hex, then runs it end to end on a sample string and prints the round-trip result.",
+      "date": "2026-12-17T11:57:27Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261217-115718",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.6,
+      "cast": "automation-20261217-115718/automation-20261217-115718.cast",
+      "gif": "automation-20261217-115718/automation-20261217-115718.gif",
+      "thumb": "automation-20261217-115718/automation-20261217-115718.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261217-115718/automation-20261217-115718.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261217-115718/automation-20261217-115718.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261217-115718/automation-20261217-115718.png"
+    },
+    {
+      "id": "data-20261217-115318",
+      "title": "Botanical Garden Bloom Calendar",
+      "description": "Creates an inline JSON dataset of garden plants with bloom months and pollinator types, then prints a seasonal bloom-coverage table and pollinator summary.",
+      "date": "2026-12-17T11:53:27Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261217-115318",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 197.8,
+      "cast": "data-20261217-115318/data-20261217-115318.cast",
+      "gif": "data-20261217-115318/data-20261217-115318.gif",
+      "thumb": "data-20261217-115318/data-20261217-115318.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261217-115318/data-20261217-115318.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261217-115318/data-20261217-115318.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261217-115318/data-20261217-115318.png"
+    },
+    {
+      "id": "algorithms-20261217-115231",
+      "title": "Floyd-Warshall All-Pairs Shortest Paths",
+      "description": "Implements the Floyd-Warshall algorithm from scratch on a small weighted directed graph and prints the full all-pairs shortest-path distance matrix plus the reconstructed path for one sample pair.",
+      "date": "2026-12-17T11:52:40Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261217-115231",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.6,
+      "cast": "algorithms-20261217-115231/algorithms-20261217-115231.cast",
+      "gif": "algorithms-20261217-115231/algorithms-20261217-115231.gif",
+      "thumb": "algorithms-20261217-115231/algorithms-20261217-115231.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261217-115231/algorithms-20261217-115231.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261217-115231/algorithms-20261217-115231.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261217-115231/algorithms-20261217-115231.png"
+    },
+    {
+      "id": "refactoring-20261217-115045",
+      "title": "Refactor Slow Roman Numeral Converter",
+      "description": "AMI writes a slow, deeply nested Roman numeral converter, then refactors it into a clean lookup-table version and proves every value from 1 to 3999 converts identically before and after.",
+      "date": "2026-12-17T11:50:54Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261217-115045",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.2,
+      "cast": "refactoring-20261217-115045/refactoring-20261217-115045.cast",
+      "gif": "refactoring-20261217-115045/refactoring-20261217-115045.gif",
+      "thumb": "refactoring-20261217-115045/refactoring-20261217-115045.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261217-115045/refactoring-20261217-115045.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261217-115045/refactoring-20261217-115045.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261217-115045/refactoring-20261217-115045.png"
+    },
+    {
+      "id": "debugging-20261217-114955",
+      "title": "Fix Logic Bug in Parking Meter",
+      "description": "A short Python parking-meter script charges the wrong fee because its duration logic mishandles a boundary case. AMI runs it, diagnoses the root cause, fixes the logic, and re-runs to print the correct charge.",
+      "date": "2026-12-17T11:50:04Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261217-114955",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.5,
+      "cast": "debugging-20261217-114955/debugging-20261217-114955.cast",
+      "gif": "debugging-20261217-114955/debugging-20261217-114955.gif",
+      "thumb": "debugging-20261217-114955/debugging-20261217-114955.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261217-114955/debugging-20261217-114955.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261217-114955/debugging-20261217-114955.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261217-114955/debugging-20261217-114955.png"
+    },
     {
       "id": "integrations-20261216-164644",
       "title": "Kali MCP Nmap Port 52993 Probe",

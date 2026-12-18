@@ -1,7 +1,112 @@
 {
-  "generated": "2026-12-17T12:19:17Z",
+  "generated": "2026-12-18T12:07:12Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261218-114305",
+      "title": "Cognitive Runbook for Markdown Formatter",
+      "description": "Invokes the cognitive-doc-design skill to write a concise troubleshooting runbook for a markdown formatter in the current directory, then prints the finished runbook to the terminal.",
+      "date": "2026-12-18T11:43:14Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261218-114305",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 277.5,
+      "cast": "integrations-20261218-114305/integrations-20261218-114305.cast",
+      "gif": "integrations-20261218-114305/integrations-20261218-114305.gif",
+      "thumb": "integrations-20261218-114305/integrations-20261218-114305.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261218-114305/integrations-20261218-114305.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261218-114305/integrations-20261218-114305.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261218-114305/integrations-20261218-114305.png"
+    },
+    {
+      "id": "automation-20261218-113810",
+      "title": "Word Frequency Counter CLI",
+      "description": "Builds a small Python CLI that reads a text file and prints the top word frequencies as an aligned table, then runs it on a sample text.",
+      "date": "2026-12-18T11:38:19Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261218-113810",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.8,
+      "cast": "automation-20261218-113810/automation-20261218-113810.cast",
+      "gif": "automation-20261218-113810/automation-20261218-113810.gif",
+      "thumb": "automation-20261218-113810/automation-20261218-113810.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261218-113810/automation-20261218-113810.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261218-113810/automation-20261218-113810.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261218-113810/automation-20261218-113810.png"
+    },
+    {
+      "id": "data-20261218-113721",
+      "title": "Coffee Roast Profile Report",
+      "description": "Invent a small inline CSV of coffee bean roast batches and compute a clean terminal report ranking roasts by cupping score with average weight loss and roast-time statistics.",
+      "date": "2026-12-18T11:37:30Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261218-113721",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.1,
+      "cast": "data-20261218-113721/data-20261218-113721.cast",
+      "gif": "data-20261218-113721/data-20261218-113721.gif",
+      "thumb": "data-20261218-113721/data-20261218-113721.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261218-113721/data-20261218-113721.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261218-113721/data-20261218-113721.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261218-113721/data-20261218-113721.png"
+    },
+    {
+      "id": "algorithms-20261218-113638",
+      "title": "Kadane Maximum Subarray Demo",
+      "description": "Implements Kadane's algorithm from scratch to find the maximum-sum contiguous subarray of a stock price-change array, printing the winning subarray, its sum, and the indices.",
+      "date": "2026-12-18T11:36:47Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261218-113638",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 24.2,
+      "cast": "algorithms-20261218-113638/algorithms-20261218-113638.cast",
+      "gif": "algorithms-20261218-113638/algorithms-20261218-113638.gif",
+      "thumb": "algorithms-20261218-113638/algorithms-20261218-113638.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261218-113638/algorithms-20261218-113638.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261218-113638/algorithms-20261218-113638.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261218-113638/algorithms-20261218-113638.png"
+    },
+    {
+      "id": "testing-20261218-113553",
+      "title": "ISBN-13 Validator With Tests",
+      "description": "AMI writes a small ISBN-13 checksum validator and a pytest suite covering valid codes, bad check digits, and malformed input, then runs the tests and prints the passing result.",
+      "date": "2026-12-18T11:36:02Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261218-113553",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 25.4,
+      "cast": "testing-20261218-113553/testing-20261218-113553.cast",
+      "gif": "testing-20261218-113553/testing-20261218-113553.gif",
+      "thumb": "testing-20261218-113553/testing-20261218-113553.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261218-113553/testing-20261218-113553.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261218-113553/testing-20261218-113553.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261218-113553/testing-20261218-113553.png"
+    },
     {
       "id": "integrations-20261217-121549",
       "title": "Kali Nmap Port 39249 Probe",

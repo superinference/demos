@@ -1,7 +1,175 @@
 {
-  "generated": "2026-12-18T12:07:12Z",
+  "generated": "2026-12-19T11:26:26Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261219-112334",
+      "title": "Kali Nmap Port 59255 Probe",
+      "description": "Uses the Kali MCP server to run an nmap TCP scan of port 59255 on 172.18.0.1 and prints a clear open/closed verdict.",
+      "date": "2026-12-19T11:23:43Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261219-112334",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 32.7,
+      "cast": "integrations-20261219-112334/integrations-20261219-112334.cast",
+      "gif": "integrations-20261219-112334/integrations-20261219-112334.gif",
+      "thumb": "integrations-20261219-112334/integrations-20261219-112334.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261219-112334/integrations-20261219-112334.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261219-112334/integrations-20261219-112334.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261219-112334/integrations-20261219-112334.png"
+    },
+    {
+      "id": "miscellaneous-20261219-110302",
+      "title": "Turing Machine Busy Beaver Hunt",
+      "description": "Builds a small Turing machine simulator from scratch, searches for Busy Beaver champions across 2- and 3-state machines, and prints a ranked leaderboard with the winning machine's tape trace.",
+      "date": "2026-12-19T11:03:12Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261219-110302",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 198.0,
+      "cast": "miscellaneous-20261219-110302/miscellaneous-20261219-110302.cast",
+      "gif": "miscellaneous-20261219-110302/miscellaneous-20261219-110302.gif",
+      "thumb": "miscellaneous-20261219-110302/miscellaneous-20261219-110302.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261219-110302/miscellaneous-20261219-110302.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261219-110302/miscellaneous-20261219-110302.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261219-110302/miscellaneous-20261219-110302.png"
+    },
+    {
+      "id": "automation-20261219-105943",
+      "title": "Unit-Aware Recipe Scaler CLI",
+      "description": "Builds a small Python CLI that parses a recipe with mixed units (cups, grams, tablespoons), scales it by any factor, and prints a clean converted ingredient table. Runs it end to end on a sample recipe to show the scaled output.",
+      "date": "2026-12-19T10:59:53Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261219-105943",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 46.2,
+      "cast": "automation-20261219-105943/automation-20261219-105943.cast",
+      "gif": "automation-20261219-105943/automation-20261219-105943.gif",
+      "thumb": "automation-20261219-105943/automation-20261219-105943.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261219-105943/automation-20261219-105943.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261219-105943/automation-20261219-105943.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261219-105943/automation-20261219-105943.png"
+    },
+    {
+      "id": "data-20261219-105851",
+      "title": "Craft Beer Brewery Batch Report",
+      "description": "AMI invents a small inline JSON dataset of brewery batches, then computes a clean terminal report ranking batches by efficiency and flagging outliers.",
+      "date": "2026-12-19T10:59:01Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261219-105851",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.4,
+      "cast": "data-20261219-105851/data-20261219-105851.cast",
+      "gif": "data-20261219-105851/data-20261219-105851.gif",
+      "thumb": "data-20261219-105851/data-20261219-105851.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261219-105851/data-20261219-105851.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261219-105851/data-20261219-105851.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261219-105851/data-20261219-105851.png"
+    },
+    {
+      "id": "algorithms-20261219-105804",
+      "title": "A* Grid Pathfinding Demo",
+      "description": "Implements A* search from scratch on a weighted grid with obstacles, then prints the optimal path and its total cost.",
+      "date": "2026-12-19T10:58:14Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261219-105804",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.7,
+      "cast": "algorithms-20261219-105804/algorithms-20261219-105804.cast",
+      "gif": "algorithms-20261219-105804/algorithms-20261219-105804.gif",
+      "thumb": "algorithms-20261219-105804/algorithms-20261219-105804.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261219-105804/algorithms-20261219-105804.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261219-105804/algorithms-20261219-105804.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261219-105804/algorithms-20261219-105804.png"
+    },
+    {
+      "id": "testing-20261219-105713",
+      "title": "EAN-13 Barcode Check Digit With Tests",
+      "description": "AMI writes a small EAN-13 barcode check-digit utility plus a pytest suite covering valid codes, bad check digits, and malformed input, then runs the tests and prints the passing summary.",
+      "date": "2026-12-19T10:57:23Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261219-105713",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.3,
+      "cast": "testing-20261219-105713/testing-20261219-105713.cast",
+      "gif": "testing-20261219-105713/testing-20261219-105713.gif",
+      "thumb": "testing-20261219-105713/testing-20261219-105713.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261219-105713/testing-20261219-105713.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261219-105713/testing-20261219-105713.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261219-105713/testing-20261219-105713.png"
+    },
+    {
+      "id": "refactoring-20261219-105541",
+      "title": "Refactor Slow Levenshtein Spell Checker",
+      "description": "A messy, quadratic edit-distance spell checker is refactored into a clean, faster implementation, with before/after outputs diffed and timings compared to prove identical results.",
+      "date": "2026-12-19T10:55:51Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261219-105541",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 60.3,
+      "cast": "refactoring-20261219-105541/refactoring-20261219-105541.cast",
+      "gif": "refactoring-20261219-105541/refactoring-20261219-105541.gif",
+      "thumb": "refactoring-20261219-105541/refactoring-20261219-105541.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261219-105541/refactoring-20261219-105541.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261219-105541/refactoring-20261219-105541.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261219-105541/refactoring-20261219-105541.png"
+    },
+    {
+      "id": "debugging-20261219-105450",
+      "title": "Fix Boundary Bug in Elevator Scheduler",
+      "description": "A short Python elevator dispatch script mishandles the top-floor boundary, so a request for the highest floor is never served. AMI reproduces the failure, diagnoses the boundary condition, fixes it, and re-runs to show the request now completes.",
+      "date": "2026-12-19T10:55:00Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261219-105450",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.9,
+      "cast": "debugging-20261219-105450/debugging-20261219-105450.cast",
+      "gif": "debugging-20261219-105450/debugging-20261219-105450.gif",
+      "thumb": "debugging-20261219-105450/debugging-20261219-105450.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261219-105450/debugging-20261219-105450.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261219-105450/debugging-20261219-105450.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261219-105450/debugging-20261219-105450.png"
+    },
     {
       "id": "integrations-20261218-114305",
       "title": "Cognitive Runbook for Markdown Formatter",

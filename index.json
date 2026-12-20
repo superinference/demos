@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T09:50:48Z",
+  "generated": "2026-12-20T13:09:47Z",
   "repo": "superinference/demos",
   "demos": [
     {
@@ -22,27 +22,6 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261219-112334/integrations-20261219-112334.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261219-112334/integrations-20261219-112334.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261219-112334/integrations-20261219-112334.png"
-    },
-    {
-      "id": "miscellaneous-20261219-110302",
-      "title": "Turing Machine Busy Beaver Hunt",
-      "description": "Builds a small Turing machine simulator from scratch, searches for Busy Beaver champions across 2- and 3-state machines, and prints a ranked leaderboard with the winning machine's tape trace.",
-      "date": "2026-12-19T11:03:12Z",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "scene": "miscellaneous-20261219-110302",
-      "provider": "deepseek",
-      "model": "deepseek-chat",
-      "cols": 100,
-      "rows": 30,
-      "duration": 198.0,
-      "cast": "miscellaneous-20261219-110302/miscellaneous-20261219-110302.cast",
-      "gif": "miscellaneous-20261219-110302/miscellaneous-20261219-110302.gif",
-      "thumb": "miscellaneous-20261219-110302/miscellaneous-20261219-110302.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261219-110302/miscellaneous-20261219-110302.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261219-110302/miscellaneous-20261219-110302.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261219-110302/miscellaneous-20261219-110302.png"
     },
     {
       "id": "automation-20261219-105943",
@@ -736,27 +715,6 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-144915/testing-20261216-144915.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-144915/testing-20261216-144915.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261216-144915/testing-20261216-144915.png"
-    },
-    {
-      "id": "refactoring-20261216-144349",
-      "title": "Refactor Slow Run-Length Encoder",
-      "description": "AMI writes a naive quadratic run-length encoder for a log-compression task, then refactors it to a single linear pass and proves the encoded output is byte-identical while showing the before/after timing speedup.",
-      "date": "2026-12-16T14:43:59Z",
-      "categories": [
-        "Refactoring"
-      ],
-      "scene": "refactoring-20261216-144349",
-      "provider": "deepseek",
-      "model": "deepseek-chat",
-      "cols": 100,
-      "rows": 30,
-      "duration": 197.7,
-      "cast": "refactoring-20261216-144349/refactoring-20261216-144349.cast",
-      "gif": "refactoring-20261216-144349/refactoring-20261216-144349.gif",
-      "thumb": "refactoring-20261216-144349/refactoring-20261216-144349.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-144349/refactoring-20261216-144349.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-144349/refactoring-20261216-144349.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261216-144349/refactoring-20261216-144349.png"
     },
     {
       "id": "debugging-20261216-144253",
@@ -1599,27 +1557,6 @@
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261209-103105/testing-20261209-103105.png"
     },
     {
-      "id": "integrations-20261113-181414-g5-25",
-      "title": "Impeccable Button Restyle Demo",
-      "description": "Shows AMI invoking its built-in 'impeccable' design skill to restyle a plain HTML button into a polished, accessible component, producing a self-contained index.html.",
-      "date": "2026-11-13T18:15:11Z",
-      "categories": [
-        "Integrations"
-      ],
-      "scene": "integrations-20261113-181414-g5-25",
-      "provider": "anthropic-vertex",
-      "model": "claude-opus-4-8",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.6,
-      "cast": "integrations-20261113-181414-g5-25/integrations-20261113-181414-g5-25.cast",
-      "gif": "integrations-20261113-181414-g5-25/integrations-20261113-181414-g5-25.gif",
-      "thumb": "integrations-20261113-181414-g5-25/integrations-20261113-181414-g5-25.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261113-181414-g5-25/integrations-20261113-181414-g5-25.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261113-181414-g5-25/integrations-20261113-181414-g5-25.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261113-181414-g5-25/integrations-20261113-181414-g5-25.png"
-    },
-    {
       "id": "miscellaneous-20261113-175544-g5-18",
       "title": "Raycast ASCII Scene Renderer",
       "description": "AMI designs a tiny raymarching engine in Python from scratch, renders a 3D scene with spheres and shadows to ASCII art, and prints the final frame to the terminal — demonstrating code generation, math, debugging, and visual output with zero dependencies.",
@@ -1639,27 +1576,6 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-175544-g5-18/miscellaneous-20261113-175544-g5-18.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-175544-g5-18/miscellaneous-20261113-175544-g5-18.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-175544-g5-18/miscellaneous-20261113-175544-g5-18.png"
-    },
-    {
-      "id": "miscellaneous-20261113-175544-g5-19",
-      "title": "Quine Ouroboros in Three Languages",
-      "description": "Builds a Python script that generates a Ruby script that generates a Bash script that regenerates the original Python source — a three-language quine cycle — then runs the full loop and diffs to prove the cycle is perfect.",
-      "date": "2026-11-13T17:56:25Z",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "scene": "miscellaneous-20261113-175544-g5-19",
-      "provider": "anthropic-vertex",
-      "model": "claude-haiku-4-5",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.2,
-      "cast": "miscellaneous-20261113-175544-g5-19/miscellaneous-20261113-175544-g5-19.cast",
-      "gif": "miscellaneous-20261113-175544-g5-19/miscellaneous-20261113-175544-g5-19.gif",
-      "thumb": "miscellaneous-20261113-175544-g5-19/miscellaneous-20261113-175544-g5-19.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-175544-g5-19/miscellaneous-20261113-175544-g5-19.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-175544-g5-19/miscellaneous-20261113-175544-g5-19.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-175544-g5-19/miscellaneous-20261113-175544-g5-19.png"
     },
     {
       "id": "algorithms-20261113-174939-g5-10",
@@ -1998,27 +1914,6 @@
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261113-160333-g4-7/testing-20261113-160333-g4-7.png"
     },
     {
-      "id": "refactoring-20261113-155340-g4-3",
-      "title": "Refactor repetitive function into helpers",
-      "description": "AMI takes a single Python file with a long, repetitive function full of duplicated logic, refactors it into clean small helpers, runs tests to prove behavior is identical, and prints a before/after summary.",
-      "date": "2026-11-13T15:54:44Z",
-      "categories": [
-        "Refactoring"
-      ],
-      "scene": "refactoring-20261113-155340-g4-3",
-      "provider": "anthropic-vertex",
-      "model": "claude-haiku-4-5",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.6,
-      "cast": "refactoring-20261113-155340-g4-3/refactoring-20261113-155340-g4-3.cast",
-      "gif": "refactoring-20261113-155340-g4-3/refactoring-20261113-155340-g4-3.gif",
-      "thumb": "refactoring-20261113-155340-g4-3/refactoring-20261113-155340-g4-3.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261113-155340-g4-3/refactoring-20261113-155340-g4-3.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261113-155340-g4-3/refactoring-20261113-155340-g4-3.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261113-155340-g4-3/refactoring-20261113-155340-g4-3.png"
-    },
-    {
       "id": "refactoring-20261113-155340-g4-4",
       "title": "Refactor Nested Conditionals Data-Driven",
       "description": "AMI rewrites a function full of nested if/elif/else blocks into a clean dictionary-lookup approach, then runs both versions to prove the output is identical.",
@@ -2250,27 +2145,6 @@
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261113-135055-1/debugging-20261113-135055-1.png"
     },
     {
-      "id": "miscellaneous-20261113-125004-27",
-      "title": "Maze Solver with ASCII Heatmap",
-      "description": "Generates a random maze, solves it with BFS, then prints the maze overlaid with a distance heatmap showing how far each cell is from the start — combining procedural generation, graph search, and colorful terminal visualization in one script.",
-      "date": "2026-11-13T12:50:29Z",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "scene": "miscellaneous-20261113-125004-27",
-      "provider": "anthropic-vertex",
-      "model": "claude-opus-4-8",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.6,
-      "cast": "miscellaneous-20261113-125004-27/miscellaneous-20261113-125004-27.cast",
-      "gif": "miscellaneous-20261113-125004-27/miscellaneous-20261113-125004-27.gif",
-      "thumb": "miscellaneous-20261113-125004-27/miscellaneous-20261113-125004-27.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-125004-27/miscellaneous-20261113-125004-27.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-125004-27/miscellaneous-20261113-125004-27.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-125004-27/miscellaneous-20261113-125004-27.png"
-    },
-    {
       "id": "automation-20261113-124815-26",
       "title": "README for a morse encoder",
       "description": "AMI writes a small Python script that encodes text to Morse code, then generates a concise README documenting its usage, and prints the README to the terminal.",
@@ -2292,27 +2166,6 @@
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261113-124815-26/automation-20261113-124815-26.png"
     },
     {
-      "id": "automation-20261113-124802-24",
-      "title": "Git diff of Morse encoder",
-      "description": "Initializes a git repo, commits a Python Morse code encoder that handles letters only, then extends it to support digits and punctuation in a second commit, and finishes by showing the git log and the diff between the two commits.",
-      "date": "2026-11-13T12:49:03Z",
-      "categories": [
-        "Automation"
-      ],
-      "scene": "automation-20261113-124802-24",
-      "provider": "anthropic-vertex",
-      "model": "claude-opus-4-8",
-      "cols": 100,
-      "rows": 30,
-      "duration": 318.1,
-      "cast": "automation-20261113-124802-24/automation-20261113-124802-24.cast",
-      "gif": "automation-20261113-124802-24/automation-20261113-124802-24.gif",
-      "thumb": "automation-20261113-124802-24/automation-20261113-124802-24.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261113-124802-24/automation-20261113-124802-24.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261113-124802-24/automation-20261113-124802-24.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261113-124802-24/automation-20261113-124802-24.png"
-    },
-    {
       "id": "automation-20261113-124732-22",
       "title": "CLI Duplicate File Finder",
       "description": "Builds a Python CLI tool that scans a directory for duplicate files by SHA-256 content hash, then runs it on a sample folder with planted duplicates to print a clear grouped summary.",
@@ -2332,27 +2185,6 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261113-124732-22/automation-20261113-124732-22.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261113-124732-22/automation-20261113-124732-22.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261113-124732-22/automation-20261113-124732-22.png"
-    },
-    {
-      "id": "data-20261113-124724-21",
-      "title": "JSON to Habitat Survey Report",
-      "description": "Parses inline JSON describing a wildlife habitat survey and produces a formatted summary report with species counts, threat levels, and conservation status.",
-      "date": "2026-11-13T12:48:25Z",
-      "categories": [
-        "Data"
-      ],
-      "scene": "data-20261113-124724-21",
-      "provider": "anthropic-vertex",
-      "model": "claude-opus-4-8",
-      "cols": 100,
-      "rows": 30,
-      "duration": 119.3,
-      "cast": "data-20261113-124724-21/data-20261113-124724-21.cast",
-      "gif": "data-20261113-124724-21/data-20261113-124724-21.gif",
-      "thumb": "data-20261113-124724-21/data-20261113-124724-21.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261113-124724-21/data-20261113-124724-21.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261113-124724-21/data-20261113-124724-21.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261113-124724-21/data-20261113-124724-21.png"
     },
     {
       "id": "data-20261113-124711-20",
@@ -2458,27 +2290,6 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261113-124123-14/algorithms-20261113-124123-14.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261113-124123-14/algorithms-20261113-124123-14.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261113-124123-14/algorithms-20261113-124123-14.png"
-    },
-    {
-      "id": "testing-20261113-124123-11",
-      "title": "Edge-case tests expose interval bug",
-      "description": "AMI writes edge-case tests for a time-interval overlap function, discovers it mishandles zero-length (instantaneous) intervals and abutting boundaries, then fixes the function so all tests pass.",
-      "date": "2026-11-13T12:42:19Z",
-      "categories": [
-        "Testing"
-      ],
-      "scene": "testing-20261113-124123-11",
-      "provider": "anthropic-vertex",
-      "model": "claude-haiku-4-5",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.3,
-      "cast": "testing-20261113-124123-11/testing-20261113-124123-11.cast",
-      "gif": "testing-20261113-124123-11/testing-20261113-124123-11.gif",
-      "thumb": "testing-20261113-124123-11/testing-20261113-124123-11.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261113-124123-11/testing-20261113-124123-11.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261113-124123-11/testing-20261113-124123-11.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261113-124123-11/testing-20261113-124123-11.png"
     },
     {
       "id": "algorithms-20261113-124123-15",
@@ -2901,48 +2712,6 @@
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261113-115335-16/algorithms-20261113-115335-16.png"
     },
     {
-      "id": "refactoring-20261113-114841-5",
-      "title": "Refactor Repetitive Recipe Nutrition Parser",
-      "description": "AMI refactors a monolithic function that parses and scores multiple recipe formats with duplicated validation, unit conversion, and scoring logic into clean composable helpers, then runs tests proving identical output.",
-      "date": "2026-11-13T11:49:43Z",
-      "categories": [
-        "Refactoring"
-      ],
-      "scene": "refactoring-20261113-114841-5",
-      "provider": "anthropic-vertex",
-      "model": "claude-haiku-4-5",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.8,
-      "cast": "refactoring-20261113-114841-5/refactoring-20261113-114841-5.cast",
-      "gif": "refactoring-20261113-114841-5/refactoring-20261113-114841-5.gif",
-      "thumb": "refactoring-20261113-114841-5/refactoring-20261113-114841-5.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261113-114841-5/refactoring-20261113-114841-5.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261113-114841-5/refactoring-20261113-114841-5.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261113-114841-5/refactoring-20261113-114841-5.png"
-    },
-    {
-      "id": "debugging-20261113-114841-2",
-      "title": "Fix Silent Matrix Rotation Bug",
-      "description": "AMI discovers a matrix rotation function that silently produces wrong output because it confuses row/column indices during in-place transposition, fixes the comparison bug, and verifies with a visual before/after grid.",
-      "date": "2026-11-13T11:49:40Z",
-      "categories": [
-        "Debugging"
-      ],
-      "scene": "debugging-20261113-114841-2",
-      "provider": "anthropic-vertex",
-      "model": "claude-haiku-4-5",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.7,
-      "cast": "debugging-20261113-114841-2/debugging-20261113-114841-2.cast",
-      "gif": "debugging-20261113-114841-2/debugging-20261113-114841-2.gif",
-      "thumb": "debugging-20261113-114841-2/debugging-20261113-114841-2.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261113-114841-2/debugging-20261113-114841-2.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261113-114841-2/debugging-20261113-114841-2.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261113-114841-2/debugging-20261113-114841-2.png"
-    },
-    {
       "id": "algorithms-20261113-114841-15",
       "title": "DP Wildcard Pattern Matching",
       "description": "AMI implements a dynamic-programming wildcard pattern matcher supporting '?' (single char) and '*' (any sequence), then runs it against a set of filenames and glob patterns, printing a color-coded match matrix.",
@@ -3090,27 +2859,6 @@
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261113-114841-6/refactoring-20261113-114841-6.png"
     },
     {
-      "id": "debugging-20261113-114841-3",
-      "title": "Fix YAML deserialization RCE vulnerability",
-      "description": "AMI reviews a Python inventory-loader script that uses yaml.load() with FullLoader on untrusted input, allowing arbitrary object instantiation. It patches the code to use yaml.safe_load(), then demonstrates that a malicious YAML payload is safely rejected.",
-      "date": "2026-11-13T11:49:06Z",
-      "categories": [
-        "Debugging"
-      ],
-      "scene": "debugging-20261113-114841-3",
-      "provider": "anthropic-vertex",
-      "model": "claude-opus-4-8",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.6,
-      "cast": "debugging-20261113-114841-3/debugging-20261113-114841-3.cast",
-      "gif": "debugging-20261113-114841-3/debugging-20261113-114841-3.gif",
-      "thumb": "debugging-20261113-114841-3/debugging-20261113-114841-3.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261113-114841-3/debugging-20261113-114841-3.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261113-114841-3/debugging-20261113-114841-3.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261113-114841-3/debugging-20261113-114841-3.png"
-    },
-    {
       "id": "debugging-20261113-114841-1",
       "title": "Fix crashed recipe scaling script",
       "description": "AMI finds a Python script that crashes when scaling recipe ingredients by a fractional multiplier due to a type mismatch in unit conversion, diagnoses the traceback, fixes the root cause, and re-runs to show correctly scaled output.",
@@ -3151,27 +2899,6 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261113-114841-12/testing-20261113-114841-12.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261113-114841-12/testing-20261113-114841-12.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261113-114841-12/testing-20261113-114841-12.png"
-    },
-    {
-      "id": "miscellaneous-20261113-094411-29",
-      "title": "Polyglot Maze Solver Suite",
-      "description": "AMI creates a random maze generator in Python, a Rust maze solver using BFS, and a shell script that orchestrates both—generating a maze, solving it, and printing the solution path overlaid on the maze with ANSI color highlights.",
-      "date": "2026-11-13T09:45:08Z",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "scene": "miscellaneous-20261113-094411-29",
-      "provider": "anthropic-vertex",
-      "model": "claude-haiku-4-5",
-      "cols": 100,
-      "rows": 30,
-      "duration": 317.7,
-      "cast": "miscellaneous-20261113-094411-29/miscellaneous-20261113-094411-29.cast",
-      "gif": "miscellaneous-20261113-094411-29/miscellaneous-20261113-094411-29.gif",
-      "thumb": "miscellaneous-20261113-094411-29/miscellaneous-20261113-094411-29.png",
-      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-094411-29/miscellaneous-20261113-094411-29.cast",
-      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-094411-29/miscellaneous-20261113-094411-29.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261113-094411-29/miscellaneous-20261113-094411-29.png"
     },
     {
       "id": "automation-20261113-094239-26",

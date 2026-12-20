@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:26:26Z",
+  "generated": "2026-12-20T09:50:48Z",
   "repo": "superinference/demos",
   "demos": [
     {
@@ -169,6 +169,27 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261219-105450/debugging-20261219-105450.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261219-105450/debugging-20261219-105450.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261219-105450/debugging-20261219-105450.png"
+    },
+    {
+      "id": "walkthrough-20261219-072347",
+      "title": "Parse Durations With AMI",
+      "description": "A short terminal walkthrough where AMI plans, builds, tests, and fixes a Python duration parser that converts strings like 1h30m into seconds. Each step ends with a clear, readable result in the terminal.",
+      "date": "2026-12-19T07:23:57Z",
+      "categories": [
+        "Walkthrough"
+      ],
+      "scene": "walkthrough-20261219-072347",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 1846.8,
+      "cast": "walkthrough-20261219-072347/walkthrough-20261219-072347.cast",
+      "gif": "walkthrough-20261219-072347/walkthrough-20261219-072347.gif",
+      "thumb": "walkthrough-20261219-072347/walkthrough-20261219-072347.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261219-072347/walkthrough-20261219-072347.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261219-072347/walkthrough-20261219-072347.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261219-072347/walkthrough-20261219-072347.png"
     },
     {
       "id": "integrations-20261218-114305",

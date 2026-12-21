@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:55:18Z",
+  "generated": "2026-12-21T16:25:52Z",
   "repo": "superinference/demos",
   "demos": [
     {
@@ -169,6 +169,90 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261221-132215/debugging-20261221-132215.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261221-132215/debugging-20261221-132215.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261221-132215/debugging-20261221-132215.png"
+    },
+    {
+      "id": "multi-agent-20261221-101703",
+      "title": "Steer a teammate mid-flight",
+      "description": "A team is created and a background implementer is launched on a tiny Python task, then steered mid-flight with one extra requirement via send_message. The demo finishes by running the teammate's test to confirm the late requirement was met and printing a one-line result.",
+      "date": "2026-12-21T10:17:07Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261221-101703",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 104.8,
+      "cast": "multi-agent-20261221-101703/multi-agent-20261221-101703.cast",
+      "gif": "multi-agent-20261221-101703/multi-agent-20261221-101703.gif",
+      "thumb": "multi-agent-20261221-101703/multi-agent-20261221-101703.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-101703/multi-agent-20261221-101703.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-101703/multi-agent-20261221-101703.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-101703/multi-agent-20261221-101703.png"
+    },
+    {
+      "id": "multi-agent-20261221-100927",
+      "title": "Team competing-hypotheses bug fix",
+      "description": "Two background teammates each test a different suspected cause of a bug in a tiny Python script, reporting back so the agent can confirm the real cause, fix it, rerun the script, and delete the team.",
+      "date": "2026-12-21T10:09:32Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261221-100927",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 67.3,
+      "cast": "multi-agent-20261221-100927/multi-agent-20261221-100927.cast",
+      "gif": "multi-agent-20261221-100927/multi-agent-20261221-100927.gif",
+      "thumb": "multi-agent-20261221-100927/multi-agent-20261221-100927.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-100927/multi-agent-20261221-100927.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-100927/multi-agent-20261221-100927.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-100927/multi-agent-20261221-100927.png"
+    },
+    {
+      "id": "multi-agent-20261221-095409",
+      "title": "Team build-and-review loop demo",
+      "description": "Shows AMI creating a team, delegating a tiny function plus test to a named implementer, getting one concrete review comment from a separate named reviewer, applying the fix, running the test, and deleting the team.",
+      "date": "2026-12-21T09:54:12Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261221-095409",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 75.0,
+      "cast": "multi-agent-20261221-095409/multi-agent-20261221-095409.cast",
+      "gif": "multi-agent-20261221-095409/multi-agent-20261221-095409.gif",
+      "thumb": "multi-agent-20261221-095409/multi-agent-20261221-095409.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-095409/multi-agent-20261221-095409.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-095409/multi-agent-20261221-095409.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-095409/multi-agent-20261221-095409.png"
+    },
+    {
+      "id": "multi-agent-20261221-095234",
+      "title": "Two-Teammate Parser and Formatter Build",
+      "description": "A lead agent spins up a team with two background teammates that build a tiny key=value parser and formatter in parallel, integrates both halves into one combined test that prints a readable result, then deletes the team.",
+      "date": "2026-12-21T09:52:40Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261221-095234",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 67.6,
+      "cast": "multi-agent-20261221-095234/multi-agent-20261221-095234.cast",
+      "gif": "multi-agent-20261221-095234/multi-agent-20261221-095234.gif",
+      "thumb": "multi-agent-20261221-095234/multi-agent-20261221-095234.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-095234/multi-agent-20261221-095234.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-095234/multi-agent-20261221-095234.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261221-095234/multi-agent-20261221-095234.png"
     },
     {
       "id": "integrations-20261219-112334",

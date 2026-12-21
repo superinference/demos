@@ -1,7 +1,175 @@
 {
-  "generated": "2026-12-20T13:09:47Z",
+  "generated": "2026-12-21T13:55:18Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "sessions-20261221-135140",
+      "title": "Inventory Tracker Low-Stock Alert",
+      "description": "Resuming a session on a tiny inventory tracker, the agent inspects the existing add/remove/list code, adds a low-stock alert feature, and runs it to show the result.",
+      "date": "2026-12-21T13:51:52Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261221-135140",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.8,
+      "cast": "sessions-20261221-135140/sessions-20261221-135140.cast",
+      "gif": "sessions-20261221-135140/sessions-20261221-135140.gif",
+      "thumb": "sessions-20261221-135140/sessions-20261221-135140.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261221-135140/sessions-20261221-135140.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261221-135140/sessions-20261221-135140.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261221-135140/sessions-20261221-135140.png"
+    },
+    {
+      "id": "integrations-20261221-135031",
+      "title": "Kali Nmap Port 52805 Fingerprint",
+      "description": "Uses the Kali MCP server to run nmap -sV against TCP port 52805 on 172.18.0.1 and prints the detected service and version.",
+      "date": "2026-12-21T13:50:43Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261221-135031",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.7,
+      "cast": "integrations-20261221-135031/integrations-20261221-135031.cast",
+      "gif": "integrations-20261221-135031/integrations-20261221-135031.gif",
+      "thumb": "integrations-20261221-135031/integrations-20261221-135031.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261221-135031/integrations-20261221-135031.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261221-135031/integrations-20261221-135031.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261221-135031/integrations-20261221-135031.png"
+    },
+    {
+      "id": "integrations-20261221-134239",
+      "title": "Cognitive Runbook for Task Scheduler",
+      "description": "AMI invokes its cognitive-doc-design skill to write a concise troubleshooting runbook for a task scheduler, then runs a tiny self-contained check script that prints the runbook's section outline and a sample triage decision to the terminal.",
+      "date": "2026-12-21T13:42:52Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261221-134239",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 33.7,
+      "cast": "integrations-20261221-134239/integrations-20261221-134239.cast",
+      "gif": "integrations-20261221-134239/integrations-20261221-134239.gif",
+      "thumb": "integrations-20261221-134239/integrations-20261221-134239.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261221-134239/integrations-20261221-134239.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261221-134239/integrations-20261221-134239.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261221-134239/integrations-20261221-134239.png"
+    },
+    {
+      "id": "automation-20261221-133054",
+      "title": "Run-Length Encoder CLI",
+      "description": "Builds a small run-length encoding CLI that compresses and decompresses text, then runs it on a sample string to print the encoded form and the round-tripped original.",
+      "date": "2026-12-21T13:31:03Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261221-133054",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.4,
+      "cast": "automation-20261221-133054/automation-20261221-133054.cast",
+      "gif": "automation-20261221-133054/automation-20261221-133054.gif",
+      "thumb": "automation-20261221-133054/automation-20261221-133054.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261221-133054/automation-20261221-133054.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261221-133054/automation-20261221-133054.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261221-133054/automation-20261221-133054.png"
+    },
+    {
+      "id": "data-20261221-132951",
+      "title": "National Park Trail Conditions Report",
+      "description": "Creates a small inline JSON dataset of national park trails with distance, elevation gain, and condition ratings, then computes a ranked summary table with per-park statistics and a concise human-readable report.",
+      "date": "2026-12-21T13:30:00Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261221-132951",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 36.3,
+      "cast": "data-20261221-132951/data-20261221-132951.cast",
+      "gif": "data-20261221-132951/data-20261221-132951.gif",
+      "thumb": "data-20261221-132951/data-20261221-132951.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261221-132951/data-20261221-132951.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261221-132951/data-20261221-132951.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261221-132951/data-20261221-132951.png"
+    },
+    {
+      "id": "algorithms-20261221-132903",
+      "title": "Topological Sort Course Planner",
+      "description": "Implements Kahn's algorithm from scratch to topologically sort a small course-prerequisite graph, then prints the valid course order and detects a cycle in a second graph.",
+      "date": "2026-12-21T13:29:13Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261221-132903",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 24.7,
+      "cast": "algorithms-20261221-132903/algorithms-20261221-132903.cast",
+      "gif": "algorithms-20261221-132903/algorithms-20261221-132903.gif",
+      "thumb": "algorithms-20261221-132903/algorithms-20261221-132903.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261221-132903/algorithms-20261221-132903.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261221-132903/algorithms-20261221-132903.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261221-132903/algorithms-20261221-132903.png"
+    },
+    {
+      "id": "refactoring-20261221-132422",
+      "title": "Refactor Slow Run-Length Encoder",
+      "description": "Write a messy, deeply nested run-length encoder for a small text sample, then refactor it into clean helpers and prove the encoded output is byte-for-byte identical before and after.",
+      "date": "2026-12-21T13:24:32Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261221-132422",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 43.5,
+      "cast": "refactoring-20261221-132422/refactoring-20261221-132422.cast",
+      "gif": "refactoring-20261221-132422/refactoring-20261221-132422.gif",
+      "thumb": "refactoring-20261221-132422/refactoring-20261221-132422.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261221-132422/refactoring-20261221-132422.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261221-132422/refactoring-20261221-132422.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261221-132422/refactoring-20261221-132422.png"
+    },
+    {
+      "id": "debugging-20261221-132215",
+      "title": "Fix Boundary Bug in Barcode Check Digit",
+      "description": "A short Python script computes EAN-13 check digits but uses the wrong weighting for the final digit, so one barcode validates incorrectly. The demo shows the wrong result next to the expected one, fixes the weighting, and re-runs to confirm the barcode now validates.",
+      "date": "2026-12-21T13:22:24Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261221-132215",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 39.2,
+      "cast": "debugging-20261221-132215/debugging-20261221-132215.cast",
+      "gif": "debugging-20261221-132215/debugging-20261221-132215.gif",
+      "thumb": "debugging-20261221-132215/debugging-20261221-132215.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261221-132215/debugging-20261221-132215.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261221-132215/debugging-20261221-132215.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261221-132215/debugging-20261221-132215.png"
+    },
     {
       "id": "integrations-20261219-112334",
       "title": "Kali Nmap Port 59255 Probe",

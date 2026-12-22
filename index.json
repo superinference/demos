@@ -1,7 +1,70 @@
 {
-  "generated": "2026-12-22T13:46:00Z",
+  "generated": "2026-12-22T14:41:25Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "shell-20261222-143354",
+      "title": "Shell idioms in a yolo session",
+      "description": "A short autonomous AMI walkthrough in an empty directory that exercises common shell idioms one turn at a time: git init, command substitution, redirects with wc, and inspecting /etc/os-release. Each turn ends with a quick, readable terminal result.",
+      "date": "2026-12-22T14:34:00Z",
+      "categories": [
+        "Shell"
+      ],
+      "scene": "shell-20261222-143354",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 54.2,
+      "cast": "shell-20261222-143354/shell-20261222-143354.cast",
+      "gif": "shell-20261222-143354/shell-20261222-143354.gif",
+      "thumb": "shell-20261222-143354/shell-20261222-143354.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/shell-20261222-143354/shell-20261222-143354.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/shell-20261222-143354/shell-20261222-143354.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/shell-20261222-143354/shell-20261222-143354.png"
+    },
+    {
+      "id": "debugging-20261222-141117",
+      "title": "Rewind and undo a bad edit",
+      "description": "A walkthrough of AMI's /rewind and /undo: the agent writes and runs a tiny word-count script, then breaks it on purpose. /rewind drops the bad turn from the conversation and /undo restores the good file on disk, proven by showing and rerunning it.",
+      "date": "2026-12-22T14:11:24Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261222-141117",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 86.1,
+      "cast": "debugging-20261222-141117/debugging-20261222-141117.cast",
+      "gif": "debugging-20261222-141117/debugging-20261222-141117.gif",
+      "thumb": "debugging-20261222-141117/debugging-20261222-141117.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261222-141117/debugging-20261222-141117.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261222-141117/debugging-20261222-141117.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261222-141117/debugging-20261222-141117.png"
+    },
+    {
+      "id": "integrations-20261222-141105",
+      "title": "AMI extensions tour: skills and plugins",
+      "description": "Tours AMI's extension surfaces one command per turn with /skills, /plugin, /mcp, /hooks, /agents and /reload-plugins in an empty offline directory. Then creates a tiny project skill under .ami/skills/ and re-runs /skills to show it was picked up.",
+      "date": "2026-12-22T14:11:17Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261222-141105",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 229.8,
+      "cast": "integrations-20261222-141105/integrations-20261222-141105.cast",
+      "gif": "integrations-20261222-141105/integrations-20261222-141105.gif",
+      "thumb": "integrations-20261222-141105/integrations-20261222-141105.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261222-141105/integrations-20261222-141105.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261222-141105/integrations-20261222-141105.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261222-141105/integrations-20261222-141105.png"
+    },
     {
       "id": "sessions-20261222-133808",
       "title": "Resume Bank Account Session",
@@ -45,6 +108,48 @@
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261222-133643/integrations-20261222-133643.png"
     },
     {
+      "id": "multi-agent-20261222-131920",
+      "title": "Background agent writes tested function",
+      "description": "A single background task agent writes a tiny function and its test while the main agent writes a README, then collects the result and runs the test with visible passing output.",
+      "date": "2026-12-22T13:19:25Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261222-131920",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 50.6,
+      "cast": "multi-agent-20261222-131920/multi-agent-20261222-131920.cast",
+      "gif": "multi-agent-20261222-131920/multi-agent-20261222-131920.gif",
+      "thumb": "multi-agent-20261222-131920/multi-agent-20261222-131920.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-131920/multi-agent-20261222-131920.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-131920/multi-agent-20261222-131920.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-131920/multi-agent-20261222-131920.png"
+    },
+    {
+      "id": "refactoring-20261222-131912",
+      "title": "Reviewing Changes with AMI",
+      "description": "A short walkthrough that initialises a script, introduces one visible bug, and uses /diff, /review, and /security-review to inspect it. AMI then fixes the reported issue and rechecks the final diff.",
+      "date": "2026-12-22T13:19:23Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261222-131912",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 152.9,
+      "cast": "refactoring-20261222-131912/refactoring-20261222-131912.cast",
+      "gif": "refactoring-20261222-131912/refactoring-20261222-131912.gif",
+      "thumb": "refactoring-20261222-131912/refactoring-20261222-131912.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261222-131912/refactoring-20261222-131912.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261222-131912/refactoring-20261222-131912.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261222-131912/refactoring-20261222-131912.png"
+    },
+    {
       "id": "automation-20261222-130743",
       "title": "Tally CLI: Expense Splitter",
       "description": "Build a small Python CLI that splits a shared bill across people with uneven weights and prints a minimal set of who-pays-whom settlements. It runs end to end on a tiny example and prints the final transfer list to the terminal.",
@@ -64,6 +169,27 @@
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261222-130743/automation-20261222-130743.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261222-130743/automation-20261222-130743.gif",
       "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261222-130743/automation-20261222-130743.png"
+    },
+    {
+      "id": "algorithms-20261222-130706",
+      "title": "Code Search in Tiny Project",
+      "description": "Build a three-file Python project, then use AMI's /search, /findfile, and /symbols commands to locate its main entry point. A compact walkthrough of code search commands, one per turn.",
+      "date": "2026-12-22T13:07:25Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261222-130706",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 123.8,
+      "cast": "algorithms-20261222-130706/algorithms-20261222-130706.cast",
+      "gif": "algorithms-20261222-130706/algorithms-20261222-130706.gif",
+      "thumb": "algorithms-20261222-130706/algorithms-20261222-130706.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261222-130706/algorithms-20261222-130706.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261222-130706/algorithms-20261222-130706.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261222-130706/algorithms-20261222-130706.png"
     },
     {
       "id": "data-20261222-130453",

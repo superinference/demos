@@ -1,7 +1,154 @@
 {
-  "generated": "2026-12-22T12:55:01Z",
+  "generated": "2026-12-22T13:46:00Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "sessions-20261222-133808",
+      "title": "Resume Bank Account Session",
+      "description": "Resumes an existing bank-account project, inspects the deposit/withdraw class, adds one small feature (a transfer method), runs a quick script to verify it, and prints a two-line summary of the project and this session's change.",
+      "date": "2026-12-22T13:38:19Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261222-133808",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.0,
+      "cast": "sessions-20261222-133808/sessions-20261222-133808.cast",
+      "gif": "sessions-20261222-133808/sessions-20261222-133808.gif",
+      "thumb": "sessions-20261222-133808/sessions-20261222-133808.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261222-133808/sessions-20261222-133808.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261222-133808/sessions-20261222-133808.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261222-133808/sessions-20261222-133808.png"
+    },
+    {
+      "id": "integrations-20261222-133643",
+      "title": "Kali Nmap Port 41395 Scan",
+      "description": "Uses the Kali MCP server to run an nmap scan of TCP port 41395 on 172.18.0.1, then reports the port state and explains what the result means.",
+      "date": "2026-12-22T13:36:57Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261222-133643",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 45.1,
+      "cast": "integrations-20261222-133643/integrations-20261222-133643.cast",
+      "gif": "integrations-20261222-133643/integrations-20261222-133643.gif",
+      "thumb": "integrations-20261222-133643/integrations-20261222-133643.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261222-133643/integrations-20261222-133643.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261222-133643/integrations-20261222-133643.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261222-133643/integrations-20261222-133643.png"
+    },
+    {
+      "id": "automation-20261222-130743",
+      "title": "Tally CLI: Expense Splitter",
+      "description": "Build a small Python CLI that splits a shared bill across people with uneven weights and prints a minimal set of who-pays-whom settlements. It runs end to end on a tiny example and prints the final transfer list to the terminal.",
+      "date": "2026-12-22T13:07:56Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261222-130743",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 36.6,
+      "cast": "automation-20261222-130743/automation-20261222-130743.cast",
+      "gif": "automation-20261222-130743/automation-20261222-130743.gif",
+      "thumb": "automation-20261222-130743/automation-20261222-130743.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261222-130743/automation-20261222-130743.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261222-130743/automation-20261222-130743.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261222-130743/automation-20261222-130743.png"
+    },
+    {
+      "id": "data-20261222-130453",
+      "title": "Glacier Mass Balance Report",
+      "description": "Creates a small inline CSV of annual glacier mass-balance measurements, computes cumulative loss and per-decade averages, and prints a clean ranked report to the terminal.",
+      "date": "2026-12-22T13:05:06Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261222-130453",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 44.2,
+      "cast": "data-20261222-130453/data-20261222-130453.cast",
+      "gif": "data-20261222-130453/data-20261222-130453.gif",
+      "thumb": "data-20261222-130453/data-20261222-130453.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261222-130453/data-20261222-130453.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261222-130453/data-20261222-130453.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261222-130453/data-20261222-130453.png"
+    },
+    {
+      "id": "testing-20261222-130023",
+      "title": "NATO Phonetic Spelling Encoder",
+      "description": "AMI writes a small NATO phonetic alphabet encoder plus a pytest suite covering punctuation, digits, and case handling, then runs the tests and prints the pass summary.",
+      "date": "2026-12-22T13:00:34Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261222-130023",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.1,
+      "cast": "testing-20261222-130023/testing-20261222-130023.cast",
+      "gif": "testing-20261222-130023/testing-20261222-130023.gif",
+      "thumb": "testing-20261222-130023/testing-20261222-130023.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261222-130023/testing-20261222-130023.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261222-130023/testing-20261222-130023.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261222-130023/testing-20261222-130023.png"
+    },
+    {
+      "id": "refactoring-20261222-125900",
+      "title": "Refactor Slow Topological Sorter",
+      "description": "Write a messy, quadratic build-order sorter for a small dependency graph, then refactor it into a clean linear-time Kahn's algorithm and prove the output order is identical before and after.",
+      "date": "2026-12-22T12:59:11Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261222-125900",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 47.5,
+      "cast": "refactoring-20261222-125900/refactoring-20261222-125900.cast",
+      "gif": "refactoring-20261222-125900/refactoring-20261222-125900.gif",
+      "thumb": "refactoring-20261222-125900/refactoring-20261222-125900.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261222-125900/refactoring-20261222-125900.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261222-125900/refactoring-20261222-125900.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261222-125900/refactoring-20261222-125900.png"
+    },
+    {
+      "id": "debugging-20261222-125803",
+      "title": "Fix Integer Overflow in Loan Amortization",
+      "description": "A small Python loan amortization script miscomputes the final payment due to a rounding/accumulation bug; the demo shows the wrong payoff figure next to the expected one, diagnoses the root cause, fixes it, and re-runs to prove the schedule balances to zero.",
+      "date": "2026-12-22T12:58:14Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261222-125803",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.7,
+      "cast": "debugging-20261222-125803/debugging-20261222-125803.cast",
+      "gif": "debugging-20261222-125803/debugging-20261222-125803.gif",
+      "thumb": "debugging-20261222-125803/debugging-20261222-125803.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261222-125803/debugging-20261222-125803.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261222-125803/debugging-20261222-125803.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261222-125803/debugging-20261222-125803.png"
+    },
     {
       "id": "miscellaneous-20261222-122735",
       "title": "AMI Health and Diagnostics Tour",

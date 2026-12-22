@@ -1,7 +1,70 @@
 {
-  "generated": "2026-12-22T14:41:25Z",
+  "generated": "2026-12-22T20:13:35Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "multi-agent-20261222-200749",
+      "title": "Three-Teammate Bug Hunt Demo",
+      "description": "A 60-90 second autonomous demo where AMI builds a tiny Python project, plants a subtle bug, then dispatches three named teammates in parallel to each audit one module and report an evidence-backed verdict. The guilty teammate fixes it, the suite passes, and the terminal prints which module was faulty and how the other two were ruled out.",
+      "date": "2026-12-22T20:07:53Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261222-200749",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 158.8,
+      "cast": "multi-agent-20261222-200749/multi-agent-20261222-200749.cast",
+      "gif": "multi-agent-20261222-200749/multi-agent-20261222-200749.gif",
+      "thumb": "multi-agent-20261222-200749/multi-agent-20261222-200749.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200749/multi-agent-20261222-200749.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200749/multi-agent-20261222-200749.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200749/multi-agent-20261222-200749.png"
+    },
+    {
+      "id": "multi-agent-20261222-200746",
+      "title": "Two-Agent LRU Cache Review Loop",
+      "description": "A dev and reviewer agent pair build and refine a small LRU cache in parallel, with the reviewer leaving one concrete comment, dev applying it, and the lead verifying via unittest before shutting the team down. It demonstrates team creation, background teammates, and message-driven review in under 90 seconds.",
+      "date": "2026-12-22T20:07:53Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261222-200746",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 181.4,
+      "cast": "multi-agent-20261222-200746/multi-agent-20261222-200746.cast",
+      "gif": "multi-agent-20261222-200746/multi-agent-20261222-200746.gif",
+      "thumb": "multi-agent-20261222-200746/multi-agent-20261222-200746.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200746/multi-agent-20261222-200746.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200746/multi-agent-20261222-200746.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200746/multi-agent-20261222-200746.png"
+    },
+    {
+      "id": "multi-agent-20261222-200744",
+      "title": "Parallel Team Builds Inventory Package",
+      "description": "Three background teammates build and test a small Python inventory package in parallel while the lead writes the README, then the team shuts down and prints a table of each file and how many tests pass.",
+      "date": "2026-12-22T20:07:49Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261222-200744",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 54.3,
+      "cast": "multi-agent-20261222-200744/multi-agent-20261222-200744.cast",
+      "gif": "multi-agent-20261222-200744/multi-agent-20261222-200744.gif",
+      "thumb": "multi-agent-20261222-200744/multi-agent-20261222-200744.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200744/multi-agent-20261222-200744.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200744/multi-agent-20261222-200744.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261222-200744/multi-agent-20261222-200744.png"
+    },
     {
       "id": "shell-20261222-143354",
       "title": "Shell idioms in a yolo session",

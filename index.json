@@ -1,7 +1,112 @@
 {
-  "generated": "2026-12-22T20:13:35Z",
+  "generated": "2026-12-23T13:27:31Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "sessions-20261223-132259",
+      "title": "Resume Temperature Module, Add Kelvin",
+      "description": "Resuming an earlier session, the agent inspects an existing temperature-conversion module and its tests, adds a Kelvin conversion feature, runs the tests to verify it, and prints a two-line summary of the project and the change.",
+      "date": "2026-12-23T13:23:09Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261223-132259",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 24.9,
+      "cast": "sessions-20261223-132259/sessions-20261223-132259.cast",
+      "gif": "sessions-20261223-132259/sessions-20261223-132259.gif",
+      "thumb": "sessions-20261223-132259/sessions-20261223-132259.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261223-132259/sessions-20261223-132259.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261223-132259/sessions-20261223-132259.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261223-132259/sessions-20261223-132259.png"
+    },
+    {
+      "id": "integrations-20261223-130958",
+      "title": "Cognitive Onboarding Guide for TOML Linter",
+      "description": "AMI invokes its cognitive-doc-design skill to write a short onboarding guide for a tiny TOML config linter, then runs the linter on a sample config and prints the guide's quickstart output.",
+      "date": "2026-12-23T13:10:10Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261223-130958",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 41.1,
+      "cast": "integrations-20261223-130958/integrations-20261223-130958.cast",
+      "gif": "integrations-20261223-130958/integrations-20261223-130958.gif",
+      "thumb": "integrations-20261223-130958/integrations-20261223-130958.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261223-130958/integrations-20261223-130958.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261223-130958/integrations-20261223-130958.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261223-130958/integrations-20261223-130958.png"
+    },
+    {
+      "id": "algorithms-20261223-123819",
+      "title": "Interval Scheduling Greedy Demo",
+      "description": "Implements the greedy earliest-finish-time interval scheduling algorithm from scratch and runs it on a small set of meetings to print the maximum non-overlapping schedule.",
+      "date": "2026-12-23T12:38:31Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261223-123819",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.3,
+      "cast": "algorithms-20261223-123819/algorithms-20261223-123819.cast",
+      "gif": "algorithms-20261223-123819/algorithms-20261223-123819.gif",
+      "thumb": "algorithms-20261223-123819/algorithms-20261223-123819.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261223-123819/algorithms-20261223-123819.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261223-123819/algorithms-20261223-123819.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261223-123819/algorithms-20261223-123819.png"
+    },
+    {
+      "id": "refactoring-20261223-123348",
+      "title": "Refactor Slow Bracket Matcher",
+      "description": "Write a slow, deeply nested bracket-matching validator, then refactor it into a clean stack-based checker and prove identical results on a fixed set of test strings.",
+      "date": "2026-12-23T12:33:59Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261223-123348",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.1,
+      "cast": "refactoring-20261223-123348/refactoring-20261223-123348.cast",
+      "gif": "refactoring-20261223-123348/refactoring-20261223-123348.gif",
+      "thumb": "refactoring-20261223-123348/refactoring-20261223-123348.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261223-123348/refactoring-20261223-123348.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261223-123348/refactoring-20261223-123348.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261223-123348/refactoring-20261223-123348.png"
+    },
+    {
+      "id": "debugging-20261223-123246",
+      "title": "Fix Boundary Bug in Run-Length Encoder",
+      "description": "A short Python run-length encoder mishandles the final run, so the demo prints the expected encoding beside the wrong one, diagnoses the boundary error, fixes it, and re-runs to prove the output matches.",
+      "date": "2026-12-23T12:32:58Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261223-123246",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.5,
+      "cast": "debugging-20261223-123246/debugging-20261223-123246.cast",
+      "gif": "debugging-20261223-123246/debugging-20261223-123246.gif",
+      "thumb": "debugging-20261223-123246/debugging-20261223-123246.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261223-123246/debugging-20261223-123246.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261223-123246/debugging-20261223-123246.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261223-123246/debugging-20261223-123246.png"
+    },
     {
       "id": "multi-agent-20261222-200749",
       "title": "Three-Teammate Bug Hunt Demo",

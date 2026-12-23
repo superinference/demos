@@ -1,7 +1,238 @@
 {
-  "generated": "2026-12-23T13:27:31Z",
+  "generated": "2026-12-23T17:12:16Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "multi-agent-20261223-170946",
+      "title": "Team Builds Orchard Package",
+      "description": "Three background agents in parallel build a tiny orchard package — model, JSON store, and text report — each sharing one interface and writing its own unittest, while the lead writes README.md and then runs the tests.",
+      "date": "2026-12-23T17:09:48Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261223-170946",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 59.3,
+      "cast": "multi-agent-20261223-170946/multi-agent-20261223-170946.cast",
+      "gif": "multi-agent-20261223-170946/multi-agent-20261223-170946.gif",
+      "thumb": "multi-agent-20261223-170946/multi-agent-20261223-170946.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-170946/multi-agent-20261223-170946.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-170946/multi-agent-20261223-170946.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-170946/multi-agent-20261223-170946.png"
+    },
+    {
+      "id": "multi-agent-20261223-164320",
+      "title": "Two-Agent Interval Merge Review Loop",
+      "description": "A dev agent writes an interval-merging module with unit tests while a reviewer agent sends one concrete review comment; the dev applies it, re-runs tests, and the team is shut down with a one-line summary of the comment and change.",
+      "date": "2026-12-23T16:43:25Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261223-164320",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 84.2,
+      "cast": "multi-agent-20261223-164320/multi-agent-20261223-164320.cast",
+      "gif": "multi-agent-20261223-164320/multi-agent-20261223-164320.gif",
+      "thumb": "multi-agent-20261223-164320/multi-agent-20261223-164320.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-164320/multi-agent-20261223-164320.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-164320/multi-agent-20261223-164320.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-164320/multi-agent-20261223-164320.png"
+    },
+    {
+      "id": "data-20261223-155754",
+      "title": "Vineyard Harvest Yield Report",
+      "description": "A small inline JSON dataset of vineyard blocks is analyzed to compute yield per acre, rank the blocks, and print an aligned summary table with a concise harvest report.",
+      "date": "2026-12-23T15:57:59Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261223-155754",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 33.4,
+      "cast": "data-20261223-155754/data-20261223-155754.cast",
+      "gif": "data-20261223-155754/data-20261223-155754.gif",
+      "thumb": "data-20261223-155754/data-20261223-155754.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261223-155754/data-20261223-155754.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261223-155754/data-20261223-155754.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261223-155754/data-20261223-155754.png"
+    },
+    {
+      "id": "debugging-20261223-155626",
+      "title": "Fix Token Bucket Refill State Bug",
+      "description": "A tiny Python token-bucket rate limiter with a state bug that lets refilled tokens exceed capacity, admitting far too many requests after a long idle gap. The demo prints the expected and actual allow/deny sequences, diagnoses the uncapped refill, fixes it, and re-runs to prove they match.",
+      "date": "2026-12-23T15:56:33Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261223-155626",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.6,
+      "cast": "debugging-20261223-155626/debugging-20261223-155626.cast",
+      "gif": "debugging-20261223-155626/debugging-20261223-155626.gif",
+      "thumb": "debugging-20261223-155626/debugging-20261223-155626.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261223-155626/debugging-20261223-155626.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261223-155626/debugging-20261223-155626.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261223-155626/debugging-20261223-155626.png"
+    },
+    {
+      "id": "miscellaneous-20261223-154349",
+      "title": "Braille Art Image Encoder",
+      "description": "Builds a tiny Python tool that packs a hand-drawn 16x8 ASCII bitmap into Unicode braille cells and prints the packed output beside a round-trip decode check. Shows file creation, bit-packing against the braille dot map, and a clear visual terminal result in one fast run.",
+      "date": "2026-12-23T15:44:05Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261223-154349",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 36.5,
+      "cast": "miscellaneous-20261223-154349/miscellaneous-20261223-154349.cast",
+      "gif": "miscellaneous-20261223-154349/miscellaneous-20261223-154349.gif",
+      "thumb": "miscellaneous-20261223-154349/miscellaneous-20261223-154349.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261223-154349/miscellaneous-20261223-154349.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261223-154349/miscellaneous-20261223-154349.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261223-154349/miscellaneous-20261223-154349.png"
+    },
+    {
+      "id": "automation-20261223-154324",
+      "title": "WCAG Color Contrast Checker CLI",
+      "description": "Builds a small command-line tool that parses hex colors, computes WCAG relative luminance and contrast ratios, and labels whether each text/background pair passes AA or AAA. It runs the checker on a short example palette and prints a readable pass/fail table.",
+      "date": "2026-12-23T15:43:29Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261223-154324",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 58.8,
+      "cast": "automation-20261223-154324/automation-20261223-154324.cast",
+      "gif": "automation-20261223-154324/automation-20261223-154324.gif",
+      "thumb": "automation-20261223-154324/automation-20261223-154324.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261223-154324/automation-20261223-154324.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261223-154324/automation-20261223-154324.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261223-154324/automation-20261223-154324.png"
+    },
+    {
+      "id": "algorithms-20261223-154246",
+      "title": "Modular Inverse Extended Euclid",
+      "description": "Implements the extended Euclidean algorithm from scratch and uses it to solve a small modular inverse and linear congruence example. Prints the step-by-step quotients and the verified final solution to the terminal.",
+      "date": "2026-12-23T15:42:51Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261223-154246",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.4,
+      "cast": "algorithms-20261223-154246/algorithms-20261223-154246.cast",
+      "gif": "algorithms-20261223-154246/algorithms-20261223-154246.gif",
+      "thumb": "algorithms-20261223-154246/algorithms-20261223-154246.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261223-154246/algorithms-20261223-154246.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261223-154246/algorithms-20261223-154246.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261223-154246/algorithms-20261223-154246.png"
+    },
+    {
+      "id": "testing-20261223-154130",
+      "title": "Bencode Encoder With Round-Trip Tests",
+      "description": "Builds a compact bencode encoder/decoder for integers, byte strings, lists, and sorted-key dicts in the current directory, then runs a small pytest suite that checks round-trips, key ordering, and malformed-input errors. Ends by printing the passing test summary to the terminal.",
+      "date": "2026-12-23T15:41:35Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261223-154130",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 42.9,
+      "cast": "testing-20261223-154130/testing-20261223-154130.cast",
+      "gif": "testing-20261223-154130/testing-20261223-154130.gif",
+      "thumb": "testing-20261223-154130/testing-20261223-154130.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261223-154130/testing-20261223-154130.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261223-154130/testing-20261223-154130.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261223-154130/testing-20261223-154130.png"
+    },
+    {
+      "id": "refactoring-20261223-154047",
+      "title": "Optimize Slow Duplicate Email Finder",
+      "description": "Shows AMI refactoring a deliberately naive O(n²) nested-loop duplicate-email detector into a single-pass normalized set lookup. Both versions print identical duplicate groups and a clear before/after timing ratio proves the speedup.",
+      "date": "2026-12-23T15:40:55Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261223-154047",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 91.4,
+      "cast": "refactoring-20261223-154047/refactoring-20261223-154047.cast",
+      "gif": "refactoring-20261223-154047/refactoring-20261223-154047.gif",
+      "thumb": "refactoring-20261223-154047/refactoring-20261223-154047.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261223-154047/refactoring-20261223-154047.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261223-154047/refactoring-20261223-154047.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261223-154047/refactoring-20261223-154047.png"
+    },
+    {
+      "id": "stress-20261223-153904",
+      "title": "LSP signature refactor with tests",
+      "description": "A small Python package is built with four modules and a pytest suite, then the lsp tool locates every reference to one function so its signature can be changed safely across all call sites. Running the tests after the refactor prints a short pass/fail summary to confirm nothing regressed.",
+      "date": "2026-12-23T15:39:09Z",
+      "categories": [
+        "Stress"
+      ],
+      "scene": "stress-20261223-153904",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 85.2,
+      "cast": "stress-20261223-153904/stress-20261223-153904.cast",
+      "gif": "stress-20261223-153904/stress-20261223-153904.gif",
+      "thumb": "stress-20261223-153904/stress-20261223-153904.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261223-153904/stress-20261223-153904.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261223-153904/stress-20261223-153904.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261223-153904/stress-20261223-153904.png"
+    },
+    {
+      "id": "multi-agent-20261223-153857",
+      "title": "Parallel Audit of Three Tiny Buggy Modules",
+      "description": "Creates three tiny Python modules (a.py, b.py, c.py) each with one deliberate bug, then launches a background workflow with phase('Review') that runs three read-only agents in parallel, one per file, and collects their findings with task_output. The main agent applies the three fixes, demonstrates that each bug visibly changed the output before the fix, runs a quick check, and prints a one-line summary.",
+      "date": "2026-12-23T15:39:01Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261223-153857",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 56.6,
+      "cast": "multi-agent-20261223-153857/multi-agent-20261223-153857.cast",
+      "gif": "multi-agent-20261223-153857/multi-agent-20261223-153857.gif",
+      "thumb": "multi-agent-20261223-153857/multi-agent-20261223-153857.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-153857/multi-agent-20261223-153857.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-153857/multi-agent-20261223-153857.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261223-153857/multi-agent-20261223-153857.png"
+    },
     {
       "id": "sessions-20261223-132259",
       "title": "Resume Temperature Module, Add Kelvin",

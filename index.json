@@ -1,7 +1,133 @@
 {
-  "generated": "2026-12-23T17:12:16Z",
+  "generated": "2026-12-24T13:46:12Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "integrations-20261224-133157",
+      "title": "Kali Nmap Service Version Audit",
+      "description": "Runs an nmap -sV scan against TCP port 59147 on 172.18.0.1 through the Kali MCP server and prints a compact table of the detected service and version.",
+      "date": "2026-12-24T13:32:10Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261224-133157",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 45.8,
+      "cast": "integrations-20261224-133157/integrations-20261224-133157.cast",
+      "gif": "integrations-20261224-133157/integrations-20261224-133157.gif",
+      "thumb": "integrations-20261224-133157/integrations-20261224-133157.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-133157/integrations-20261224-133157.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-133157/integrations-20261224-133157.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-133157/integrations-20261224-133157.png"
+    },
+    {
+      "id": "integrations-20261224-132102",
+      "title": "Cognitive Guide for JSON Schema Validator",
+      "description": "AMI invokes its cognitive-doc-design skill to write a README.md for a small JSON Schema validator, then runs a tiny self-contained check that prints the validator's pass/fail result to the terminal.",
+      "date": "2026-12-24T13:21:13Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261224-132102",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.3,
+      "cast": "integrations-20261224-132102/integrations-20261224-132102.cast",
+      "gif": "integrations-20261224-132102/integrations-20261224-132102.gif",
+      "thumb": "integrations-20261224-132102/integrations-20261224-132102.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-132102/integrations-20261224-132102.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-132102/integrations-20261224-132102.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-132102/integrations-20261224-132102.png"
+    },
+    {
+      "id": "automation-20261224-125117",
+      "title": "Duration Parser & Formatter CLI",
+      "description": "Builds a small Python CLI that parses human-readable durations like \"1h 30m\" into seconds and formats seconds back into compact strings, then runs it end to end on a few examples.",
+      "date": "2026-12-24T12:51:31Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261224-125117",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 36.2,
+      "cast": "automation-20261224-125117/automation-20261224-125117.cast",
+      "gif": "automation-20261224-125117/automation-20261224-125117.gif",
+      "thumb": "automation-20261224-125117/automation-20261224-125117.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261224-125117/automation-20261224-125117.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261224-125117/automation-20261224-125117.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261224-125117/automation-20261224-125117.png"
+    },
+    {
+      "id": "data-20261224-125007",
+      "title": "Museum Exhibit Visitor Report",
+      "description": "Creates a small inline JSON dataset of museum exhibit visitor counts and prints a ranked summary table with totals and averages. Shows AMI building a self-contained analysis script and running it to a clean terminal report.",
+      "date": "2026-12-24T12:50:17Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261224-125007",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 33.7,
+      "cast": "data-20261224-125007/data-20261224-125007.cast",
+      "gif": "data-20261224-125007/data-20261224-125007.gif",
+      "thumb": "data-20261224-125007/data-20261224-125007.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261224-125007/data-20261224-125007.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261224-125007/data-20261224-125007.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261224-125007/data-20261224-125007.png"
+    },
+    {
+      "id": "algorithms-20261224-124912",
+      "title": "Union-Find Kruskal MST Demo",
+      "description": "Implements a disjoint-set union-find structure and Kruskal's algorithm from scratch, then builds a minimum spanning tree on a small weighted graph and prints the chosen edges and total weight.",
+      "date": "2026-12-24T12:49:24Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261224-124912",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 25.3,
+      "cast": "algorithms-20261224-124912/algorithms-20261224-124912.cast",
+      "gif": "algorithms-20261224-124912/algorithms-20261224-124912.gif",
+      "thumb": "algorithms-20261224-124912/algorithms-20261224-124912.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261224-124912/algorithms-20261224-124912.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261224-124912/algorithms-20261224-124912.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261224-124912/algorithms-20261224-124912.png"
+    },
+    {
+      "id": "debugging-20261224-124118",
+      "title": "Fix Logic Bug in Semver Comparator",
+      "description": "A tiny Python script compares semantic version strings but mishandles numeric vs. lexical ordering, so 1.10.0 sorts below 1.9.0. The demo prints the expected order beside the actual one, diagnoses the string-comparison root cause, fixes it, and re-runs to prove the sort is correct.",
+      "date": "2026-12-24T12:41:29Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261224-124118",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.9,
+      "cast": "debugging-20261224-124118/debugging-20261224-124118.cast",
+      "gif": "debugging-20261224-124118/debugging-20261224-124118.gif",
+      "thumb": "debugging-20261224-124118/debugging-20261224-124118.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261224-124118/debugging-20261224-124118.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261224-124118/debugging-20261224-124118.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261224-124118/debugging-20261224-124118.png"
+    },
     {
       "id": "multi-agent-20261223-170946",
       "title": "Team Builds Orchard Package",

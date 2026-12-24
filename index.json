@@ -1,7 +1,238 @@
 {
-  "generated": "2026-12-24T13:46:12Z",
+  "generated": "2026-12-24T16:35:47Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "sessions-20261224-162629",
+      "title": "Resume Todo Manager, Add Due Dates",
+      "description": "Resuming an earlier session, the agent inspects an existing JSON-backed todo manager, adds a small due-date feature, runs it to verify, and prints a two-line summary of the project and the change.",
+      "date": "2026-12-24T16:26:51Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261224-162629",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 97.9,
+      "cast": "sessions-20261224-162629/sessions-20261224-162629.cast",
+      "gif": "sessions-20261224-162629/sessions-20261224-162629.gif",
+      "thumb": "sessions-20261224-162629/sessions-20261224-162629.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261224-162629/sessions-20261224-162629.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261224-162629/sessions-20261224-162629.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261224-162629/sessions-20261224-162629.png"
+    },
+    {
+      "id": "integrations-20261224-162332",
+      "title": "Kali Nmap Service Banner Report",
+      "description": "AMI uses the Kali MCP server to run an nmap -sV scan against TCP port 45023 on 172.18.0.1, then writes the detected service and version into a small report file and prints it to the terminal.",
+      "date": "2026-12-24T16:23:50Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261224-162332",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 81.1,
+      "cast": "integrations-20261224-162332/integrations-20261224-162332.cast",
+      "gif": "integrations-20261224-162332/integrations-20261224-162332.gif",
+      "thumb": "integrations-20261224-162332/integrations-20261224-162332.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-162332/integrations-20261224-162332.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-162332/integrations-20261224-162332.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-162332/integrations-20261224-162332.png"
+    },
+    {
+      "id": "integrations-20261224-161455",
+      "title": "Accessible Toast Banner Restyle",
+      "description": "Invokes the impeccable skill to restyle a plain status toast into a polished, WCAG-accessible notification banner in index.html, then prints a one-line summary of the changes.",
+      "date": "2026-12-24T16:15:27Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261224-161455",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 74.2,
+      "cast": "integrations-20261224-161455/integrations-20261224-161455.cast",
+      "gif": "integrations-20261224-161455/integrations-20261224-161455.gif",
+      "thumb": "integrations-20261224-161455/integrations-20261224-161455.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-161455/integrations-20261224-161455.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-161455/integrations-20261224-161455.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-161455/integrations-20261224-161455.png"
+    },
+    {
+      "id": "integrations-20261224-160840",
+      "title": "Cognitive CONTRIBUTING Guide for Slugify CLI",
+      "description": "Invokes the cognitive-doc-design skill to write a CONTRIBUTING.md for a tiny slugify CLI, then runs a quick check script that prints the guide's section outline and verifies every documented command works.",
+      "date": "2026-12-24T16:09:14Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261224-160840",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 135.8,
+      "cast": "integrations-20261224-160840/integrations-20261224-160840.cast",
+      "gif": "integrations-20261224-160840/integrations-20261224-160840.gif",
+      "thumb": "integrations-20261224-160840/integrations-20261224-160840.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-160840/integrations-20261224-160840.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-160840/integrations-20261224-160840.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261224-160840/integrations-20261224-160840.png"
+    },
+    {
+      "id": "multi-agent-20261224-160308",
+      "title": "Team Builds Roman Numeral Converter",
+      "description": "Two background teammates build the encoder and decoder halves of a tiny Roman numeral converter in parallel, then the lead integrates both and runs one combined round-trip test before deleting the team.",
+      "date": "2026-12-24T16:03:24Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261224-160308",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 91.1,
+      "cast": "multi-agent-20261224-160308/multi-agent-20261224-160308.cast",
+      "gif": "multi-agent-20261224-160308/multi-agent-20261224-160308.gif",
+      "thumb": "multi-agent-20261224-160308/multi-agent-20261224-160308.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261224-160308/multi-agent-20261224-160308.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261224-160308/multi-agent-20261224-160308.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261224-160308/multi-agent-20261224-160308.png"
+    },
+    {
+      "id": "miscellaneous-20261224-155655",
+      "title": "Turing Machine Tape Simulator",
+      "description": "Build a tiny Turing machine simulator in Python that runs a few hand-written programs on short tapes and prints each step's tape with the head position. It includes a planted transition-table bug that the agent must expose on a chosen input, print expected vs actual, then fix.",
+      "date": "2026-12-24T15:57:08Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261224-155655",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 93.3,
+      "cast": "miscellaneous-20261224-155655/miscellaneous-20261224-155655.cast",
+      "gif": "miscellaneous-20261224-155655/miscellaneous-20261224-155655.gif",
+      "thumb": "miscellaneous-20261224-155655/miscellaneous-20261224-155655.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261224-155655/miscellaneous-20261224-155655.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261224-155655/miscellaneous-20261224-155655.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261224-155655/miscellaneous-20261224-155655.png"
+    },
+    {
+      "id": "automation-20261224-155508",
+      "title": "Levenshtein Distance & Fuzzy Match CLI",
+      "description": "Builds a small Python CLI that computes edit distance between two strings and ranks a tiny word list by fuzzy similarity, then runs it on an example. A planted off-by-one in the distance function is exposed on a chosen input, with expected vs actual printed before the fix.",
+      "date": "2026-12-24T15:55:24Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261224-155508",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 48.1,
+      "cast": "automation-20261224-155508/automation-20261224-155508.cast",
+      "gif": "automation-20261224-155508/automation-20261224-155508.gif",
+      "thumb": "automation-20261224-155508/automation-20261224-155508.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261224-155508/automation-20261224-155508.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261224-155508/automation-20261224-155508.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261224-155508/automation-20261224-155508.png"
+    },
+    {
+      "id": "data-20261224-155339",
+      "title": "Tram Network Ridership Report",
+      "description": "AMI invents a small JSON dataset of tram line boardings, computes per-line ridership statistics and a ranked summary table, and prints a clean terminal report.",
+      "date": "2026-12-24T15:53:55Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261224-155339",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 38.1,
+      "cast": "data-20261224-155339/data-20261224-155339.cast",
+      "gif": "data-20261224-155339/data-20261224-155339.gif",
+      "thumb": "data-20261224-155339/data-20261224-155339.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261224-155339/data-20261224-155339.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261224-155339/data-20261224-155339.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261224-155339/data-20261224-155339.png"
+    },
+    {
+      "id": "algorithms-20261224-155241",
+      "title": "Run-Length Encoding Compressor",
+      "description": "Implements a run-length encoder and decoder from scratch, round-trips a worked string, and prints the compressed form with its compression ratio.",
+      "date": "2026-12-24T15:52:51Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261224-155241",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 25.9,
+      "cast": "algorithms-20261224-155241/algorithms-20261224-155241.cast",
+      "gif": "algorithms-20261224-155241/algorithms-20261224-155241.gif",
+      "thumb": "algorithms-20261224-155241/algorithms-20261224-155241.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261224-155241/algorithms-20261224-155241.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261224-155241/algorithms-20261224-155241.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261224-155241/algorithms-20261224-155241.png"
+    },
+    {
+      "id": "testing-20261224-155144",
+      "title": "Geohash Encoder With Tests",
+      "description": "The agent writes a small geohash encoder/decoder in an empty directory, adds a focused pytest suite covering boundary and invalid-input edge cases, and runs it to show the tests passing.",
+      "date": "2026-12-24T15:51:54Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261224-155144",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.2,
+      "cast": "testing-20261224-155144/testing-20261224-155144.cast",
+      "gif": "testing-20261224-155144/testing-20261224-155144.gif",
+      "thumb": "testing-20261224-155144/testing-20261224-155144.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261224-155144/testing-20261224-155144.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261224-155144/testing-20261224-155144.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261224-155144/testing-20261224-155144.png"
+    },
+    {
+      "id": "refactoring-20261224-155034",
+      "title": "Refactor Slow Sudoku Validator",
+      "description": "A messy, deeply nested Sudoku board validator is refactored into clean helpers, with before/after outputs diffed to prove the verdicts are identical.",
+      "date": "2026-12-24T15:50:44Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261224-155034",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.4,
+      "cast": "refactoring-20261224-155034/refactoring-20261224-155034.cast",
+      "gif": "refactoring-20261224-155034/refactoring-20261224-155034.gif",
+      "thumb": "refactoring-20261224-155034/refactoring-20261224-155034.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261224-155034/refactoring-20261224-155034.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261224-155034/refactoring-20261224-155034.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261224-155034/refactoring-20261224-155034.png"
+    },
     {
       "id": "integrations-20261224-133157",
       "title": "Kali Nmap Service Version Audit",

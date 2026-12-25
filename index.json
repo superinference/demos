@@ -1,7 +1,238 @@
 {
-  "generated": "2026-12-25T13:11:35Z",
+  "generated": "2026-12-25T13:44:22Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "sessions-20261225-134003",
+      "title": "Word Counter Adds Top-Words Flag",
+      "description": "Resuming a session on a small CLI word counter, the agent inspects the existing script, adds a --top N flag that prints the most frequent words, and runs it to verify the output.",
+      "date": "2026-12-25T13:40:12Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261225-134003",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.8,
+      "cast": "sessions-20261225-134003/sessions-20261225-134003.cast",
+      "gif": "sessions-20261225-134003/sessions-20261225-134003.gif",
+      "thumb": "sessions-20261225-134003/sessions-20261225-134003.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261225-134003/sessions-20261225-134003.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261225-134003/sessions-20261225-134003.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261225-134003/sessions-20261225-134003.png"
+    },
+    {
+      "id": "integrations-20261225-133903",
+      "title": "INI Linter Bug Hunt",
+      "description": "The agent builds a tiny INI linter, plants a duplicate-key bug, shows an input where the bug changes the output, then fixes it and prints the corrected result.",
+      "date": "2026-12-25T13:39:13Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261225-133903",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 33.8,
+      "cast": "integrations-20261225-133903/integrations-20261225-133903.cast",
+      "gif": "integrations-20261225-133903/integrations-20261225-133903.gif",
+      "thumb": "integrations-20261225-133903/integrations-20261225-133903.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261225-133903/integrations-20261225-133903.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261225-133903/integrations-20261225-133903.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261225-133903/integrations-20261225-133903.png"
+    },
+    {
+      "id": "integrations-20261225-133053",
+      "title": "Cognitive RFC for Access Log Parser",
+      "description": "The agent invokes the cognitive-doc-design skill and writes a short RFC for a tiny access-log parsing utility, then runs a small sample through it to print a summary table.",
+      "date": "2026-12-25T13:31:03Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261225-133053",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 50.8,
+      "cast": "integrations-20261225-133053/integrations-20261225-133053.cast",
+      "gif": "integrations-20261225-133053/integrations-20261225-133053.gif",
+      "thumb": "integrations-20261225-133053/integrations-20261225-133053.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261225-133053/integrations-20261225-133053.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261225-133053/integrations-20261225-133053.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261225-133053/integrations-20261225-133053.png"
+    },
+    {
+      "id": "multi-agent-20261225-132906",
+      "title": "Team Builds Semver Bumper",
+      "description": "Two background teammates build independent halves of a tiny semantic-version bumper: one writes the version parser and bump logic, the other writes the changelog formatter. The lead integrates both files, runs one combined test, and deletes the team.",
+      "date": "2026-12-25T13:29:15Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261225-132906",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 48.8,
+      "cast": "multi-agent-20261225-132906/multi-agent-20261225-132906.cast",
+      "gif": "multi-agent-20261225-132906/multi-agent-20261225-132906.gif",
+      "thumb": "multi-agent-20261225-132906/multi-agent-20261225-132906.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261225-132906/multi-agent-20261225-132906.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261225-132906/multi-agent-20261225-132906.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261225-132906/multi-agent-20261225-132906.png"
+    },
+    {
+      "id": "miscellaneous-20261225-132412",
+      "title": "Tiny Regex Engine With Bug",
+      "description": "Builds a small backtracking regex engine from scratch in Python, then plants a classic greedy-quantifier bug, shows expected vs actual output on a failing input, and fixes it.",
+      "date": "2026-12-25T13:24:22Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261225-132412",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 52.3,
+      "cast": "miscellaneous-20261225-132412/miscellaneous-20261225-132412.cast",
+      "gif": "miscellaneous-20261225-132412/miscellaneous-20261225-132412.gif",
+      "thumb": "miscellaneous-20261225-132412/miscellaneous-20261225-132412.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261225-132412/miscellaneous-20261225-132412.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261225-132412/miscellaneous-20261225-132412.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261225-132412/miscellaneous-20261225-132412.png"
+    },
+    {
+      "id": "automation-20261225-132318",
+      "title": "NATO Phonetic Spelling CLI",
+      "description": "Builds a small Python CLI that spells words using the NATO phonetic alphabet, then runs it on an example. A planted bug in the letter lookup is shown with expected vs actual output before being fixed.",
+      "date": "2026-12-25T13:23:27Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261225-132318",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.4,
+      "cast": "automation-20261225-132318/automation-20261225-132318.cast",
+      "gif": "automation-20261225-132318/automation-20261225-132318.gif",
+      "thumb": "automation-20261225-132318/automation-20261225-132318.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261225-132318/automation-20261225-132318.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261225-132318/automation-20261225-132318.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261225-132318/automation-20261225-132318.png"
+    },
+    {
+      "id": "data-20261225-132226",
+      "title": "Tea Auction Price Report",
+      "description": "AMI invents a small inline JSON dataset of tea auction lots, computes per-grade average prices and a ranked summary table, and prints a clean report to the terminal.",
+      "date": "2026-12-25T13:22:35Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261225-132226",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.7,
+      "cast": "data-20261225-132226/data-20261225-132226.cast",
+      "gif": "data-20261225-132226/data-20261225-132226.gif",
+      "thumb": "data-20261225-132226/data-20261225-132226.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261225-132226/data-20261225-132226.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261225-132226/data-20261225-132226.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261225-132226/data-20261225-132226.png"
+    },
+    {
+      "id": "algorithms-20261225-132014",
+      "title": "Boyer-Moore Majority Vote Demo",
+      "description": "Implements the Boyer-Moore majority vote algorithm from scratch and runs it on a small ballot list, printing the candidate and a verification count. A planted bug in the verification step is exposed on an input with no true majority, showing expected vs actual before the fix.",
+      "date": "2026-12-25T13:20:23Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261225-132014",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 52.3,
+      "cast": "algorithms-20261225-132014/algorithms-20261225-132014.cast",
+      "gif": "algorithms-20261225-132014/algorithms-20261225-132014.gif",
+      "thumb": "algorithms-20261225-132014/algorithms-20261225-132014.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261225-132014/algorithms-20261225-132014.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261225-132014/algorithms-20261225-132014.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261225-132014/algorithms-20261225-132014.png"
+    },
+    {
+      "id": "testing-20261225-131855",
+      "title": "Quoted-Printable Codec With Tests",
+      "description": "AMI writes a small RFC 2045 quoted-printable encoder/decoder plus a pytest suite covering soft line breaks, trailing whitespace, and round-trip edge cases, then runs the tests and prints the passing summary.",
+      "date": "2026-12-25T13:19:04Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261225-131855",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 48.9,
+      "cast": "testing-20261225-131855/testing-20261225-131855.cast",
+      "gif": "testing-20261225-131855/testing-20261225-131855.gif",
+      "thumb": "testing-20261225-131855/testing-20261225-131855.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261225-131855/testing-20261225-131855.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261225-131855/testing-20261225-131855.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261225-131855/testing-20261225-131855.png"
+    },
+    {
+      "id": "refactoring-20261225-131604",
+      "title": "Refactor Slow Library Fine Calculator",
+      "description": "A messy, deeply nested library late-fee calculator is refactored into a clean table-driven version, with before/after outputs diffed to prove identical results.",
+      "date": "2026-12-25T13:16:16Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261225-131604",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 117.2,
+      "cast": "refactoring-20261225-131604/refactoring-20261225-131604.cast",
+      "gif": "refactoring-20261225-131604/refactoring-20261225-131604.gif",
+      "thumb": "refactoring-20261225-131604/refactoring-20261225-131604.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261225-131604/refactoring-20261225-131604.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261225-131604/refactoring-20261225-131604.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261225-131604/refactoring-20261225-131604.png"
+    },
+    {
+      "id": "debugging-20261225-131304",
+      "title": "Fix Boundary Bug in Subnet Calculator",
+      "description": "A tiny Python CIDR subnet calculator miscomputes the usable host range at the network boundary; the demo prints the expected range beside the actual one, diagnoses the root cause, fixes it, and re-runs to prove the corrected output.",
+      "date": "2026-12-25T13:13:15Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261225-131304",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 63.7,
+      "cast": "debugging-20261225-131304/debugging-20261225-131304.cast",
+      "gif": "debugging-20261225-131304/debugging-20261225-131304.gif",
+      "thumb": "debugging-20261225-131304/debugging-20261225-131304.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261225-131304/debugging-20261225-131304.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261225-131304/debugging-20261225-131304.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261225-131304/debugging-20261225-131304.png"
+    },
     {
       "id": "sessions-20261225-130706",
       "title": "Resume Todo CLI: Add Due Dates",

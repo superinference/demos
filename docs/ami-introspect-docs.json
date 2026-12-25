@@ -1,15 +1,13 @@
 {
-  "version": "0.8.0",
+  "version": "1.0.0",
   "generatedFrom": "ami --introspect",
   "schemaVersion": 2,
-  "dimensionCount": 216,
+  "dimensionCount": 225,
   "commands": [
     {
       "name": "quit",
       "usage": "/quit",
-      "aliases": [
-        "exit"
-      ],
+      "aliases": [],
       "description": "Exit the CLI",
       "options": [],
       "supportsNonInteractive": true,
@@ -18,10 +16,7 @@
     {
       "name": "clear",
       "usage": "/clear",
-      "aliases": [
-        "new",
-        "reset"
-      ],
+      "aliases": [],
       "description": "Clear conversation history and free up context (start a fresh session)",
       "options": [],
       "supportsNonInteractive": false,
@@ -82,10 +77,8 @@
     {
       "name": "usage",
       "usage": "/usage",
-      "aliases": [
-        "stats"
-      ],
-      "description": "Detailed usage breakdown (/stats is a Claude-compatible alias)",
+      "aliases": [],
+      "description": "Detailed usage breakdown",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
@@ -208,9 +201,7 @@
     {
       "name": "ps",
       "usage": "/ps",
-      "aliases": [
-        "peers"
-      ],
+      "aliases": [],
       "description": "List live concurrent AMI CLI sessions (peers) running on this machine",
       "options": [],
       "supportsNonInteractive": true,
@@ -228,9 +219,7 @@
     {
       "name": "resume",
       "usage": "/resume [id or search term]",
-      "aliases": [
-        "continue"
-      ],
+      "aliases": [],
       "description": "Resume a previous session by id, exact custom title, or free-text search term (no arg: latest)",
       "options": [],
       "supportsNonInteractive": true,
@@ -428,20 +417,9 @@
     },
     {
       "name": "agents",
-      "usage": "/agents [<source>|show <name>|edit <name>|create [<method> [<description>]]|delete <name>]",
+      "usage": "/agents [running [<id>|stop <id>|stop all]|workflows [<id>|stop <id>|save <runId> <name>]|shells [<id>|stop <id>]|<source>|show <name>|edit <name>|create [<method> [<description>]]|delete <name>]",
       "aliases": [],
-      "description": "List available agents (filter by source: built-in|plugin|user|project), inspect one with its model + permission-filtered tool catalog via \"show <name>\", open a file-backed agent's definition in your $EDITOR via \"edit <name>\", start a new agent via \"create\" (method: generate|manual; \"create generate <description>\" has the model author the agent definition — add --save [--scope project|user] to write it to disk, --memory user|project|local to give it persistent memory, or --edit to save and open it in your $EDITOR), or remove a file-backed agent via \"delete <name> --yes\" (a bare delete shows a confirmation prompt first; built-in/plugin/managed agents are read-only)",
-      "options": [],
-      "supportsNonInteractive": true,
-      "subcommands": []
-    },
-    {
-      "name": "tasks",
-      "usage": "/tasks",
-      "aliases": [
-        "bashes"
-      ],
-      "description": "Manage background agent tasks and bash jobs (list, show, kill, stop)",
+      "description": "List running agents via \"running\" (it also opens the Agents tab, where n jumps to the next agent that needs you, 1-9 to a row and f filters by need you, working, idle or failed), show one agent's output with \"running <id>\", stop one with \"running stop <id>\" or every one with \"running stop all\"; monitor, stop and save background workflow runs via \"workflows\" (/agents workflows · /agents workflows <id> · /agents workflows stop <id> · /agents workflows save <runId> <name>); list, show and stop background shell commands and monitors via \"shells\" (/agents shells · /agents shells <id> · /agents shells stop <id>); otherwise list available agents (filter by source: built-in|plugin|user|project), inspect one with its model + permission-filtered tool catalog via \"show <name>\", open a file-backed agent's definition in your $EDITOR via \"edit <name>\", start a new agent via \"create\" (method: generate|manual; \"create generate <description>\" has the model author the agent definition — add --save [--scope project|user] to write it to disk, --memory user|project|local to give it persistent memory, or --edit to save and open it in your $EDITOR), or remove a file-backed agent via \"delete <name> --yes\" (a bare delete shows a confirmation prompt first; built-in/plugin/managed agents are read-only)",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
@@ -520,11 +498,9 @@
     },
     {
       "name": "thinking",
-      "usage": "/thinking [level]",
-      "aliases": [
-        "effort"
-      ],
-      "description": "Toggle thinking/reasoning-effort mode (off, low, medium, high, max, auto); an explicit level is saved to user settings (survives restart), auto is session-only; /effort is a Claude-compatible alias",
+      "usage": "/thinking [level|up|down] [save]",
+      "aliases": [],
+      "description": "Toggle thinking/reasoning-effort mode (off, low, medium, high, max, auto; up/down step one level); the change lasts for this session, and save keeps an explicit level across restarts (auto is never saved)",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
@@ -541,9 +517,7 @@
     {
       "name": "shell",
       "usage": "/shell [--panel] [command]",
-      "aliases": [
-        "sh"
-      ],
+      "aliases": [],
       "description": "Hand the terminal to an interactive sub-shell (no arg) or run a command through $SHELL with the live TTY (pagers, $EDITOR, interactive git); `--panel` opens a persistent tmux-backed shell that survives toggles (Alt+J to return); the TUI is restored on return",
       "options": [],
       "supportsNonInteractive": false,
@@ -554,15 +528,6 @@
       "usage": "/config [set <key> <value> | undo | search <query>]",
       "aliases": [],
       "description": "Show resolved configuration, set a config key, undo the last set (/config undo), or search keys (/config search <query>)",
-      "options": [],
-      "supportsNonInteractive": true,
-      "subcommands": []
-    },
-    {
-      "name": "settings",
-      "usage": "/settings [status|config|usage|set <key> <value>]",
-      "aliases": [],
-      "description": "Alias for /config (view config; /settings set <key> <value>); a section keyword opens that pane (status | config | usage)",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
@@ -597,10 +562,7 @@
     {
       "name": "accounts",
       "usage": "/accounts",
-      "aliases": [
-        "account",
-        "login"
-      ],
+      "aliases": [],
       "description": "List accounts, providers and pending logins",
       "options": [],
       "supportsNonInteractive": true,
@@ -608,7 +570,7 @@
         {
           "usage": "/accounts [<subcommand>]",
           "args": "[<subcommand>]",
-          "description": "EXPERIMENTAL subscription logins (alias /login <provider>): sign in to Codex/Claude/Gemini/Antigravity/Grok subscriptions or custom providers, tune per-provider base URL, headers, user agent, betas, TLS and models, import/export sub2api bundles; /accounts help lists every subcommand",
+          "description": "EXPERIMENTAL subscription logins (/accounts login <provider>): sign in to Codex/Claude/Gemini/Antigravity/Grok subscriptions or custom providers, tune per-provider base URL, headers, user agent, betas, TLS and models, import/export sub2api bundles; /accounts help lists every subcommand",
           "options": []
         },
         {
@@ -774,11 +736,20 @@
     },
     {
       "name": "update",
-      "usage": "/update [apply] [latest|stable|<version>] [--force] | history [N]",
+      "usage": "/update [apply [--force]]",
       "aliases": [],
-      "description": "Check for a newer release and show how to install it; `apply` runs the install in-process and reports progress (pick the latest/stable channel or pin a version like 1.2.3); `--force` reinstalls the current version even when already up to date; `history [N]` lists recent releases newest-first so you can roll back with `apply <version>`",
+      "description": "Check for a newer AMI release; `apply` installs it over this binary (the install script) and checks the result; `--force` reinstalls even when this build is current",
       "options": [],
       "supportsNonInteractive": true,
+      "subcommands": []
+    },
+    {
+      "name": "restart",
+      "usage": "/restart",
+      "aliases": [],
+      "description": "Start AMI again on this conversation (after /update apply: the new version)",
+      "options": [],
+      "supportsNonInteractive": false,
       "subcommands": []
     },
     {
@@ -1114,7 +1085,7 @@
         {
           "usage": "/provision runpod share <pod-id>",
           "args": "runpod share <pod-id>",
-          "description": "Generate a share token for teammates to join this pod",
+          "description": "Generate a share token for agents to join this pod",
           "options": []
         },
         {
@@ -1150,16 +1121,7 @@
       "name": "diff-review",
       "usage": "/diff-review [ref]",
       "aliases": [],
-      "description": "Open an interactive per-line diff review: navigate the working-tree diff (or vs a ref), attach notes to lines, then batch them as instructions to a chosen fleet agent",
-      "options": [],
-      "supportsNonInteractive": true,
-      "subcommands": []
-    },
-    {
-      "name": "fleet",
-      "usage": "/fleet",
-      "aliases": [],
-      "description": "Open the navigable attention-bucketed fleet overlay: browse AMI instances + subagents grouped by whether they need you, with scope switching, 1-9 jump, next-needs-you, and an MRU jump palette",
+      "description": "Open an interactive per-line diff review: navigate the working-tree diff (or vs a ref), attach notes to lines, then batch them as instructions to a running agent you choose",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
@@ -1176,9 +1138,7 @@
     {
       "name": "commit-push-pr",
       "usage": "/commit-push-pr",
-      "aliases": [
-        "pr"
-      ],
+      "aliases": [],
       "description": "Commit, push, and open or update a pull request",
       "options": [],
       "supportsNonInteractive": true,
@@ -1197,7 +1157,7 @@
       "name": "review",
       "usage": "/review [target|prs] [--effort <level>] [--fix] [--comment]",
       "aliases": [],
-      "description": "Review changes via the code-review skill (no target reviews the working-tree diff); /review prs (or --list) lists open pull requests to pick one; /review <number> reviews a PR",
+      "description": "Review changes via the code-review skill (no target reviews the working-tree diff); /review prs lists open pull requests to pick one; /review <number> reviews a PR",
       "options": [
         {
           "name": "--effort <level>",
@@ -1237,7 +1197,7 @@
       "name": "export",
       "usage": "/export [json|png|svg|clipboard|clipboard png|stdout|preview|<path>] [verbose] [cols=N] [chunk=N]",
       "aliases": [],
-      "description": "Export conversation to markdown, JSON, a PNG image, an SVG image, copy it to the clipboard (text, or as a PNG image with `clipboard png`), or dump it to the terminal scrollback with `stdout`; `/export preview [json|png|svg]` shows the default filename + save directory without writing; add `verbose` (alias `full`) for full message bodies, `cols=N` to word-wrap to N columns, `chunk=N` to set the streaming batch size; for PNG/image exports add render knobs `scale=N`, `pad=N` (or `padx=`/`pady=`), `radius=N`, `bg=#rrggbb`, `fg=#rrggbb`",
+      "description": "Export conversation to markdown, JSON, a PNG image, an SVG image, copy it to the clipboard (text, or as a PNG image with `clipboard png`), or dump it to the terminal scrollback with `stdout`; `/export preview [json|png|svg]` shows the default filename + save directory without writing; add `verbose` for full message bodies, `cols=N` to word-wrap to N columns, `chunk=N` to set the streaming batch size; for PNG/image exports add render knobs `scale=N`, `pad=N` (or `padx=`/`pady=`), `radius=N`, `bg=#rrggbb`, `fg=#rrggbb`",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
@@ -1272,9 +1232,7 @@
     {
       "name": "mailbox",
       "usage": "/mailbox",
-      "aliases": [
-        "inbox"
-      ],
+      "aliases": [],
       "description": "Inspect pending inter-agent/peer messages waiting in this session's mailbox (count, revision, previews)",
       "options": [],
       "supportsNonInteractive": true,
@@ -1319,9 +1277,7 @@
     {
       "name": "todos",
       "usage": "/todos",
-      "aliases": [
-        "todo"
-      ],
+      "aliases": [],
       "description": "Show the current session task list (read-only; the user-facing view of the model's todo list)",
       "options": [],
       "supportsNonInteractive": true,
@@ -1563,15 +1519,6 @@
       "subcommands": []
     },
     {
-      "name": "flows",
-      "usage": "/flows [<id> | stop <id> | save <runId> <name>]",
-      "aliases": [],
-      "description": "Monitor, stop, and save background workflow runs (/flows · /flows <id> · /flows stop <id> · /flows save <runId> <name>)",
-      "options": [],
-      "supportsNonInteractive": true,
-      "subcommands": []
-    },
-    {
       "name": "mode",
       "usage": "/mode [ask|edit|agent]",
       "aliases": [],
@@ -1655,9 +1602,7 @@
     {
       "name": "rewind",
       "usage": "/rewind [N] [code|both] [to <message#>] [--dry-run]",
-      "aliases": [
-        "checkpoint"
-      ],
+      "aliases": [],
       "description": "Restore the conversation (and, with code|both, the code) to an earlier point; with no argument, opens an interactive picker of your past turns to rewind to; --dry-run previews the dropped turns + file churn (changed files, +insertions/-deletions) without changing anything",
       "options": [],
       "supportsNonInteractive": false,
@@ -1693,9 +1638,7 @@
     {
       "name": "permissions",
       "usage": "/permissions [cycle|<mode> [--save [project|user]]|default --save|allow <rule> [--save <tier>]|deny <rule> [--save <tier>]|ask <rule> [--save <tier>]|remove <rule>|filter <query>|approve <n…>|retry [<n…>]|defaults|effective|critique [--model <model>]|destinations]",
-      "aliases": [
-        "allowed-tools"
-      ],
+      "aliases": [],
       "description": "Show/modify permission mode, rules, shadowed-rule and recent-denial review; set the mode (add --save to make it your persistent default — user-global, or project-scoped with --save project; \"default --save\" drops the saved default); allow/deny/ask-before/remove a rule (ask TIGHTENS by forcing a prompt; optionally persist it to a settings tier with --save); filter the (alphabetically sorted) rule list by a case-insensitive substring; approve denied commands by number (add allow rule, no re-run) or retry them (allow + re-attempt, all or by number); dump the default/effective classifier patterns, list rule save destinations, or get an LLM critique of your rules (optionally against a chosen --model)",
       "options": [
         {
@@ -1753,9 +1696,7 @@
     {
       "name": "logout",
       "usage": "/logout",
-      "aliases": [
-        "signout"
-      ],
+      "aliases": [],
       "description": "Sign out: securely wipe ALL stored credentials (keychain / credentials file) and invalidate the auth caches",
       "options": [],
       "supportsNonInteractive": false,
@@ -1791,11 +1732,8 @@
     {
       "name": "plugin",
       "usage": "/plugin",
-      "aliases": [
-        "marketplace",
-        "plugins"
-      ],
-      "description": "Manage plugins and marketplaces (aliases: /plugins, /marketplace)",
+      "aliases": [],
+      "description": "Manage plugins and marketplaces",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": [
@@ -1918,9 +1856,9 @@
           "options": []
         },
         {
-          "usage": "/plugin doctor|errors",
-          "args": "doctor|errors",
-          "description": "Diagnose plugin/marketplace load failures with remediation (alias: /plugin errors)",
+          "usage": "/plugin doctor",
+          "args": "doctor",
+          "description": "Diagnose plugin/marketplace load failures with remediation",
           "options": []
         }
       ]
@@ -1955,10 +1893,8 @@
     {
       "name": "bug",
       "usage": "/bug [<description>]",
-      "aliases": [
-        "feedback"
-      ],
-      "description": "Draft a pre-filled GitHub bug report / feedback issue (secrets redacted, environment attached) (alias: /feedback)",
+      "aliases": [],
+      "description": "Draft a pre-filled GitHub bug report / feedback issue (secrets redacted, environment attached)",
       "options": [],
       "supportsNonInteractive": true,
       "subcommands": []
@@ -2378,7 +2314,7 @@
             {
               "usage": "/provision runpod share <pod-id>",
               "args": "runpod share <pod-id>",
-              "description": "Generate a share token for teammates to join this pod",
+              "description": "Generate a share token for agents to join this pod",
               "options": []
             },
             {
@@ -3720,7 +3656,7 @@
       "name": "version",
       "description": "The AMI version that produced this manifest.",
       "kind": "scalar",
-      "value": "0.8.0",
+      "value": "1.0.0",
       "items": null,
       "fields": null
     },
@@ -3747,8 +3683,6 @@
             "gpt-4o-2024-11-20",
             "gpt-4o-mini",
             "gpt-4o-mini-2024-07-18",
-            "gpt-4o-mini-search-preview",
-            "gpt-4o-search-preview",
             "gpt-5-search-api",
             "gpt-5-search-api-2025-10-14",
             "gpt-5.1",
@@ -3793,10 +3727,12 @@
             "gpt-6.2-astra",
             "gpt-6.2-astra-healthcare",
             "gpt-6.2-astra-law",
+            "gpt-6.2-cyber",
             "gpt-6.2-sol",
             "gpt-6.2-sol-healthcare",
             "gpt-6.3-astra",
             "gpt-6.3-astra-healthcare",
+            "gpt-6.3-astra-law",
             "gpt-daybreak-blue-latest",
             "gpt-daybreak-red-latest",
             "gpt-rosalind-discovery",
@@ -3844,10 +3780,12 @@
             "claude-opus-4-8",
             "claude-opus-5",
             "claude-opus-5-5",
+            "claude-opus-5-6",
             "claude-sonnet-4",
             "claude-sonnet-4-6",
             "claude-sonnet-5",
-            "claude-sonnet-5-5"
+            "claude-sonnet-5-5",
+            "claude-sonnet-5-6"
           ],
           "nativeSdk": true,
           "keyPrefixes": [
@@ -3858,7 +3796,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/anthropic",
           "litellmChatCompletions": true,
-          "description": "AI provider 'anthropic' (API key env: ANTHROPIC_API_KEY): 26 built-in model(s), native SDK."
+          "description": "AI provider 'anthropic' (API key env: ANTHROPIC_API_KEY): 28 built-in model(s), native SDK."
         },
         {
           "id": "google",
@@ -3889,6 +3827,7 @@
             "gemini-4-argon-cyber-permissive",
             "gemini-4-carbon",
             "gemini-4-carbon-cyber-permissive",
+            "gemini-4-helium-eap",
             "gemini-4-hydrogen",
             "gemini-4-neon",
             "gemini-4-neon-cyber-permissive",
@@ -3898,6 +3837,8 @@
             "gemini-flash-lite-latest",
             "gemini-gemma-2-27b-it",
             "gemini-gemma-2-9b-it",
+            "gemini-helium",
+            "gemini-helium-cyber-permissive",
             "gemini-pro-latest",
             "gemini-robotics-er-1.5-preview",
             "gemini-robotics-er-2-preview",
@@ -3914,7 +3855,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/gemini",
           "litellmChatCompletions": true,
-          "description": "AI provider 'google' (API key env: GOOGLE_API_KEY): 35 built-in model(s), native SDK."
+          "description": "AI provider 'google' (API key env: GOOGLE_API_KEY): 38 built-in model(s), native SDK."
         },
         {
           "id": "groq",
@@ -3952,6 +3893,7 @@
             "codestral-latest",
             "codestral-mamba-latest",
             "deepseek-v4-1-flash-1017",
+            "deepseek-v4-1-flash-1214",
             "glm-5-latest",
             "labs-leanstral-1-5-1",
             "ministral-14b-2512",
@@ -3963,6 +3905,10 @@
             "ministral-3b-latest",
             "ministral-8b-2512",
             "ministral-8b-latest",
+            "mistral-5-0-flash",
+            "mistral-5-0-nano",
+            "mistral-5-flash",
+            "mistral-5-nano",
             "mistral-code-agent-latest",
             "mistral-code-fim-latest",
             "mistral-code-latest",
@@ -3999,7 +3945,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/mistral",
           "litellmChatCompletions": true,
-          "description": "AI provider 'mistral' (API key env: MISTRAL_API_KEY): 43 built-in model(s), native SDK."
+          "description": "AI provider 'mistral' (API key env: MISTRAL_API_KEY): 48 built-in model(s), native SDK."
         },
         {
           "id": "xai",
@@ -4094,11 +4040,19 @@
             "MiniMaxAI/MiniMax-M3.1-Flash",
             "Prism-ML/Ternary-Bonsai-27B",
             "Qwen/Qwen3.5-9B",
+            "Qwen/Qwen3.6-Plus",
+            "Qwen/Qwen3.7-Max",
+            "Qwen/Qwen3.7-Plus",
+            "Qwen/Qwen3.8-Flash",
+            "Qwen/Qwen4-Max",
             "arize-ai/qwen-2-1.5b-instruct",
             "deepseek-ai/DeepSeek-V4.1-Flash",
             "deepseek-ai/DeepSeek-V4.1-Flash-1017",
             "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
             "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+            "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+            "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
             "elorian-labs/glimpse-1.0",
             "meta-models/Muse-Glimmer-30B",
             "meta-models/Muse-Spark-Open-816B-A42B",
@@ -4120,7 +4074,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/togetherai",
           "litellmChatCompletions": true,
-          "description": "AI provider 'togetherai' (API key env: TOGETHER_AI_API_KEY): 21 built-in model(s), native SDK."
+          "description": "AI provider 'togetherai' (API key env: TOGETHER_AI_API_KEY): 29 built-in model(s), native SDK."
         },
         {
           "id": "cohere",
@@ -4294,6 +4248,7 @@
             "accounts/fireworks/models/minimax-m2p1",
             "accounts/fireworks/models/minimax-m3",
             "accounts/fireworks/models/minimax-m3p1-flash",
+            "accounts/fireworks/models/minimax-m4",
             "accounts/fireworks/models/ministral-3-14b-instruct-2512",
             "accounts/fireworks/models/ministral-3-3b-instruct-2512",
             "accounts/fireworks/models/ministral-3-8b-instruct-2512",
@@ -4413,6 +4368,7 @@
             "accounts/fireworks/models/starcoder2-3b",
             "accounts/fireworks/models/starcoder2-7b",
             "accounts/fireworks/models/toppy-m-7b",
+            "accounts/fireworks/models/ultramarine-1-flash",
             "accounts/fireworks/models/ultramarine-1-flash-us",
             "accounts/fireworks/models/yi-34b",
             "accounts/fireworks/models/yi-34b-200k-capybara",
@@ -4429,6 +4385,8 @@
             "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
             "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us",
             "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+            "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+            "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
             "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
             "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
             "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
@@ -4443,6 +4401,7 @@
             "accounts/fireworks/routers/glm-5p3-flash-flex",
             "accounts/fireworks/routers/glm-5p3-flash-flex-spot",
             "accounts/fireworks/routers/glm-5p3-flash-spot",
+            "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
             "accounts/fireworks/routers/glm-5p3-flash-us",
             "accounts/fireworks/routers/glm-5p3-flash-us-spot",
             "accounts/fireworks/routers/glm-5p3-flex",
@@ -4466,6 +4425,7 @@
             "accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
             "accounts/fireworks/routers/kimi-latest",
             "accounts/fireworks/routers/minimax-latest",
+            "accounts/fireworks/routers/minimax-m3p1-flash-spot",
             "accounts/fireworks/routers/muse-spark-open-spot",
             "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
             "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
@@ -4500,7 +4460,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/fireworks_ai",
           "litellmChatCompletions": true,
-          "description": "AI provider 'fireworks' (API key env: FIREWORKS_API_KEY): 332 built-in model(s), native SDK."
+          "description": "AI provider 'fireworks' (API key env: FIREWORKS_API_KEY): 338 built-in model(s), native SDK."
         },
         {
           "id": "perplexity",
@@ -5113,10 +5073,12 @@
             "anthropic.claude-opus-4-8",
             "anthropic.claude-opus-5",
             "anthropic.claude-opus-5-5",
+            "anthropic.claude-opus-5-6",
             "anthropic.claude-sonnet-4-5-20250929-v1:0",
             "anthropic.claude-sonnet-4-6",
             "anthropic.claude-sonnet-5",
             "anthropic.claude-sonnet-5-5",
+            "anthropic.claude-sonnet-5-6",
             "anthropic.claude-v1",
             "anthropic.claude-v2:1",
             "apac.amazon.nova-2-lite-v1:0",
@@ -5200,10 +5162,12 @@
             "global.anthropic.claude-opus-4-8",
             "global.anthropic.claude-opus-5",
             "global.anthropic.claude-opus-5-5",
+            "global.anthropic.claude-opus-5-6",
             "global.anthropic.claude-sonnet-4-5-20250929-v1:0",
             "global.anthropic.claude-sonnet-4-6",
             "global.anthropic.claude-sonnet-5",
             "global.anthropic.claude-sonnet-5-5",
+            "global.anthropic.claude-sonnet-5-6",
             "global.moonshotai.kimi-k3",
             "global.moonshotai.kimi-k3.1",
             "global.openai.gpt-5.4",
@@ -5219,6 +5183,7 @@
             "global.openai.gpt-6.1-sol",
             "global.openai.gpt-6.1-terra",
             "global.openai.gpt-6.2-astra",
+            "global.openai.gpt-6.2-cyber",
             "global.openai.gpt-6.2-sol",
             "global.openai.gpt-6.3-astra",
             "global.openai.gpt-daybreak-blue-5.6-sol",
@@ -5236,6 +5201,7 @@
             "in.anthropic.claude-haiku-5-5",
             "in.anthropic.claude-opus-5",
             "in.anthropic.claude-sonnet-5",
+            "in.anthropic.claude-sonnet-5-6",
             "in.moonshotai.kimi-k3",
             "in.moonshotai.kimi-k3.1",
             "in.openai.gpt-5.6-luna",
@@ -5309,9 +5275,11 @@
             "us-gov.anthropic.claude-opus-4-8",
             "us-gov.anthropic.claude-opus-5",
             "us-gov.anthropic.claude-opus-5-5",
+            "us-gov.anthropic.claude-opus-5-6",
             "us-gov.anthropic.claude-sonnet-4-5-20250929-v1:0",
             "us-gov.anthropic.claude-sonnet-5",
             "us-gov.anthropic.claude-sonnet-5-5",
+            "us-gov.anthropic.claude-sonnet-5-6",
             "us-gov.nvidia.nemotron-nano-12b-v2",
             "us-gov.nvidia.nemotron-nano-3-30b",
             "us-gov.nvidia.nemotron-nano-9b-v2",
@@ -5349,10 +5317,12 @@
             "us.anthropic.claude-opus-4-8",
             "us.anthropic.claude-opus-5",
             "us.anthropic.claude-opus-5-5",
+            "us.anthropic.claude-opus-5-6",
             "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
             "us.anthropic.claude-sonnet-4-6",
             "us.anthropic.claude-sonnet-5",
             "us.anthropic.claude-sonnet-5-5",
+            "us.anthropic.claude-sonnet-5-6",
             "us.deepseek.r1-v1:0",
             "us.deepseek.v3.2",
             "us.meta.llama3-1-70b-instruct-v1:0",
@@ -5376,6 +5346,7 @@
             "us.openai.gpt-6.1-sol",
             "us.openai.gpt-6.1-terra",
             "us.openai.gpt-6.2-astra",
+            "us.openai.gpt-6.2-cyber",
             "us.openai.gpt-6.2-sol",
             "us.openai.gpt-6.3-astra",
             "us.openai.gpt-daybreak-blue-5.6-sol",
@@ -5403,7 +5374,7 @@
             "bedrock",
             "anthropic"
           ],
-          "description": "AI provider 'amazon-bedrock' (API key env: AWS_ACCESS_KEY_ID): 315 built-in model(s), OpenAI-compatible."
+          "description": "AI provider 'amazon-bedrock' (API key env: AWS_ACCESS_KEY_ID): 326 built-in model(s), OpenAI-compatible."
         },
         {
           "id": "anthropic-vertex",
@@ -5425,9 +5396,11 @@
             "claude-opus-4-8",
             "claude-opus-5",
             "claude-opus-5-5",
+            "claude-opus-5-6",
             "claude-sonnet-4-6",
             "claude-sonnet-5",
-            "claude-sonnet-5-5"
+            "claude-sonnet-5-5",
+            "claude-sonnet-5-6"
           ],
           "nativeSdk": true,
           "keyPrefixes": [],
@@ -5438,7 +5411,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/anthropic",
           "litellmChatCompletions": true,
-          "description": "AI provider 'anthropic-vertex' (API key env: ANTHROPIC_VERTEX_PROJECT_ID): 16 built-in model(s), native SDK."
+          "description": "AI provider 'anthropic-vertex' (API key env: ANTHROPIC_VERTEX_PROJECT_ID): 18 built-in model(s), native SDK."
         },
         {
           "id": "google-vertex",
@@ -5469,6 +5442,7 @@
             "gemini-4-argon-cyber-permissive",
             "gemini-4-carbon",
             "gemini-4-carbon-cyber-permissive",
+            "gemini-4-helium-eap",
             "gemini-4-hydrogen",
             "gemini-4-neon",
             "gemini-4-neon-cyber-permissive",
@@ -5478,6 +5452,8 @@
             "gemini-flash-lite-latest",
             "gemini-gemma-2-27b-it",
             "gemini-gemma-2-9b-it",
+            "gemini-helium",
+            "gemini-helium-cyber-permissive",
             "gemini-pro-latest",
             "gemini-robotics-er-1.5-preview",
             "gemini-robotics-er-2-preview",
@@ -5492,7 +5468,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/gemini",
           "litellmChatCompletions": true,
-          "description": "AI provider 'google-vertex' (API key env: GOOGLE_APPLICATION_CREDENTIALS): 35 built-in model(s), native SDK."
+          "description": "AI provider 'google-vertex' (API key env: GOOGLE_APPLICATION_CREDENTIALS): 38 built-in model(s), native SDK."
         },
         {
           "id": "azure-foundry",
@@ -5517,9 +5493,11 @@
             "claude-opus-5",
             "claude-opus-5-5",
             "claude-opus-5-5-fast",
+            "claude-opus-5-6",
             "claude-sonnet-4-6",
             "claude-sonnet-5",
-            "claude-sonnet-5-5"
+            "claude-sonnet-5-5",
+            "claude-sonnet-5-6"
           ],
           "nativeSdk": false,
           "keyPrefixes": [],
@@ -5529,7 +5507,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/anthropic",
           "litellmChatCompletions": true,
-          "description": "AI provider 'azure-foundry' (API key env: AZURE_AI_FOUNDRY_API_KEY): 19 built-in model(s), OpenAI-compatible."
+          "description": "AI provider 'azure-foundry' (API key env: AZURE_AI_FOUNDRY_API_KEY): 21 built-in model(s), OpenAI-compatible."
         }
       ],
       "fields": null
@@ -5547,25 +5525,7 @@
           "supportsNonInteractive": true
         },
         {
-          "name": "exit",
-          "args": "",
-          "description": "Exit the CLI",
-          "supportsNonInteractive": true
-        },
-        {
           "name": "clear",
-          "args": "",
-          "description": "Clear conversation history and free up context (start a fresh session)",
-          "supportsNonInteractive": false
-        },
-        {
-          "name": "reset",
-          "args": "",
-          "description": "Clear conversation history and free up context (start a fresh session)",
-          "supportsNonInteractive": false
-        },
-        {
-          "name": "new",
           "args": "",
           "description": "Clear conversation history and free up context (start a fresh session)",
           "supportsNonInteractive": false
@@ -5613,13 +5573,7 @@
         {
           "name": "usage",
           "args": "",
-          "description": "Detailed usage breakdown (/stats is a Claude-compatible alias)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "stats",
-          "args": "",
-          "description": "Detailed usage breakdown (/stats is a Claude-compatible alias)",
+          "description": "Detailed usage breakdown",
           "supportsNonInteractive": true
         },
         {
@@ -5707,12 +5661,6 @@
           "supportsNonInteractive": true
         },
         {
-          "name": "peers",
-          "args": "",
-          "description": "List live concurrent AMI CLI sessions (peers) running on this machine",
-          "supportsNonInteractive": true
-        },
-        {
           "name": "attach",
           "args": "[id]",
           "description": "List daemon-hosted live sessions, or cold-attach one by id (reports the in-process fallback when no daemon is running)",
@@ -5720,12 +5668,6 @@
         },
         {
           "name": "resume",
-          "args": "[id or search term]",
-          "description": "Resume a previous session by id, exact custom title, or free-text search term (no arg: latest)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "continue",
           "args": "[id or search term]",
           "description": "Resume a previous session by id, exact custom title, or free-text search term (no arg: latest)",
           "supportsNonInteractive": true
@@ -5876,20 +5818,8 @@
         },
         {
           "name": "agents",
-          "args": "[<source>|show <name>|edit <name>|create [<method> [<description>]]|delete <name>]",
-          "description": "List available agents (filter by source: built-in|plugin|user|project), inspect one with its model + permission-filtered tool catalog via \"show <name>\", open a file-backed agent's definition in your $EDITOR via \"edit <name>\", start a new agent via \"create\" (method: generate|manual; \"create generate <description>\" has the model author the agent definition — add --save [--scope project|user] to write it to disk, --memory user|project|local to give it persistent memory, or --edit to save and open it in your $EDITOR), or remove a file-backed agent via \"delete <name> --yes\" (a bare delete shows a confirmation prompt first; built-in/plugin/managed agents are read-only)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "tasks",
-          "args": "",
-          "description": "Manage background agent tasks and bash jobs (list, show, kill, stop)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "bashes",
-          "args": "",
-          "description": "Manage background agent tasks and bash jobs (list, show, kill, stop)",
+          "args": "[running [<id>|stop <id>|stop all]|workflows [<id>|stop <id>|save <runId> <name>]|shells [<id>|stop <id>]|<source>|show <name>|edit <name>|create [<method> [<description>]]|delete <name>]",
+          "description": "List running agents via \"running\" (it also opens the Agents tab, where n jumps to the next agent that needs you, 1-9 to a row and f filters by need you, working, idle or failed), show one agent's output with \"running <id>\", stop one with \"running stop <id>\" or every one with \"running stop all\"; monitor, stop and save background workflow runs via \"workflows\" (/agents workflows · /agents workflows <id> · /agents workflows stop <id> · /agents workflows save <runId> <name>); list, show and stop background shell commands and monitors via \"shells\" (/agents shells · /agents shells <id> · /agents shells stop <id>); otherwise list available agents (filter by source: built-in|plugin|user|project), inspect one with its model + permission-filtered tool catalog via \"show <name>\", open a file-backed agent's definition in your $EDITOR via \"edit <name>\", start a new agent via \"create\" (method: generate|manual; \"create generate <description>\" has the model author the agent definition — add --save [--scope project|user] to write it to disk, --memory user|project|local to give it persistent memory, or --edit to save and open it in your $EDITOR), or remove a file-backed agent via \"delete <name> --yes\" (a bare delete shows a confirmation prompt first; built-in/plugin/managed agents are read-only)",
           "supportsNonInteractive": true
         },
         {
@@ -5942,14 +5872,8 @@
         },
         {
           "name": "thinking",
-          "args": "[level]",
-          "description": "Toggle thinking/reasoning-effort mode (off, low, medium, high, max, auto); an explicit level is saved to user settings (survives restart), auto is session-only; /effort is a Claude-compatible alias",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "effort",
-          "args": "[level]",
-          "description": "Toggle thinking/reasoning-effort mode (off, low, medium, high, max, auto); an explicit level is saved to user settings (survives restart), auto is session-only; /effort is a Claude-compatible alias",
+          "args": "[level|up|down] [save]",
+          "description": "Toggle thinking/reasoning-effort mode (off, low, medium, high, max, auto; up/down step one level); the change lasts for this session, and save keeps an explicit level across restarts (auto is never saved)",
           "supportsNonInteractive": true
         },
         {
@@ -5965,21 +5889,9 @@
           "supportsNonInteractive": false
         },
         {
-          "name": "sh",
-          "args": "[--panel] [command]",
-          "description": "Hand the terminal to an interactive sub-shell (no arg) or run a command through $SHELL with the live TTY (pagers, $EDITOR, interactive git); `--panel` opens a persistent tmux-backed shell that survives toggles (Alt+J to return); the TUI is restored on return",
-          "supportsNonInteractive": false
-        },
-        {
           "name": "config",
           "args": "[set <key> <value> | undo | search <query>]",
           "description": "Show resolved configuration, set a config key, undo the last set (/config undo), or search keys (/config search <query>)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "settings",
-          "args": "[status|config|usage|set <key> <value>]",
-          "description": "Alias for /config (view config; /settings set <key> <value>); a section keyword opens that pane (status | config | usage)",
           "supportsNonInteractive": true
         },
         {
@@ -6003,19 +5915,7 @@
         {
           "name": "accounts",
           "args": "[<subcommand>]",
-          "description": "EXPERIMENTAL subscription logins (alias /login <provider>): sign in to Codex/Claude/Gemini/Antigravity/Grok subscriptions or custom providers, tune per-provider base URL, headers, user agent, betas, TLS and models, import/export sub2api bundles; /accounts help lists every subcommand",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "account",
-          "args": "[<subcommand>]",
-          "description": "EXPERIMENTAL subscription logins (alias /login <provider>): sign in to Codex/Claude/Gemini/Antigravity/Grok subscriptions or custom providers, tune per-provider base URL, headers, user agent, betas, TLS and models, import/export sub2api bundles; /accounts help lists every subcommand",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "login",
-          "args": "[<subcommand>]",
-          "description": "EXPERIMENTAL subscription logins (alias /login <provider>): sign in to Codex/Claude/Gemini/Antigravity/Grok subscriptions or custom providers, tune per-provider base URL, headers, user agent, betas, TLS and models, import/export sub2api bundles; /accounts help lists every subcommand",
+          "description": "EXPERIMENTAL subscription logins (/accounts login <provider>): sign in to Codex/Claude/Gemini/Antigravity/Grok subscriptions or custom providers, tune per-provider base URL, headers, user agent, betas, TLS and models, import/export sub2api bundles; /accounts help lists every subcommand",
           "supportsNonInteractive": true
         },
         {
@@ -6182,9 +6082,15 @@
         },
         {
           "name": "update",
-          "args": "[apply] [latest|stable|<version>] [--force] | history [N]",
-          "description": "Check for a newer release and show how to install it; `apply` runs the install in-process and reports progress (pick the latest/stable channel or pin a version like 1.2.3); `--force` reinstalls the current version even when already up to date; `history [N]` lists recent releases newest-first so you can roll back with `apply <version>`",
+          "args": "[apply [--force]]",
+          "description": "Check for a newer AMI release; `apply` installs it over this binary (the install script) and checks the result; `--force` reinstalls even when this build is current",
           "supportsNonInteractive": true
+        },
+        {
+          "name": "restart",
+          "args": "",
+          "description": "Start AMI again on this conversation (after /update apply: the new version)",
+          "supportsNonInteractive": false
         },
         {
           "name": "version",
@@ -6507,7 +6413,7 @@
         {
           "name": "provision",
           "args": "runpod share <pod-id>",
-          "description": "Generate a share token for teammates to join this pod",
+          "description": "Generate a share token for agents to join this pod",
           "supportsNonInteractive": true
         },
         {
@@ -6537,13 +6443,7 @@
         {
           "name": "diff-review",
           "args": "[ref]",
-          "description": "Open an interactive per-line diff review: navigate the working-tree diff (or vs a ref), attach notes to lines, then batch them as instructions to a chosen fleet agent",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "fleet",
-          "args": "",
-          "description": "Open the navigable attention-bucketed fleet overlay: browse AMI instances + subagents grouped by whether they need you, with scope switching, 1-9 jump, next-needs-you, and an MRU jump palette",
+          "description": "Open an interactive per-line diff review: navigate the working-tree diff (or vs a ref), attach notes to lines, then batch them as instructions to a running agent you choose",
           "supportsNonInteractive": true
         },
         {
@@ -6559,12 +6459,6 @@
           "supportsNonInteractive": true
         },
         {
-          "name": "pr",
-          "args": "",
-          "description": "Commit, push, and open or update a pull request",
-          "supportsNonInteractive": true
-        },
-        {
           "name": "copy",
           "args": "[N] [--file] [--list | --block M | --always | --cancel]",
           "description": "Copy the Nth-newest assistant reply (default: latest), reporting char + line counts; --file also writes it to .ami/copy/ (a single code block as copy<ext>, else response.md). /copy --list [N] lists the reply's code blocks with descriptions; /copy --block M [N] [--file] copies just the Mth code block; /copy --always persists the copyFullResponse preference (skip the picker from now on; revert via /config); /copy --cancel cleanly aborts the picker (copies nothing)",
@@ -6573,7 +6467,7 @@
         {
           "name": "review",
           "args": "[target|prs] [--effort <level>] [--fix] [--comment]",
-          "description": "Review changes via the code-review skill (no target reviews the working-tree diff); /review prs (or --list) lists open pull requests to pick one; /review <number> reviews a PR",
+          "description": "Review changes via the code-review skill (no target reviews the working-tree diff); /review prs lists open pull requests to pick one; /review <number> reviews a PR",
           "options": [
             {
               "name": "--effort <level>",
@@ -6605,7 +6499,7 @@
         {
           "name": "export",
           "args": "[json|png|svg|clipboard|clipboard png|stdout|preview|<path>] [verbose] [cols=N] [chunk=N]",
-          "description": "Export conversation to markdown, JSON, a PNG image, an SVG image, copy it to the clipboard (text, or as a PNG image with `clipboard png`), or dump it to the terminal scrollback with `stdout`; `/export preview [json|png|svg]` shows the default filename + save directory without writing; add `verbose` (alias `full`) for full message bodies, `cols=N` to word-wrap to N columns, `chunk=N` to set the streaming batch size; for PNG/image exports add render knobs `scale=N`, `pad=N` (or `padx=`/`pady=`), `radius=N`, `bg=#rrggbb`, `fg=#rrggbb`",
+          "description": "Export conversation to markdown, JSON, a PNG image, an SVG image, copy it to the clipboard (text, or as a PNG image with `clipboard png`), or dump it to the terminal scrollback with `stdout`; `/export preview [json|png|svg]` shows the default filename + save directory without writing; add `verbose` for full message bodies, `cols=N` to word-wrap to N columns, `chunk=N` to set the streaming batch size; for PNG/image exports add render knobs `scale=N`, `pad=N` (or `padx=`/`pady=`), `radius=N`, `bg=#rrggbb`, `fg=#rrggbb`",
           "supportsNonInteractive": true
         },
         {
@@ -6628,12 +6522,6 @@
         },
         {
           "name": "mailbox",
-          "args": "",
-          "description": "Inspect pending inter-agent/peer messages waiting in this session's mailbox (count, revision, previews)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "inbox",
           "args": "",
           "description": "Inspect pending inter-agent/peer messages waiting in this session's mailbox (count, revision, previews)",
           "supportsNonInteractive": true
@@ -6664,12 +6552,6 @@
         },
         {
           "name": "todos",
-          "args": "",
-          "description": "Show the current session task list (read-only; the user-facing view of the model's todo list)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "todo",
           "args": "",
           "description": "Show the current session task list (read-only; the user-facing view of the model's todo list)",
           "supportsNonInteractive": true
@@ -6867,12 +6749,6 @@
           "supportsNonInteractive": false
         },
         {
-          "name": "flows",
-          "args": "[<id> | stop <id> | save <runId> <name>]",
-          "description": "Monitor, stop, and save background workflow runs (/flows · /flows <id> · /flows stop <id> · /flows save <runId> <name>)",
-          "supportsNonInteractive": true
-        },
-        {
           "name": "mode",
           "args": "[ask|edit|agent]",
           "description": "Show or switch chat mode: ask (read-only tools), edit (file tools, no shell) or agent (every tool)",
@@ -6933,12 +6809,6 @@
           "supportsNonInteractive": false
         },
         {
-          "name": "checkpoint",
-          "args": "[N] [code|both] [to <message#>] [--dry-run]",
-          "description": "Restore the conversation (and, with code|both, the code) to an earlier point; with no argument, opens an interactive picker of your past turns to rewind to; --dry-run previews the dropped turns + file churn (changed files, +insertions/-deletions) without changing anything",
-          "supportsNonInteractive": false
-        },
-        {
           "name": "loop",
           "args": "[interval] <prompt>",
           "description": "Create, list, or stop recurring tasks (interval defaults to 10m)",
@@ -6958,26 +6828,6 @@
         },
         {
           "name": "permissions",
-          "args": "[cycle|<mode> [--save [project|user]]|default --save|allow <rule> [--save <tier>]|deny <rule> [--save <tier>]|ask <rule> [--save <tier>]|remove <rule>|filter <query>|approve <n…>|retry [<n…>]|defaults|effective|critique [--model <model>]|destinations]",
-          "description": "Show/modify permission mode, rules, shadowed-rule and recent-denial review; set the mode (add --save to make it your persistent default — user-global, or project-scoped with --save project; \"default --save\" drops the saved default); allow/deny/ask-before/remove a rule (ask TIGHTENS by forcing a prompt; optionally persist it to a settings tier with --save); filter the (alphabetically sorted) rule list by a case-insensitive substring; approve denied commands by number (add allow rule, no re-run) or retry them (allow + re-attempt, all or by number); dump the default/effective classifier patterns, list rule save destinations, or get an LLM critique of your rules (optionally against a chosen --model)",
-          "options": [
-            {
-              "name": "cycle",
-              "description": "Switch to the next permission mode, as Shift+Tab does."
-            },
-            {
-              "name": "--save [project|user]",
-              "description": "Make the mode your default: for every project (user, the default) or for this project only (project)."
-            },
-            {
-              "name": "defaults",
-              "description": "Show the built-in safe-command list, the hardline-deny patterns and the destructive-command sets."
-            }
-          ],
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "allowed-tools",
           "args": "[cycle|<mode> [--save [project|user]]|default --save|allow <rule> [--save <tier>]|deny <rule> [--save <tier>]|ask <rule> [--save <tier>]|remove <rule>|filter <query>|approve <n…>|retry [<n…>]|defaults|effective|critique [--model <model>]|destinations]",
           "description": "Show/modify permission mode, rules, shadowed-rule and recent-denial review; set the mode (add --save to make it your persistent default — user-global, or project-scoped with --save project; \"default --save\" drops the saved default); allow/deny/ask-before/remove a rule (ask TIGHTENS by forcing a prompt; optionally persist it to a settings tier with --save); filter the (alphabetically sorted) rule list by a case-insensitive substring; approve denied commands by number (add allow rule, no re-run) or retry them (allow + re-attempt, all or by number); dump the default/effective classifier patterns, list rule save destinations, or get an LLM critique of your rules (optionally against a chosen --model)",
           "options": [
@@ -7027,12 +6877,6 @@
           "supportsNonInteractive": false
         },
         {
-          "name": "signout",
-          "args": "",
-          "description": "Sign out: securely wipe ALL stored credentials (keychain / credentials file) and invalidate the auth caches",
-          "supportsNonInteractive": false
-        },
-        {
           "name": "admission",
           "args": "",
           "description": "Show tool/MCP/skill/hook admission log (register/connect/load decisions)",
@@ -7053,19 +6897,7 @@
         {
           "name": "plugin",
           "args": "",
-          "description": "Manage plugins and marketplaces (aliases: /plugins, /marketplace)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "plugins",
-          "args": "",
-          "description": "Manage plugins and marketplaces (aliases: /plugins, /marketplace)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "marketplace",
-          "args": "",
-          "description": "Manage plugins and marketplaces (aliases: /plugins, /marketplace)",
+          "description": "Manage plugins and marketplaces",
           "supportsNonInteractive": true
         },
         {
@@ -7194,8 +7026,8 @@
         },
         {
           "name": "plugin",
-          "args": "doctor|errors",
-          "description": "Diagnose plugin/marketplace load failures with remediation (alias: /plugin errors)",
+          "args": "doctor",
+          "description": "Diagnose plugin/marketplace load failures with remediation",
           "supportsNonInteractive": true
         },
         {
@@ -7219,13 +7051,7 @@
         {
           "name": "bug",
           "args": "[<description>]",
-          "description": "Draft a pre-filled GitHub bug report / feedback issue (secrets redacted, environment attached) (alias: /feedback)",
-          "supportsNonInteractive": true
-        },
-        {
-          "name": "feedback",
-          "args": "[<description>]",
-          "description": "Draft a pre-filled GitHub bug report / feedback issue (secrets redacted, environment attached) (alias: /feedback)",
+          "description": "Draft a pre-filled GitHub bug report / feedback issue (secrets redacted, environment attached)",
           "supportsNonInteractive": true
         },
         {
@@ -7262,6 +7088,165 @@
       "fields": null
     },
     {
+      "name": "relocatedCommands",
+      "description": "Retired command names and the command that replaced each. Typing a retired name says which command to use and runs nothing.",
+      "kind": "list",
+      "value": null,
+      "items": [
+        {
+          "name": "allowed-tools",
+          "description": "Retired: use /permissions. Every command has one name.",
+          "replacement": "permissions",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "checkpoint",
+          "description": "Retired: use /rewind. Every command has one name.",
+          "replacement": "rewind",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "bashes",
+          "description": "Retired: use /agents shells. Every command has one name.",
+          "replacement": "agents shells",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "fleet",
+          "description": "Retired: use /agents running. Every command has one name.",
+          "replacement": "agents running",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "flows",
+          "description": "Retired: use /agents workflows. Every command has one name.",
+          "replacement": "agents workflows",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "workflows",
+          "description": "Retired: use /agents workflows. Every command has one name.",
+          "replacement": "agents workflows",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "effort",
+          "description": "Retired: use /thinking. Every command has one name.",
+          "replacement": "thinking",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "feedback",
+          "description": "Retired: use /bug. Every command has one name.",
+          "replacement": "bug",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "stats",
+          "description": "Retired: use /usage. Every command has one name.",
+          "replacement": "usage",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "settings",
+          "description": "Retired: use /config. Every command has one name.",
+          "replacement": "config",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "plugins",
+          "description": "Retired: use /plugin. Every command has one name.",
+          "replacement": "plugin",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "marketplace",
+          "description": "Retired: use /plugin. Every command has one name.",
+          "replacement": "plugin",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "exit",
+          "description": "Retired: use /quit. Every command has one name.",
+          "replacement": "quit",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "reset",
+          "description": "Retired: use /clear. Every command has one name.",
+          "replacement": "clear",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "new",
+          "description": "Retired: use /clear. Every command has one name.",
+          "replacement": "clear",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "peers",
+          "description": "Retired: use /ps. Every command has one name.",
+          "replacement": "ps",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "continue",
+          "description": "Retired: use /resume. Every command has one name.",
+          "replacement": "resume",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "sh",
+          "description": "Retired: use /shell. Every command has one name.",
+          "replacement": "shell",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "account",
+          "description": "Retired: use /accounts. Every command has one name.",
+          "replacement": "accounts",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "login",
+          "description": "Retired: use /accounts login. Every command has one name.",
+          "replacement": "accounts login",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "pr",
+          "description": "Retired: use /commit-push-pr. Every command has one name.",
+          "replacement": "commit-push-pr",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "inbox",
+          "description": "Retired: use /mailbox. Every command has one name.",
+          "replacement": "mailbox",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "todo",
+          "description": "Retired: use /todos. Every command has one name.",
+          "replacement": "todos",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "signout",
+          "description": "Retired: use /logout. Every command has one name.",
+          "replacement": "logout",
+          "note": "Every command has one name."
+        },
+        {
+          "name": "tasks",
+          "description": "Retired: use /agents running. Shell jobs and monitors are under /agents shells, workflow runs under /agents workflows.",
+          "replacement": "agents running",
+          "note": "Shell jobs and monitors are under /agents shells, workflow runs under /agents workflows."
+        }
+      ],
+      "fields": null
+    },
+    {
       "name": "tools",
       "description": "The built-in tools the model can call, with a one-line summary and the prompt the model reads.",
       "kind": "list",
@@ -7289,14 +7274,14 @@
         {
           "name": "grep",
           "summary": "Searches file contents with regular expressions (ripgrep).",
-          "description": "A powerful search tool built on ripgrep (with graceful grep and in-process fallbacks).\n\nUsage:\n- Supports full regex syntax (e.g. \"log.*Error\", \"function\\s+\\w+\").\n- Filter files with the `glob`/`include` parameter (e.g. \"*.js\", \"**/*.tsx\") or the `type` parameter (e.g. \"js\", \"py\", \"rust\", \"go\", \"java\") — `type` is more efficient for standard file types.\n- Output modes: \"content\" shows matching lines, \"files_with_matches\" shows only file paths (default, most token-efficient), \"count\" shows match counts per file.\n- Pattern syntax uses ripgrep (not basic grep): literal braces need escaping (use \"interface\\{\\}\" to find \"interface{}\" in Go code).\n- Multiline matching: by default patterns match within a single line only. For cross-line patterns like \"struct \\{[\\s\\S]*?field\", pass multiline: true.\n- Prefer this tool over invoking `grep`/`rg` through the bash tool: it enforces read permissions, VCS exclusions and result caps, and returns matching lines with file paths and line numbers.\n- For an open-ended search that needs multiple rounds of grep/glob (you are not confident a single pattern will find the right match), delegate to the `task` tool (subagent) instead of running many searches yourself.",
+          "description": "A powerful search tool built on ripgrep (with graceful grep and in-process fallbacks).\n\nUsage:\n- Supports full regex syntax (e.g. \"log.*Error\", \"function\\s+\\w+\").\n- Filter files with the `glob`/`include` parameter (e.g. \"*.js\", \"**/*.tsx\") or the `type` parameter (e.g. \"js\", \"py\", \"rust\", \"go\", \"java\") — `type` is more efficient for standard file types.\n- Output modes: \"content\" shows matching lines, \"files_with_matches\" shows only file paths (default, most token-efficient), \"count\" shows match counts per file.\n- Pattern syntax uses ripgrep (not basic grep): literal braces need escaping (use \"interface\\{\\}\" to find \"interface{}\" in Go code).\n- Multiline matching: by default patterns match within a single line only. For cross-line patterns like \"struct \\{[\\s\\S]*?field\", pass multiline: true.\n- Prefer this tool over invoking `grep`/`rg` through the bash tool: it enforces read permissions, VCS exclusions and result caps, and returns matching lines with file paths and line numbers.\n- For an open-ended search that needs multiple rounds of grep/glob (you are not confident a single pattern will find the right match), delegate to the `task` tool (agent) instead of running many searches yourself.",
           "isReadOnly": true,
           "searchHint": "search file contents with regex (ripgrep)"
         },
         {
           "name": "glob",
           "summary": "Finds files whose paths match a glob pattern.",
-          "description": "Find files matching a glob pattern. Works with any codebase size. Supports glob patterns like \"**/*.ts\" or \"src/**/*.json\". Returns matching file paths relative to the working directory, sorted by modification time (most recently modified first). When you are doing an open-ended search that may require multiple rounds of globbing and grepping, use the `task` tool to delegate it to a sub-agent instead.",
+          "description": "Find files matching a glob pattern. Works with any codebase size. Supports glob patterns like \"**/*.ts\" or \"src/**/*.json\". Returns matching file paths relative to the working directory, sorted by modification time (most recently modified first). When you are doing an open-ended search that may require multiple rounds of globbing and grepping, use the `task` tool to delegate it to an agent instead.",
           "isReadOnly": true
         },
         {
@@ -7323,7 +7308,7 @@
         {
           "name": "notebook_edit",
           "summary": "Replaces, inserts or deletes a cell in a Jupyter notebook.",
-          "description": "Replace, insert, or delete a specific cell in a Jupyter notebook (.ipynb file). Jupyter notebooks are interactive documents that combine code, text, and visualizations, commonly used for data analysis and scientific computing. The notebook_path must be an absolute path. Use edit_mode=insert to add a new cell after the selected cell (or at the end when no cell is selected); use edit_mode=delete to remove the selected cell.",
+          "description": "Replace, insert, or delete a specific cell in a Jupyter notebook (.ipynb file). Jupyter notebooks are interactive documents that combine code, text, and visualizations, commonly used for data analysis and scientific computing. The notebook_path must be an absolute path. Use edit_mode=insert to add a new cell: given cell_number N it becomes cell N (the cell there and those after it move down, so 0 puts it first), given cell_id it goes right after that cell, and given neither it goes at the end. Inserting into a notebook that does not exist yet creates it, so build a new notebook by inserting its cells in order without a cell_number. Use edit_mode=delete to remove the selected cell.",
           "isReadOnly": false,
           "userFacingName": "Edit Notebook",
           "searchHint": "jupyter ipynb notebook cell code markdown edit insert delete"
@@ -7356,7 +7341,7 @@
         {
           "name": "task_tracker",
           "summary": "Creates and updates the tasks that track progress on larger work.",
-          "description": "Create and manage tasks to track progress on complex work. This demonstrates thoroughness to the user and helps the user understand the progress of their requests, so keep the list honest and up to date. Actions: \"create\" (new task), \"update\" (change status/details), \"list\" (show all), \"get\" (single task), \"delete\" (remove), \"claim\" (atomically assign and start), \"release\" (give up a claim: clear owner and revert in_progress back to pending), \"next\" (find the next available task to work on), \"status\" (per-owner idle/busy introspection). Supports task dependencies via addBlocks/addBlockedBy to express ordering constraints. Prefer tasks in id order (lowest id first). Check the list first to avoid creating duplicate tasks. Authoring for teammates: tasks are created with status \"pending\" and no owner — assign one with \"update\"/\"claim\" using the owner parameter. Include enough detail in the description for another agent to understand and complete the task on its own. When to \"list\": to see available work (pending, unowned, unblocked), check overall progress, find blocked tasks, and after completing a task to surface newly unblocked work. A task whose blockedBy is non-empty cannot be claimed until those dependencies complete. When to \"get\": to read the full details before starting a task — it returns the fields subject, description, status, blocks (tasks waiting on this one) and blockedBy (tasks that must complete first); verify blockedBy is empty before you begin, and use \"list\" to see all tasks in summary form. Pull-based teammates: call \"next\" (optionally with owner) to get the next pending/unowned/unblocked task, then \"claim\" it, work it, mark it completed, and repeat. If you claim a task but cannot start it, \"release\" it so another teammate can pick it up. Staleness: in shared/multi-owner task lists others may change a task between your reads — re-read the latest state with action \"get\" before you \"update\" or \"claim\" a task you did not just create, so you do not act on stale data. Completion discipline: only mark a task completed when the work is FULLY accomplished and verified. Never mark a task completed if tests are failing, the implementation is partial, you hit unresolved errors, or you could not find required files or dependencies — leave it in_progress and fix the root cause first; if blocked, create a new blocker task describing what must be resolved instead of closing.",
+          "description": "Create and manage tasks to track progress on complex work. This demonstrates thoroughness to the user and helps the user understand the progress of their requests, so keep the list honest and up to date. Actions: \"create\" (new task), \"update\" (change status/details), \"list\" (show all), \"get\" (single task), \"delete\" (remove), \"claim\" (atomically assign and start), \"release\" (give up a claim: clear owner and revert in_progress back to pending), \"next\" (find the next available task to work on), \"status\" (per-owner idle/busy introspection). Supports task dependencies via addBlocks/addBlockedBy to express ordering constraints. Prefer tasks in id order (lowest id first). Check the list first to avoid creating duplicate tasks. Authoring for agents: tasks are created with status \"pending\" and no owner — assign one with \"update\"/\"claim\" using the owner parameter. Include enough detail in the description for another agent to understand and complete the task on its own. When to \"list\": to see available work (pending, unowned, unblocked), check overall progress, find blocked tasks, and after completing a task to surface newly unblocked work. A task whose blockedBy is non-empty cannot be claimed until those dependencies complete. When to \"get\": to read the full details before starting a task — it returns the fields subject, description, status, blocks (tasks waiting on this one) and blockedBy (tasks that must complete first); verify blockedBy is empty before you begin, and use \"list\" to see all tasks in summary form. Pull-based agents: call \"next\" (optionally with owner) to get the next pending/unowned/unblocked task, then \"claim\" it, work it, mark it completed, and repeat. If you claim a task but cannot start it, \"release\" it so another agent can pick it up. Staleness: in shared/multi-owner task lists others may change a task between your reads — re-read the latest state with action \"get\" before you \"update\" or \"claim\" a task you did not just create, so you do not act on stale data. Completion discipline: only mark a task completed when the work is FULLY accomplished and verified. Never mark a task completed if tests are failing, the implementation is partial, you hit unresolved errors, or you could not find required files or dependencies — leave it in_progress and fix the root cause first; if blocked, create a new blocker task describing what must be resolved instead of closing.",
           "isReadOnly": false
         },
         {
@@ -7381,20 +7366,20 @@
         {
           "name": "task_kill",
           "summary": "Stops a background task and its child processes.",
-          "description": "Stop a running background task by its ID. Kills the process and its children. Use this tool when you need to terminate a long-running background task. Takes a task_id parameter identifying the task to stop and returns a success or failure status. Idempotent and concurrency-safe: stopping an already-finished task (or one that exits during the stop) is reported as success, not an error. Pass cleanup:true to also reap the task (remove it from the task list and delete its output file). Returns the stopped task's type (agent/bash) and command/description plus a machine-readable reason code on both success and failure ([code: invalid_input] / [code: not_found] / [code: kill_failed]). Pass prune_idle:true (no task_id) to BULK-STOP every idle teammate at once, reclaiming concurrency slots from agents that have gone quiet while leaving busy teammates untouched.",
+          "description": "Stop a running background task by its ID. Kills the process and its children. Use this tool when you need to terminate a long-running background task. Takes a task_id parameter identifying the task to stop and returns a success or failure status. Idempotent and concurrency-safe: stopping an already-finished task (or one that exits during the stop) is reported as success, not an error. Pass cleanup:true to also reap the task (remove it from the task list and delete its output file). Returns the stopped task's type (agent/bash) and command/description plus a machine-readable reason code on both success and failure ([code: invalid_input] / [code: not_found] / [code: kill_failed]). Pass prune_idle:true (no task_id) to BULK-STOP every idle agent at once, reclaiming concurrency slots from agents that have gone quiet while leaving busy agents untouched.",
           "isReadOnly": false,
           "searchHint": "kill a running background task"
         },
         {
           "name": "task_list",
-          "summary": "Lists background tasks and subagents with their status.",
-          "description": "List all background tasks and subagents with their status, PID, elapsed time, token usage (agents), and command. Supports optional filtering by status or type.\n\nWhen to use: to check on long-running bash commands, subagents, or tasks started with run_in_background — see what is still running, inspect progress, or find a finished task to read or clean up.\n\nEach row starts with a taskId. Pass that taskId to task_output <taskId> to read a task's output (or wait for it to finish), and to task_kill <taskId> to stop a running task.",
+          "summary": "Lists background tasks and agents with their status.",
+          "description": "List all background tasks and agents with their status, PID, elapsed time, token usage (agents), and command. Supports optional filtering by status or type.\n\nWhen to use: to check on long-running bash commands, agents, or tasks started with run_in_background — see what is still running, inspect progress, or find a finished task to read or clean up.\n\nEach row starts with a taskId. Pass that taskId to task_output <taskId> to read a task's output (or wait for it to finish), and to task_kill <taskId> to stop a running task.",
           "isReadOnly": true
         },
         {
           "name": "skill",
           "summary": "Runs a skill by name.",
-          "description": "Invoke a skill by name. The skill's instructions are loaded and executed (inline or in a subagent). Use this when a skill matches the user's request. Available skills are listed in the system prompt. A user-typed slash command (e.g. /commit) IS a skill invocation — pass the bare name (\"commit\"). A leading slash is tolerated and stripped. Do NOT use this tool for built-in CLI commands (/help, /clear, /model, etc.) — those are handled by the CLI, not skills. When a skill applies, you MUST invoke it with this tool BEFORE writing your answer — do the invocation first, then respond using what it returns. NEVER merely mention or describe a skill (or tell the user to run it) without actually calling this tool. Do NOT re-invoke a skill that is already active/loaded in this conversation — invoke each applicable skill once. With no skill name it reports the available skills.",
+          "description": "Invoke a skill by name. The skill's instructions are loaded and executed (inline or in an agent). Use this when a skill matches the user's request. Available skills are listed in the system prompt. A user-typed slash command (e.g. /commit) IS a skill invocation — pass the bare name (\"commit\"). A leading slash is tolerated and stripped. Do NOT use this tool for built-in CLI commands (/help, /clear, /model, etc.) — those are handled by the CLI, not skills. When a skill applies, you MUST invoke it with this tool BEFORE writing your answer — do the invocation first, then respond using what it returns. NEVER merely mention or describe a skill (or tell the user to run it) without actually calling this tool. Do NOT re-invoke a skill that is already active/loaded in this conversation — invoke each applicable skill once. With no skill name it reports the available skills.",
           "isReadOnly": false
         },
         {
@@ -7406,25 +7391,25 @@
         {
           "name": "cron_delete",
           "summary": "Cancels scheduled jobs.",
-          "description": "Cancel scheduled cron job(s) by ID (as shown by cron_list). Delete one job with id, several at once with ids:[...], one by its human-readable name with name:\"...\", or every job you own with all:true. You can only delete jobs you own; a job created by another teammate is rejected. Pass ignoreMissing:true to treat an already-deleted / unknown id as a no-op (idempotent) instead of an error.",
+          "description": "Cancel scheduled cron job(s) by ID (as shown by cron_list). Delete one job with id, several at once with ids:[...], one by its human-readable name with name:\"...\", or every job you own with all:true. You can only delete jobs you own; a job created by another agent is rejected. Pass ignoreMissing:true to treat an already-deleted / unknown id as a no-op (idempotent) instead of an error.",
           "isReadOnly": false
         },
         {
           "name": "cron_list",
           "summary": "Lists scheduled jobs.",
-          "description": "List scheduled cron jobs (durable and session-only). A teammate sees only its own jobs; the lead sees all. Jobs are ordered by soonest next fire; an optional \"status\" filter (all|active|inactive) narrows the list.",
+          "description": "List scheduled cron jobs (durable and session-only). An agent sees only its own jobs; the lead sees all. Jobs are ordered by soonest next fire; an optional \"status\" filter (all|active|inactive) narrows the list.",
           "isReadOnly": true
         },
         {
           "name": "cron_get",
           "summary": "Shows the full details of one scheduled job.",
-          "description": "Get the full, untruncated detail of ONE scheduled cron job by its ID (as shown by cron_list). Unlike cron_list, which clips each job's prompt for a compact overview, cron_get returns the complete stored prompt plus the schedule, next/last fire times and flags. You can only read a job you own; a teammate's job is reported as not found.",
+          "description": "Get the full, untruncated detail of ONE scheduled cron job by its ID (as shown by cron_list). Unlike cron_list, which clips each job's prompt for a compact overview, cron_get returns the complete stored prompt plus the schedule, next/last fire times and flags. You can only read a job you own; an agent's job is reported as not found.",
           "isReadOnly": true
         },
         {
           "name": "cron_run",
           "summary": "Runs a scheduled job now.",
-          "description": "Run a scheduled cron job NOW, on demand, without waiting for its next cron time (useful for testing a schedule's prompt). Identify the job by id (as shown by cron_list) or by its human-readable name. Running advances the schedule exactly as a natural fire would: a recurring job is re-scheduled to its next time, a one-shot fires once then is removed. You can only run a job you own.",
+          "description": "Run a scheduled cron job NOW, on demand, without waiting for its next cron time (useful for testing a schedule's prompt). Identify the job by id (as shown by cron_list) or by its human-readable name. Running advances the schedule exactly as a natural fire would: a recurring job is re-scheduled to its next time, a one-shot fires once then is removed. Nothing runs the job in the background: the result hands you its prompt, and you carry out that task yourself in the same turn. You can only run a job you own.",
           "isReadOnly": false
         },
         {
@@ -7466,23 +7451,9 @@
           "isOpenWorld": true
         },
         {
-          "name": "todo_write",
-          "summary": "Writes the todo list for the current task.",
-          "description": "Create or update a structured todo list for the current task. Use this for non-trivial, multi-step work: tasks that need 3+ distinct steps, span multiple files, or where the user gave several requirements — write the plan up front, then keep exactly one item in_progress and mark items completed as you finish them (do not batch completions). Do NOT use it for trivial, single-step tasks, purely conversational replies, or work that is already done — tracking those just adds noise. By default the provided list REPLACES the stored list; pass merge:true to update existing items by id and append new ones instead of replacing (an AMI extension). ALWAYS provide both forms for each task: the imperative content (e.g. \"Run the tests\") AND an activeForm — the present-continuous label (e.g. \"Running tests\") shown while the item is in progress. activeForm is REQUIRED for any item whose status is in_progress. Item id is optional; if omitted, an index-based id is assigned.\nDiscipline: mark an item in_progress BEFORE you start it, and keep exactly one item in_progress at a time — complete the current item before starting the next. ONLY mark an item completed when it is FULLY accomplished; if you hit an error, are blocked, or only partially finished, keep it in_progress and add a new task describing what must be resolved. Capture new work as you learn it: immediately record new user instructions, and append follow-up or blocker tasks discovered mid-work. Remove tasks that are no longer relevant.",
-          "isReadOnly": false,
-          "searchHint": "manage the session task checklist plan progress"
-        },
-        {
-          "name": "todo_read",
-          "summary": "Reads the current todo list.",
-          "description": "Read the current session todo list without modifying it. Use this to re-check the plan and progress at any time (e.g. after resuming, or before deciding the next step) instead of issuing a no-op todo_write. Returns each item with its status; internal/hidden tasks are omitted. To create or update items, use todo_write.",
-          "isReadOnly": true,
-          "searchHint": "list all tasks read current todo checklist plan progress"
-        },
-        {
           "name": "config",
           "summary": "Reads, changes or validates AMI settings.",
-          "description": "Read or update AMI configuration. Use action=\"get\" [key] to read, action=\"set\" key=<name> value=<value> to write, or action=\"validate\" to check the config file against the schema (lists every bad value/unknown key + valid keys). Omit value to read a setting; include value to write it. Set value to \"default\" to reset a key to its built-in default.\n## Storage scope\nscope=\"project\" (default) reads/writes the project store .ami/config.json (this repo only); scope=\"global\" reads/writes the user-global store ~/.ami/config.json (applies to every project). Choose \"global\" for machine-wide preferences, \"project\" for repo-specific settings.\nSupported settings:\n  - model (string): Override the default model (e.g. \"claude-opus-4-8\", \"gpt-4o\").\n  - provider (string) [anthropic | openai | google | openrouter | vertex | bedrock]: LLM provider id (e.g. \"anthropic\", \"openai\", \"google\").\n  - baseUrl (string): Override the provider base URL (OpenAI-compatible endpoints).\n  - permissionMode (string) [ask | auto-allow | deny-all]: Default permission mode for tool usage (security-sensitive).\n  - thinkingLevel (string) [off | low | medium | high | max]: Extended-thinking level.\n  - maxEffortLevel (string) [low | medium | high | xhigh | max]: Cap on the reasoning-effort scale for subagents/code review.\n  - fallbackModel (string): Model to fall back to on provider errors.\n  - compactionModel (string): Model used for context compaction.\n  - maxTurns (number): Maximum agentic turns before the session stops.\n  - tokenBudget (number): Session token budget.\n  - maxBudgetUsd (number): Hard USD spend cap; the session stops when exceeded.\n  - skill (string): Default skill/stance to activate.\n  - cacheTtl (string) [5m | 1h]: Anthropic prompt-cache TTL.\n  - safeMode (boolean) [true | false]: Skip untrusted project-local hooks/MCP/memory/skills.\n  - deferTools (boolean) [true | false]: Defer long-tail tools until tool_search loads them.\n  - maxWebSearchesPerSession (number): Session-wide cap on web_search tool calls.\n  - bashOutputMaxChars (number): Cap (chars) on inline bash stdout before it is spilled.\n  - taskOutputMaxChars (number): Cap (chars) on inline background task output before spill.\n  - toolOutputMaxChars (number): Global default cap (chars) on a tool result (web_fetch, PDF, …) before spill; AMI_TOOL_OUTPUT_MAX_CHARS overrides.\n  - statusLine (string): Shell command whose stdout renders as a custom status line.\n  - superinference.enforcing (boolean) [true | false]: Enforce the SuperInference reflection gate.\n  - superinference.useLLMCritic (boolean) [true | false]: Use an LLM critic in the SuperInference gate.\n\n## Model\nSet the \"model\" key to a provider model id, or one of these aliases, or \"default\" to use the built-in default. `/model list` shows every id; a few per provider:\n  - openai: gpt-6-luna, gpt-5.6-luna, codex-auto-review, gpt-4.1 (+61 more)\n  - anthropic: claude-haiku-5-5, claude-haiku-4-5, claude-fable-5, claude-fable-5-1 (+22 more)\n  - google: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+31 more)\n  - groq: openai/gpt-oss-20b, openai/gpt-oss-120b, meta-models/muse-spark-open, minimaxai/minimax-m2.7 (+2 more)\n  - mistral: mistral-small-latest, mistral-large-latest, codestral-2508, codestral-latest (+39 more)\n  - xai: grok-4.7, grok-4.6, grok-4.20, grok-4.20-0309 (+37 more)\n  - deepseek: deepseek-v4-pro, deepseek-coder, deepseek-flash, deepseek-r1 (+2 more)\n  - togetherai: zai-org/GLM-5.3-Flash, zai-org/GLM-5.3, MiniMaxAI/MiniMax-M3.1-Flash, Prism-ML/Ternary-Bonsai-27B (+17 more)\n  - cohere: command-r7b-12-2024, command-a-03-2025, c4ai-aya-expanse-32b, c4ai-aya-vision-32b (+7 more)\n  - fireworks: accounts/fireworks/models/glm-5p3-flash, accounts/fireworks/models/glm-5p1, accounts/fireworks/models/chronos-hermes-13b-v2, accounts/fireworks/models/code-llama-13b (+328 more)\n  - perplexity: sonar, sonar-pro, anthropic/claude-fable-5, anthropic/claude-fable-5-1 (+89 more)\n  - deepinfra: deepseek-ai/DeepSeek-V4.1-Flash, deepseek-ai/DeepSeek-V4-Flash, ByteDance/Seed-1.8, ByteDance/Seed-2.0-code (+133 more)\n  - cerebras: gpt-oss-120b, qwen-3.8-27b, gemma-4-31b, llama-3.1-70b (+1 more)\n  - alibaba: qwen3.8-flash, qwen-plus, deepseek-v4-flash-0731, deepseek-v4-pro (+41 more)\n  - openrouter: deepseek/deepseek-v4-flash, anthropic/claude-fable-5.2, deepseek/deepseek-v4-pro, google/gemini-4-hydrogen (+2 more)\n  - nvidia: nvidia/nemotron-3-super-120b-a12b, nvidia/nemotron-3-ultra-550b-a55b, 01-ai/yi-large, aisingapore/sea-lion-7b-instruct (+41 more)\n  - azure-openai: gpt-6-luna, gpt-5.6-luna, chat-latest, computer-use-preview (+77 more)\n  - amazon-bedrock: ai21.j2-mid-v1, ai21.j2-ultra-v1, ai21.jamba-instruct-v1:0, amazon.nova-2-lite-v1:0 (+311 more)\n  - anthropic-vertex: claude-haiku-5-5, claude-sonnet-5-5, claude-3-sonnet, claude-fable-5 (+12 more)\n  - google-vertex: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+31 more)\n  - azure-foundry: claude-haiku-5-5, claude-sonnet-5-5, claude-fable-5, claude-fable-5-1 (+15 more)\nAliases: sonnet -> claude-sonnet-5-5 (Sonnet 5.5): Balanced — best for everyday tasks. Generally recommended for most coding tasks., opus -> claude-opus-5-5 (Opus 5.5): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., haiku -> claude-haiku-5-5 (Haiku 5.5): Fastest for quick answers. Lower cost but less capable than Sonnet — use for simple, well-scoped tasks., best -> claude-opus-5-5 (Opus 5.5): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., sonnet[1m] -> claude-sonnet-5-5 (Sonnet 5.5): Balanced — best for everyday tasks. Generally recommended for most coding tasks., opus[1m] -> claude-opus-5-5 (Opus 5.5): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., opusplan -> claude-opus-5-5 (Opus 5.5): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult.\n\nExamples:\n  - Read all settings: action=\"get\"\n  - Read one setting: action=\"get\" key=\"model\"\n  - Set a model: action=\"set\" key=\"model\" value=\"claude-opus-4-6\"\n  - Enable a boolean: action=\"set\" key=\"safeMode\" value=\"true\"\n  - Set a number: action=\"set\" key=\"maxTurns\" value=\"40\"\n  - Set in the global store: action=\"set\" key=\"model\" value=\"opus\" scope=\"global\"\n  - Reset to default: action=\"set\" key=\"model\" value=\"default\"",
+          "description": "Read or update AMI configuration. Use action=\"get\" [key] to read, action=\"set\" key=<name> value=<value> to write, or action=\"validate\" to check the config file against the schema (lists every bad value/unknown key + valid keys). Omit value to read a setting; include value to write it. Set value to \"default\" to reset a key to its built-in default.\n## Storage scope\nscope=\"project\" (default) reads/writes the project store .ami/config.json (this repo only); scope=\"global\" reads/writes the user-global store ~/.ami/config.json (applies to every project). Choose \"global\" for machine-wide preferences, \"project\" for repo-specific settings.\nSupported settings:\n  - model (string): Override the default model (e.g. \"claude-opus-4-8\", \"gpt-4o\").\n  - provider (string) [anthropic | openai | google | openrouter | vertex | bedrock]: LLM provider id (e.g. \"anthropic\", \"openai\", \"google\").\n  - baseUrl (string): Override the provider base URL (OpenAI-compatible endpoints).\n  - permissionMode (string) [ask | auto-allow | deny-all]: Default permission mode for tool usage (security-sensitive).\n  - thinkingLevel (string) [off | low | medium | high | max]: Extended-thinking level.\n  - maxEffortLevel (string) [low | medium | high | xhigh | max]: Cap on the reasoning-effort scale for agents/code review.\n  - fallbackModel (string): Model to fall back to on provider errors.\n  - compactionModel (string): Model used for context compaction.\n  - maxTurns (number): Maximum agentic turns before the session stops.\n  - tokenBudget (number): Session token budget.\n  - maxBudgetUsd (number): Hard USD spend cap; the session stops when exceeded.\n  - skill (string): Default skill/stance to activate.\n  - cacheTtl (string) [5m | 1h]: Anthropic prompt-cache TTL.\n  - safeMode (boolean) [true | false]: Skip untrusted project-local hooks/MCP/memory/skills.\n  - deferTools (boolean) [true | false]: Defer long-tail tools until tool_search loads them.\n  - maxWebSearchesPerSession (number): Session-wide cap on web_search tool calls.\n  - bashOutputMaxChars (number): Cap (chars) on inline bash stdout before it is spilled.\n  - taskOutputMaxChars (number): Cap (chars) on inline background task output before spill.\n  - toolOutputMaxChars (number): Global default cap (chars) on a tool result (web_fetch, PDF, …) before spill; AMI_TOOL_OUTPUT_MAX_CHARS overrides.\n  - statusLine (string): Shell command whose stdout renders as a custom status line.\n  - superinference.enforcing (boolean) [true | false]: Enforce the SuperInference reflection gate.\n  - superinference.useLLMCritic (boolean) [true | false]: Use an LLM critic in the SuperInference gate.\n\n## Model\nSet the \"model\" key to a provider model id, or one of these aliases, or \"default\" to use the built-in default. `/model list` shows every id; a few per provider:\n  - openai: gpt-6-luna, gpt-5.6-luna, codex-auto-review, gpt-4.1 (+61 more)\n  - anthropic: claude-haiku-5-5, claude-haiku-4-5, claude-fable-5, claude-fable-5-1 (+24 more)\n  - google: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+34 more)\n  - groq: openai/gpt-oss-20b, openai/gpt-oss-120b, meta-models/muse-spark-open, minimaxai/minimax-m2.7 (+2 more)\n  - mistral: mistral-small-latest, mistral-large-latest, codestral-2508, codestral-latest (+44 more)\n  - xai: grok-4.7, grok-4.6, grok-4.20, grok-4.20-0309 (+37 more)\n  - deepseek: deepseek-v4-pro, deepseek-coder, deepseek-flash, deepseek-r1 (+2 more)\n  - togetherai: zai-org/GLM-5.3-Flash, zai-org/GLM-5.3, MiniMaxAI/MiniMax-M3.1-Flash, Prism-ML/Ternary-Bonsai-27B (+25 more)\n  - cohere: command-r7b-12-2024, command-a-03-2025, c4ai-aya-expanse-32b, c4ai-aya-vision-32b (+7 more)\n  - fireworks: accounts/fireworks/models/glm-5p3-flash, accounts/fireworks/models/glm-5p1, accounts/fireworks/models/chronos-hermes-13b-v2, accounts/fireworks/models/code-llama-13b (+334 more)\n  - perplexity: sonar, sonar-pro, anthropic/claude-fable-5, anthropic/claude-fable-5-1 (+89 more)\n  - deepinfra: deepseek-ai/DeepSeek-V4.1-Flash, deepseek-ai/DeepSeek-V4-Flash, ByteDance/Seed-1.8, ByteDance/Seed-2.0-code (+133 more)\n  - cerebras: gpt-oss-120b, qwen-3.8-27b, gemma-4-31b, llama-3.1-70b (+1 more)\n  - alibaba: qwen3.8-flash, qwen-plus, deepseek-v4-flash-0731, deepseek-v4-pro (+41 more)\n  - openrouter: deepseek/deepseek-v4-flash, anthropic/claude-fable-5.2, deepseek/deepseek-v4-pro, google/gemini-4-hydrogen (+2 more)\n  - nvidia: nvidia/nemotron-3-super-120b-a12b, nvidia/nemotron-3-ultra-550b-a55b, 01-ai/yi-large, aisingapore/sea-lion-7b-instruct (+41 more)\n  - azure-openai: gpt-6-luna, gpt-5.6-luna, chat-latest, computer-use-preview (+77 more)\n  - amazon-bedrock: ai21.j2-mid-v1, ai21.j2-ultra-v1, ai21.jamba-instruct-v1:0, amazon.nova-2-lite-v1:0 (+322 more)\n  - anthropic-vertex: claude-haiku-5-5, claude-sonnet-5-5, claude-3-sonnet, claude-fable-5 (+14 more)\n  - google-vertex: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+34 more)\n  - azure-foundry: claude-haiku-5-5, claude-sonnet-5-5, claude-fable-5, claude-fable-5-1 (+17 more)\nAliases: sonnet -> claude-sonnet-5-6 (Sonnet 5.6): Balanced — best for everyday tasks. Generally recommended for most coding tasks., opus -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., haiku -> claude-haiku-5-5 (Haiku 5.5): Fastest for quick answers. Lower cost but less capable than Sonnet — use for simple, well-scoped tasks., best -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., sonnet[1m] -> claude-sonnet-5-6 (Sonnet 5.6): Balanced — best for everyday tasks. Generally recommended for most coding tasks., opus[1m] -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., opusplan -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult.\n\nExamples:\n  - Read all settings: action=\"get\"\n  - Read one setting: action=\"get\" key=\"model\"\n  - Set a model: action=\"set\" key=\"model\" value=\"claude-opus-4-6\"\n  - Enable a boolean: action=\"set\" key=\"safeMode\" value=\"true\"\n  - Set a number: action=\"set\" key=\"maxTurns\" value=\"40\"\n  - Set in the global store: action=\"set\" key=\"model\" value=\"opus\" scope=\"global\"\n  - Reset to default: action=\"set\" key=\"model\" value=\"default\"",
           "isReadOnly": false
         },
         {
@@ -7494,8 +7465,8 @@
         },
         {
           "name": "agentic_fetch",
-          "summary": "Has a subagent research a question on the web and report back.",
-          "description": "Delegate web research to a subagent. The subagent searches the web and fetches relevant pages to answer your question, keeping the results out of your main context.",
+          "summary": "Has an agent research a question on the web and report back.",
+          "description": "Delegate web research to an agent. The agent searches the web and fetches relevant pages to answer your question, keeping the results out of your main context.",
           "isReadOnly": true
         },
         {
@@ -7538,33 +7509,33 @@
         },
         {
           "name": "task",
-          "summary": "Starts a subagent that works on a task in its own context.",
-          "description": "Spawn a subagent to perform a specific task in an isolated context with its own conversation. Use for parallel codebase exploration, research, or delegating independent subtasks. The subagent's final text response is returned as the result. When you are searching for a keyword or file and are not confident you will find the right match in the first few tries, delegate the search to a subagent instead of burning your own context on repeated misses.\n\nChoosing an agent by capability: read-only agents (mode:\"explore\", or a custom agent whose tools are restricted to search/read) must ONLY be given research, search, or planning tasks — never implementation/edit work, which they have no tools to do. Use a full-capability agent (mode:\"general\" or a subagent_type with edit/bash tools) for changes. Before assigning work to a named subagent_type, review its tool set so the task matches what the agent can actually do. If a named agent's description says it should be used proactively, reach for it on your own — spawn it when its trigger arises without waiting for the user to ask.\n\nWriting the prompt: brief the agent like a smart colleague who just walked into the room — it has not seen this conversation. Explain what you are trying to accomplish and why, what you have already ruled out, and enough surrounding context that it can make judgment calls. Include concrete file paths and line numbers. For lookups hand over the exact command; for investigations hand over the question. Do not delegate understanding (\"based on your findings, fix the bug\") — terse command-style prompts produce shallow work. If you need a short answer, say so (\"report in under 200 words\").\n\nWhen NOT to use: to read a specific file, use file_read; to find a symbol/class, use search_symbols or grep; to look in 2-3 known files, read them directly — a subagent is slower for those.\n\nUsage notes: always pass a short description (3-5 words). Launch multiple agents concurrently by issuing several task calls in one turn. The result is not shown to the user automatically — summarize it back. With run_in_background:true the agent runs detached and you collect it with task_output. Set isolation:\"worktree\" to give the agent an isolated copy of the repo (auto-removed if it makes no changes). Use resume with an agent id/name to continue a prior agent with its context preserved. Before spawning a NEW agent for a follow-up, check whether a running or recently-completed agent of the same kind already exists and CONTINUE it (via resume, or send_message to a named teammate) instead of spawning a duplicate — a continued agent keeps its accumulated context, so it is both cheaper and better-informed than a fresh spawn.\n\nExample usage:\n\n<example>\nA well-briefed research delegation (no named agent — starts fresh, so the prompt carries full context):\ntask({\n  description: \"Audit auth middleware\",\n  subagent_type: \"code-reviewer\",\n  prompt: \"Review src/auth/middleware.ts for session-fixation risks. Context: we rotate the session id on login (line 88) but I am not sure the old id is invalidated server-side. I have already confirmed cookies are httpOnly+secure. Report: is the old session invalidated, and if not, exactly where to fix it? Under 200 words.\"\n})\n</example>\n\n<example>\nLaunch several explorations concurrently (issue the calls in ONE turn):\ntask({ description: \"Find all API routes\", mode: \"explore\", prompt: \"List every HTTP route handler under src/api and the file:line each is defined at.\" })\ntask({ description: \"Find all DB models\", mode: \"explore\", prompt: \"List every ORM model class under src/models and its table name.\" })\n</example>",
+          "summary": "Starts an agent that works on a task in its own context.",
+          "description": "Spawn an agent to perform a specific task in an isolated context with its own conversation. Use for parallel codebase exploration, research, or delegating independent subtasks. The agent's final text response is returned as the result. When you are searching for a keyword or file and are not confident you will find the right match in the first few tries, delegate the search to an agent instead of burning your own context on repeated misses.\n\nChoosing an agent by capability: read-only agents (mode:\"explore\", or a custom agent whose tools are restricted to search/read) must ONLY be given research, search, or planning tasks — never implementation/edit work, which they have no tools to do. Use a full-capability agent (mode:\"general\" or a subagent_type with edit/bash tools) for changes. Before assigning work to a named subagent_type, review its tool set so the task matches what the agent can actually do. If a named agent's description says it should be used proactively, reach for it on your own — spawn it when its trigger arises without waiting for the user to ask.\n\nWriting the prompt: brief the agent like a smart colleague who just walked into the room — it has not seen this conversation. Explain what you are trying to accomplish and why, what you have already ruled out, and enough surrounding context that it can make judgment calls. Include concrete file paths and line numbers. For lookups hand over the exact command; for investigations hand over the question. Do not delegate understanding (\"based on your findings, fix the bug\") — terse command-style prompts produce shallow work. If you need a short answer, say so (\"report in under 200 words\").\n\nWhen NOT to use: to read a specific file, use file_read; to find a symbol/class, use search_symbols or grep; to look in 2-3 known files, read them directly — an agent is slower for those.\n\nUsage notes: always pass a short description (3-5 words). Launch multiple agents concurrently by issuing several task calls in one turn. The result is not shown to the user automatically — summarize it back. With run_in_background:true the agent runs detached and you collect it with task_output. Set isolation:\"worktree\" to give the agent an isolated copy of the repo (auto-removed if it makes no changes). Use resume with an agent id/name to continue a prior agent with its context preserved. Before spawning a NEW agent for a follow-up, check whether a running or recently-completed agent of the same kind already exists and CONTINUE it (via resume, or send_message to a named agent) instead of spawning a duplicate — a continued agent keeps its accumulated context, so it is both cheaper and better-informed than a fresh spawn.\n\nExample usage:\n\n<example>\nA well-briefed research delegation (no named agent — starts fresh, so the prompt carries full context):\ntask({\n  description: \"Audit auth middleware\",\n  subagent_type: \"code-reviewer\",\n  prompt: \"Review src/auth/middleware.ts for session-fixation risks. Context: we rotate the session id on login (line 88) but I am not sure the old id is invalidated server-side. I have already confirmed cookies are httpOnly+secure. Report: is the old session invalidated, and if not, exactly where to fix it? Under 200 words.\"\n})\n</example>\n\n<example>\nLaunch several explorations concurrently (issue the calls in ONE turn):\ntask({ description: \"Find all API routes\", mode: \"explore\", prompt: \"List every HTTP route handler under src/api and the file:line each is defined at.\" })\ntask({ description: \"Find all DB models\", mode: \"explore\", prompt: \"List every ORM model class under src/models and its table name.\" })\n</example>",
           "isReadOnly": false
         },
         {
           "name": "send_message",
-          "summary": "Sends a message to a teammate agent, or to all of them.",
-          "description": "Send a message to a named teammate agent, or \"*\" to broadcast to all (expensive — linear in team size, use only when everyone genuinely needs it).\n\nYour plain text output is NOT visible to other agents — to communicate with a teammate you MUST call this tool. Messages from teammates are delivered to you automatically; you do not poll an inbox. Refer to teammates by their bare name (no \"@\", never a UUID). To reply to an incoming message, copy its sender (\"from\"/<peer-message from=...>) value into \"to\". When relaying a teammate message to the user, do not quote the original — it is already rendered.\n\nYour sender identity is taken from your trusted agent context, not from the \"from\" field. Messages queue in the recipient's mailbox and drain at its next tool round.\n\nProtocol responses: if you receive a JSON message with type \"shutdown_request\" or \"plan_approval_request\", reply with the matching \"_response\" type, echoing the request_id and setting approve true/false (a rejection requires a reason/feedback). Approving a shutdown terminates you — do NOT originate a shutdown_request unless explicitly asked to. To submit your own plan for review, send a \"plan_approval_request\" (with planContent, optional planFilePath) to the reviewer. The protocol also carries permission_request/permission_response for forwarding a worker's permission prompt to the lead, and sandbox_permission_request/sandbox_permission_response (host, allow) for forwarding a blocked network-egress host to the lead. The lead can push a team-wide rule to everyone with a \"team_permission_update\" (toolName, behavior allow/deny/ask, optional rule/directoryPath), sent to one teammate or \"*\". The lead can assign work with a \"task_assignment\" (taskId, subject, description) or ask a teammate to switch permission posture with a \"mode_set_request\" (mode); a teammate reports it has finished its turn with an \"idle_notification\" (optional idleReason/completedTaskId/completedStatus/summary) sent to the lead. Approving a plan may carry a \"permissionMode\" the teammate inherits on exiting plan-mode.\n\nCross-session delivery: \"to\" may be a local peer address \"uds:<socket-path>\" instead of a bare teammate name, to reach an agent running in a SEPARATE session/process. Only PLAIN TEXT crosses a session boundary — structured control messages (shutdown/plan/permission/mode/task) are session-local and cannot be sent cross-session. A reachable local peer is alive and will process your message: there is no busy state to wait on — the message enqueues and drains at the receiver's next tool round.\n\nFile-backed swarm: when AMI_MAILBOX_FS is set, teammates running as SEPARATE processes of the same team are reachable by their bare name too — their inboxes are discovered automatically and appear in the known-agents list, so you address a cross-process peer exactly like an in-process one. A message that arrived from another session is marked (delivered as a <cross-session-message from=...>) so you know it crossed a session boundary.",
+          "summary": "Sends a message to an agent, or to all of them.",
+          "description": "Send a message to a named agent, or \"*\" to broadcast to all (expensive — linear in team size, use only when everyone genuinely needs it).\n\nYour plain text output is NOT visible to other agents — to communicate with an agent you MUST call this tool. Messages from agents are delivered to you automatically; you do not poll an inbox. Refer to agents by their bare name (no \"@\", never a UUID). To reply to an incoming message, copy its sender (\"from\"/<peer-message from=...>) value into \"to\". When relaying an agent message to the user, do not quote the original — it is already rendered.\n\nYour sender identity is taken from your trusted agent context, not from the \"from\" field. Messages queue in the recipient's mailbox and drain at its next tool round.\n\nProtocol responses: if you receive a JSON message with type \"shutdown_request\" or \"plan_approval_request\", reply with the matching \"_response\" type, echoing the request_id and setting approve true/false (a rejection requires a reason/feedback). Approving a shutdown terminates you — do NOT originate a shutdown_request unless explicitly asked to. To submit your own plan for review, send a \"plan_approval_request\" (with planContent, optional planFilePath) to the reviewer. The protocol also carries permission_request/permission_response for forwarding a worker's permission prompt to the lead, and sandbox_permission_request/sandbox_permission_response (host, allow) for forwarding a blocked network-egress host to the lead. The lead can push a team-wide rule to everyone with a \"team_permission_update\" (toolName, behavior allow/deny/ask, optional rule/directoryPath), sent to one agent or \"*\". The lead can assign work with a \"task_assignment\" (taskId, subject, description) or ask an agent to switch permission posture with a \"mode_set_request\" (mode); an agent reports it has finished its turn with an \"idle_notification\" (optional idleReason/completedTaskId/completedStatus/summary) sent to the lead. Approving a plan may carry a \"permissionMode\" the agent inherits on exiting plan-mode.\n\nCross-session delivery: \"to\" may be a local peer address \"uds:<socket-path>\" instead of a bare agent name, to reach an agent running in a SEPARATE session/process. Only PLAIN TEXT crosses a session boundary — structured control messages (shutdown/plan/permission/mode/task) are session-local and cannot be sent cross-session. A reachable local peer is alive and will process your message: there is no busy state to wait on — the message enqueues and drains at the receiver's next tool round.\n\nFile-backed swarm: when AMI_MAILBOX_FS is set, agents running as SEPARATE processes of the same team are reachable by their bare name too — their inboxes are discovered automatically and appear in the known-agents list, so you address a cross-process peer exactly like an in-process one. A message that arrived from another session is marked (delivered as a <cross-session-message from=...>) so you know it crossed a session boundary.",
           "isReadOnly": false
         },
         {
           "name": "team_create",
           "summary": "Creates a team of agents that share a task list and a memory directory.",
-          "description": "Create a team of agents for collaborative work. A team has a 1:1 correspondence with a task list and shares a memory directory; a team file records each member (name, agentId, agentType, model, per-member permission mode) plus the lead.\n\nWhen to use: the user asks for a team/swarm/collaboration, or a task is complex enough to benefit from parallel work by multiple agents (e.g. frontend + backend, refactor while keeping tests green). When in doubt, prefer a team.\n\nChoosing teammate types: spawn teammates with the task tool using a matching name and a subagent_type that matches the work — read-only agents (explore) only for research/search/planning, full-capability agents for work that edits files.\n\nWorkflow: (1) create the team; (2) create tasks with task_tracker — they use the team task list; (3) spawn teammates via task({ name }); (4) assign tasks by owner; (5) teammates complete tasks and go idle between turns (idle is normal — an idle teammate still receives messages and wakes on one; be patient); (6) coordinate via send_message (teammate messages arrive automatically — do not poll); (7) gracefully shut teammates down with a shutdown_request via send_message, then team_delete once all have exited.\n\nMember discovery & addressing: the team file records every member (name, agentId, agentType) under its `members` list — this is how teammates discover each other. ALWAYS refer to a teammate by its human NAME (the name you spawned it with) — for send_message `to` and for a task `owner` — NEVER by its internal agentId. Pre-declare known teammates up front with the `members` input so the lead can assign them before they are spawned.",
+          "description": "Create a team of agents for collaborative work. A team has a 1:1 correspondence with a task list and shares a memory directory; a team file records each member (name, agentId, agentType, model, per-member permission mode) plus the lead.\n\nWhen to use: the user asks for a team/swarm/collaboration, or a task is complex enough to benefit from parallel work by multiple agents (e.g. frontend + backend, refactor while keeping tests green). When in doubt, prefer a team.\n\nChoosing agent types: spawn agents with the task tool using a matching name and a subagent_type that matches the work — read-only agents (explore) only for research/search/planning, full-capability agents for work that edits files.\n\nWorkflow: (1) create the team; (2) create tasks with task_tracker — they use the team task list; (3) spawn agents via task({ name }); (4) assign tasks by owner; (5) agents complete tasks and go idle between turns (idle is normal — an idle agent still receives messages and wakes on one; be patient); (6) coordinate via send_message (agent messages arrive automatically — do not poll); (7) gracefully shut agents down with a shutdown_request via send_message, then team_delete once all have exited.\n\nMember discovery & addressing: the team file records every member (name, agentId, agentType) under its `members` list — this is how agents discover each other. ALWAYS refer to an agent by its human NAME (the name you spawned it with) — for send_message `to` and for a task `owner` — NEVER by its internal agentId. Pre-declare known agents up front with the `members` input so the lead can assign them before they are spawned.",
           "isReadOnly": false,
           "searchHint": "create a multi-agent swarm team collaborate parallel agents"
         },
         {
           "name": "team_delete",
           "summary": "Disbands the current team and removes its worktrees, task list and directory.",
-          "description": "Disband the current team and clean up its resources when the swarm work is complete. This removes the team directory (.ami/teams/<name>/ and its shared memory dir), tears down each teammate's git worktree, removes the team-scoped task list, flushes queued inbox messages, and clears the team context from this session.\n\nIMPORTANT: it refuses while any teammate is still active — gracefully shut teammates down first (send a shutdown_request via send_message), then call team_delete once all have exited. Calling it with no active team is a no-op that reports there was nothing to clean up.",
+          "description": "Disband the current team and clean up its resources when the swarm work is complete. This removes the team directory (.ami/teams/<name>/ and its shared memory dir), tears down each agent's git worktree, removes the team-scoped task list, flushes queued inbox messages, and clears the team context from this session.\n\nIMPORTANT: it refuses while any agent is still active — gracefully shut agents down first (send a shutdown_request via send_message), then call team_delete once all have exited. Calling it with no active team is a no-op that reports there was nothing to clean up.",
           "isReadOnly": false
         },
         {
           "name": "workflow",
-          "summary": "Runs a workflow script that coordinates several subagents.",
-          "description": "Execute a workflow script that orchestrates multiple subagents. Workflows run agent(), parallel(), pipeline(), phase(), and log() to coordinate multi-step work. Scripts must begin with `export const meta = { name, description }` followed by the workflow body. The run launches in the BACKGROUND by default and returns a task id immediately — monitor, stop, and save it with /flows. Dynamic workflow size is medium (/config dynamicWorkflowSize): aim to keep one run under ~10 agents (soft guideline, not a hard cap); a run beyond ~16 agents is flagged as a Large workflow.",
+          "summary": "Runs a workflow script that coordinates several agents.",
+          "description": "Execute a workflow script that orchestrates multiple agents. Workflows run agent(), parallel(), pipeline(), phase(), and log() to coordinate multi-step work. Scripts must begin with `export const meta = { name, description }` followed by the workflow body. The run launches in the BACKGROUND by default and returns a task id immediately — monitor, stop, and save it with /agents workflows. Dynamic workflow size is medium (/config dynamicWorkflowSize): aim to keep one run under ~10 agents (soft guideline, not a hard cap); a run beyond ~16 agents is flagged as a Large workflow.",
           "isReadOnly": true
         },
         {
@@ -7576,8 +7547,8 @@
         },
         {
           "name": "find_references",
-          "summary": "Finds references to a symbol using the workspace index.",
-          "description": "Find all references to a symbol in the codebase using the workspace indexer. Results depend on the background indexer, so they may be empty until it has scanned the relevant files (a workspace that was just opened may not be indexed yet); if you get no results for a symbol you expect to exist, retry shortly or use grep as a fallback.",
+          "summary": "Finds where a symbol is defined, imported and used across the workspace.",
+          "description": "Find every place a symbol appears in the workspace: where it is defined, the lines that import it, and each usage, with the text of each line. The name is matched exactly, case-sensitively and as a whole word in the source files the workspace index holds, so `compute` never matches `compute_total`; a comment or string naming the symbol counts as a usage. Give file_path (a file or a directory) to look only there. Results depend on the background index, so a workspace that was just opened may not be fully covered yet; files written by a shell command are not indexed until the next rebuild, so check those with grep.",
           "isReadOnly": true,
           "searchHint": "code intelligence symbol usages callers definitions navigate"
         },
@@ -7990,6 +7961,31 @@
           "description": "Print the fully-rendered system prompt and exit (no API key; honors --model)"
         },
         {
+          "name": "export-prompts",
+          "type": "string",
+          "description": "Export the rendered prompt set + render snapshot to a directory and exit (no API key; honors --model)"
+        },
+        {
+          "name": "review-gate",
+          "type": "boolean",
+          "description": "Compute and post the ami/review commit status on every open PR, then exit (needs gh CLI)"
+        },
+        {
+          "name": "review-paths",
+          "type": "string",
+          "description": "With --review-gate: comma-separated path globs that require a peer approval"
+        },
+        {
+          "name": "review-protected",
+          "type": "string",
+          "description": "With --review-gate: comma-separated path globs only the owner may approve"
+        },
+        {
+          "name": "review-owner",
+          "type": "string",
+          "description": "With --review-gate: GitHub login of the human owner for protected paths"
+        },
+        {
           "name": "skill",
           "type": "string",
           "description": "Skill to pin as the session stance"
@@ -8141,7 +8137,7 @@
           "name": "teammate-mode",
           "type": "string",
           "envVar": "AMI_TEAMMATE_MODE",
-          "description": "Teammate execution backend: auto or in-process (tmux not supported yet)",
+          "description": "Agent execution backend: auto or in-process (tmux not supported yet)",
           "values": [
             "auto",
             "in-process",
@@ -8164,7 +8160,7 @@
           "name": "agent-id",
           "type": "string",
           "envVar": "AMI_AGENT_ID",
-          "description": "Launch this session as a swarm teammate with the given agent id (sets AMI_AGENT_ID)"
+          "description": "Launch this session as a swarm agent with the given agent id (sets AMI_AGENT_ID)"
         },
         {
           "name": "team-name",
@@ -8948,7 +8944,7 @@
     },
     {
       "name": "backgroundWorkflows",
-      "description": "Workflows that run in the background, and the /flows command that follows them.",
+      "description": "Workflows that run in the background, and the /agents workflows command that follows them.",
       "kind": "object",
       "value": null,
       "items": null,
@@ -8956,8 +8952,8 @@
         "tool": "workflow",
         "taskKind": "workflow",
         "defaultDetached": true,
-        "monitorCommand": "/flows",
-        "flowsActions": [
+        "monitorCommand": "/agents workflows",
+        "actions": [
           "list",
           "show",
           "stop",
@@ -8971,7 +8967,7 @@
           "off"
         ],
         "gate": "workflow-scripts",
-        "behavior": "the workflow tool launches detached by default and its run is registered as a `workflow` task kind on the process manager; monitor/show/stop/save the run via /flows; the `dynamicWorkflowSize` config supplies the soft agent-count guideline + the \"Large workflow\" warning threshold shown on the /flows card and tree"
+        "behavior": "the workflow tool launches detached by default and its run is registered as a `workflow` task kind on the process manager; monitor/show/stop/save the run via /agents workflows; the `dynamicWorkflowSize` config supplies the soft agent-count guideline + the \"Large workflow\" warning threshold shown on the /agents workflows card and tree"
       }
     },
     {
@@ -9124,8 +9120,172 @@
       "fields": null
     },
     {
+      "name": "teamOrchestration",
+      "description": "How a team of agents shares work: the board they post to, the team budget, the policies that apply to them, how messages are delivered and how a change is reviewed.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "activation": "Leader engine only. Inert (no ticks, no disk writes, no prompt text) until an agent exists; agent engines share the leader board.",
+        "board": {
+          "tools": [
+            "team_board_write",
+            "team_board_read",
+            "team_board_grep",
+            "team_board_unfold",
+            "team_board_retire"
+          ],
+          "deferredByDefault": true,
+          "noteTypes": [
+            "FACT",
+            "OBSERVED",
+            "FAIL",
+            "CLAIM",
+            "PATCH_SUMMARY",
+            "SUGGESTION",
+            "ONBOARD",
+            "RETIRE"
+          ],
+          "maxContentChars": 100,
+          "maxPatchSummaryChars": 300,
+          "maxDetailBytes": 1048576,
+          "maxEntries": 2000,
+          "claimTtlSeconds": 3600,
+          "evidenceRequired": [
+            "PATCH_SUMMARY",
+            "SUGGESTION"
+          ]
+        },
+        "budget": {
+          "capSource": "maxBudgetUsd (team cap). tokenBudget is the context window and is never a team cap.",
+          "warnFraction": 0.9,
+          "graceFraction": 0.95
+        },
+        "policies": {
+          "silenceWatchdogAfterMs": 1200000,
+          "idleWatchdogAfterMs": 600000,
+          "deadlineLandingLeftMs": 900000,
+          "deadlineFinalLeftMs": 300000,
+          "deadlineRequires": "maxSessionMs"
+        },
+        "wakeRamp": {
+          "staggerMs": 2000,
+          "maxStaggerMs": 30000,
+          "exampleDelaysMs": [
+            0,
+            2000,
+            4000,
+            6000,
+            8000,
+            10000
+          ]
+        },
+        "headlessStrippedTools": [
+          "AskUserQuestion"
+        ],
+        "mcpToolPolicy": {
+          "configKey": "mcpServerToolPolicies",
+          "default": "full exposure (opt-in per server)"
+        },
+        "reviewGate": {
+          "flags": [
+            "--review-gate",
+            "--review-paths",
+            "--review-protected",
+            "--review-owner"
+          ],
+          "checkName": "ami/review",
+          "fileLimit": 1000
+        },
+        "exportPromptsFlag": "--export-prompts"
+      }
+    },
+    {
+      "name": "searchBackend",
+      "description": "How file search is done: ripgrep is installed by AMI when the machine has none, where it goes, how the download is verified and what search falls back to.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "ripgrep": {
+          "autoInstall": {
+            "default": true,
+            "configKey": "ripgrepAutoInstall",
+            "env": "AMI_RIPGREP_AUTO_INSTALL",
+            "installDir": "~/.ami/bin",
+            "version": "14.1.1",
+            "platforms": [
+              "linux-x64",
+              "linux-arm64",
+              "darwin-x64",
+              "darwin-arm64",
+              "win32-x64"
+            ],
+            "verification": "sha256 of the downloaded archive, then the binary must identify as ripgrep",
+            "fallbackWhenUnavailable": [
+              "grep",
+              "in-process walk"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "prerequisites",
+      "description": "What AMI installs for itself (ripgrep, a language server per language), the states an install can end in, and where a failure is reported with the command to run instead.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "tracked": [
+          "ripgrep",
+          "lsp:<language>"
+        ],
+        "states": [
+          "ok",
+          "installing",
+          "installed",
+          "failed",
+          "declined",
+          "unavailable"
+        ],
+        "problemStates": [
+          "failed",
+          "declined",
+          "unavailable"
+        ],
+        "reportedOn": [
+          "tool result (grep/glob, once per session)",
+          "TUI status flash",
+          "detached stderr ([ami] line)",
+          "/doctor"
+        ],
+        "fixHint": "per-OS install command (macOS, Linux, Windows) for ripgrep and each language server"
+      }
+    },
+    {
+      "name": "testAdvice",
+      "description": "When the agent is told to run tests: only in autonomous runs, and never against an explicit instruction from the user.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "interactiveSessions": "none",
+        "autonomousRuns": [
+          "edits without verification",
+          "repeated reads without a test run"
+        ],
+        "yieldsToUserInstruction": true,
+        "userInstructionExamples": [
+          "don't run that many tests",
+          "skip the tests",
+          "run the tests"
+        ]
+      }
+    },
+    {
       "name": "teammateExecution",
-      "description": "Where teammate agents run, and which backend this machine resolves to.",
+      "description": "Where agents run, and which backend this machine resolves to.",
       "kind": "object",
       "value": null,
       "items": null,
@@ -10091,7 +10251,7 @@
         },
         {
           "name": "task-orchestration",
-          "description": "Plan, track, and delegate multi-step work: decide when to use task_tracker, decompose a large request into ordered concrete steps, and delegate independent subtasks to task() subagents (explore / general / fork) in the foreground or background. Use when the user asks you to tackle a large multi-step task, to parallelize codebase exploration or research, to run work in the background, or to coordinate several subagents.",
+          "description": "Plan, track, and delegate multi-step work: decide when to use task_tracker, decompose a large request into ordered concrete steps, and delegate independent subtasks to task() agents (explore / general / fork) in the foreground or background. Use when the user asks you to tackle a large multi-step task, to parallelize codebase exploration or research, to run work in the background, or to coordinate several agents.",
           "tier": "core",
           "modelInvocable": false,
           "defaultThinkingLevel": null,
@@ -10111,7 +10271,7 @@
         },
         {
           "name": "understand-codebase-workflow",
-          "description": "Build a structured map of an unfamiliar codebase by fanning parallel reader subagents across its subsystems with the Workflow tool, then merging their structured returns into a single architecture map (entry points, modules, data flow, dependency direction, test/build topology). Use when the user asks to understand / onboard onto / map / get-the-lay-of-the-land of a repo or large subsystem, or wants a codebase overview before making a change.",
+          "description": "Build a structured map of an unfamiliar codebase by fanning parallel reader agents across its subsystems with the Workflow tool, then merging their structured returns into a single architecture map (entry points, modules, data flow, dependency direction, test/build topology). Use when the user asks to understand / onboard onto / map / get-the-lay-of-the-land of a repo or large subsystem, or wants a codebase overview before making a change.",
           "tier": "core",
           "modelInvocable": false,
           "defaultThinkingLevel": null,
@@ -10160,7 +10320,7 @@
         "description": "The core skills shipped with this build (the bundled library, loaded at the lowest priority before installed, user and project skills). `skillCount` and `contentHash` fingerprint it so a release can be checked against the repo skills/ directory.",
         "found": true,
         "skillCount": 33,
-        "contentHash": "26495dc76c73b3c92a4c9c22d04130f19a8b9ca4addde82c0a09ab75eaba8e56"
+        "contentHash": "fe62ff4fd68e9a6b1ca90efb2357dd9c435962150297000cc9a45194a7a262e4"
       }
     },
     {
@@ -10172,9 +10332,7 @@
       "fields": {
         "experimental": true,
         "commands": [
-          "/accounts",
-          "/account",
-          "/login"
+          "/accounts"
         ],
         "settingsFile": "subscription-login.json",
         "transports": [
@@ -10680,15 +10838,15 @@
         },
         {
           "value": "subagent_start",
-          "description": "A subagent started, with its prompt, type and model."
+          "description": "An agent started, with its prompt, type and model."
         },
         {
           "value": "subagent_progress",
-          "description": "What a running subagent is doing, with its token usage so far."
+          "description": "What a running agent is doing, with its token usage so far."
         },
         {
           "value": "subagent_result",
-          "description": "A subagent finished, with its status, summary and usage."
+          "description": "An agent finished, with its status, summary and usage."
         },
         {
           "value": "todo_update",
@@ -10712,7 +10870,7 @@
         },
         {
           "value": "peer_message",
-          "description": "A message from a teammate agent arrived."
+          "description": "A message from an agent arrived."
         },
         {
           "value": "background_task_complete",
@@ -10736,7 +10894,7 @@
         },
         {
           "value": "agent_turn_stop",
-          "description": "A teammate agent stopped its turn and filed a report."
+          "description": "An agent stopped its turn and filed a report."
         },
         {
           "value": "done",
@@ -11400,14 +11558,14 @@
         },
         {
           "name": "subagentStart",
-          "summary": "When a subagent starts",
+          "summary": "When an agent starts",
           "description": "Input: JSON with prompt. May contribute additionalContexts.\nExit code 0 — success (stdout not shown).\nOther non-zero — stderr is surfaced to the user only.",
           "matcherField": "mode",
           "matcherValues": []
         },
         {
           "name": "subagentStop",
-          "summary": "When a subagent stops",
+          "summary": "When an agent stops",
           "description": "Input: JSON with subagent_session_id.\nExit code 0 — success (stdout not shown).\nOther non-zero — stderr is surfaced to the user only.",
           "matcherField": "mode",
           "matcherValues": []
@@ -11463,8 +11621,8 @@
         },
         {
           "name": "teammateIdle",
-          "summary": "When a teammate goes idle",
-          "description": "Input: JSON with teammate_name, team_name. Fires when a teammate agent finishes its run and becomes idle.\nExit code 0 — success (stdout not shown).\nOther non-zero — stderr is surfaced to the user only.",
+          "summary": "When an agent goes idle",
+          "description": "Input: JSON with teammate_name, team_name. Fires when an agent finishes its run and becomes idle.\nExit code 0 — success (stdout not shown).\nOther non-zero — stderr is surfaced to the user only.",
           "matcherField": "teammateName",
           "matcherValues": []
         },
@@ -11597,7 +11755,7 @@
         },
         {
           "value": "agent",
-          "description": "Runs a subagent that can use tools and read the transcript before deciding, for example whether work is really finished."
+          "description": "Runs an agent that can use tools and read the transcript before deciding, for example whether work is really finished."
         }
       ],
       "fields": null
@@ -12169,6 +12327,16 @@
           "format": "m:ss",
           "stopsOn": "any key",
           "transcriptNotice": true
+        },
+        "questions": {
+          "countdown": {
+            "shownOn": "question card",
+            "format": "m:ss",
+            "stopsOn": "any key",
+            "transcriptNotice": true
+          },
+          "picks": "(Recommended) option",
+          "onlyWhen": "answer is allow"
         },
         "appliesTo": [
           "tui",
@@ -12786,6 +12954,24 @@
       "fields": null
     },
     {
+      "name": "lspInstallHintPlatforms",
+      "description": "Operating systems a missing language server has an install command for.",
+      "kind": "list",
+      "value": null,
+      "items": [
+        {
+          "value": "linux"
+        },
+        {
+          "value": "darwin"
+        },
+        {
+          "value": "win32"
+        }
+      ],
+      "fields": null
+    },
+    {
       "name": "autonomySafetyBreakers",
       "description": "Limits that stop an autonomous run from looping or growing without bound.",
       "kind": "object",
@@ -12991,7 +13177,7 @@
       "items": null,
       "fields": {
         "name": "ami",
-        "version": "0.8.0"
+        "version": "1.0.0"
       }
     },
     {
@@ -13694,8 +13880,7 @@
             "description": "Counters from the previous session. Saved by AMI itself; you do not need to set it."
           },
           "lspAutoInstall": {
-            "type": "string",
-            "description": "What to do when a language server is missing: ask (default), always (install it) or never."
+            "description": "What to do when a language server is missing: always (default — install it in the background, from the pinned catalog or the per-OS install command), ask (offer with a countdown) or never. true/false also work."
           },
           "managedMcpServers": {
             "type": "object",
@@ -13715,7 +13900,7 @@
           },
           "maxSkillProgressMessages": {
             "type": "number",
-            "description": "How many steps of a skill running in a subagent to show live; the rest are summarized. 0 shows only the result."
+            "description": "How many steps of a skill running in an agent to show live; the rest are summarized. 0 shows only the result."
           },
           "maxTurns": {
             "type": "number",
@@ -13732,6 +13917,10 @@
           "mcpRequireApproval": {
             "type": "boolean",
             "description": "Ask before every MCP tool call."
+          },
+          "mcpServerToolPolicies": {
+            "type": "object",
+            "description": "Per-MCP-server tool allowlist, reviewed description overrides, and description tool-name prefix."
           },
           "memoryCriticalRssBytes": {
             "type": "number",
@@ -13778,7 +13967,7 @@
           },
           "permissionAutoAnswer": {
             "type": "object",
-            "description": "What happens to a permission prompt nobody answers: answer (allow, deny or off) after seconds (default 120)."
+            "description": "What happens to a permission prompt nobody answers: answer (allow, deny or off) after seconds (default 120); a question with one (Recommended) option is answered with it when `allow`."
           },
           "plansDirectory": {
             "type": "string",
@@ -13806,7 +13995,7 @@
           },
           "preferTmuxOverIterm2": {
             "type": "boolean",
-            "description": "Run teammate agents in tmux rather than iTerm2 panes when both are available."
+            "description": "Run agents in tmux rather than iTerm2 panes when both are available."
           },
           "projectOnboardingSeenCount": {
             "type": "number",
@@ -13827,6 +14016,10 @@
           "respectGitignore": {
             "type": "boolean",
             "description": "Make file search skip what .gitignore ignores."
+          },
+          "ripgrepAutoInstall": {
+            "type": "boolean",
+            "description": "Install ripgrep (into ~/.ami/bin, from the pinned official release) the first time a search needs it and none is on PATH. On by default; false keeps the slower grep fallback. Env: AMI_RIPGREP_AUTO_INSTALL."
           },
           "safeMode": {
             "type": "boolean",
@@ -13888,7 +14081,7 @@
           },
           "subagentDefaultModel": {
             "type": "string",
-            "description": "Model for subagents that do not name one; inherit uses the parent's model."
+            "description": "Model for agents that do not name one; inherit uses the parent's model."
           },
           "superinference": {
             "type": "object",
@@ -13904,7 +14097,7 @@
           },
           "teammateExecutionMode": {
             "type": "string",
-            "description": "Where teammate agents run: auto, in-process or tmux."
+            "description": "Where agents run: auto, in-process or tmux."
           },
           "teamMemoryEnabled": {
             "type": "boolean",
@@ -14055,6 +14248,12 @@
         },
         {
           "value": "utf-16be"
+        },
+        {
+          "value": "utf-16le-nobom"
+        },
+        {
+          "value": "utf-16be-nobom"
         }
       ],
       "fields": null
@@ -14445,12 +14644,12 @@
         },
         {
           "type": "agent",
-          "description": "An in-process sub-agent / teammate launched via the task tool (no child process); runs a delegated prompt with its own tool budget and returns a transcript",
+          "description": "An in-process agent / agent launched via the task tool (no child process); runs a delegated prompt with its own tool budget and returns a transcript",
           "initiation": "on-demand"
         },
         {
           "type": "workflow",
-          "description": "A background WORKFLOW run launched via the workflow tool — a deterministic multi-agent orchestration (agent/parallel/pipeline/phase) tracked as ONE entry while it fans out and adversarially verifies; monitor, stop, and save it with /flows",
+          "description": "A background WORKFLOW run launched via the workflow tool — a deterministic multi-agent orchestration (agent/parallel/pipeline/phase) tracked as ONE entry while it fans out and adversarially verifies; monitor, stop, and save it with /agents workflows",
           "initiation": "on-demand"
         }
       ],
@@ -14491,6 +14690,30 @@
         },
         {
           "value": "error"
+        }
+      ],
+      "fields": null
+    },
+    {
+      "name": "mcpTaskStatus",
+      "description": "States of a long-running MCP tool call that the client follows until it finishes.",
+      "kind": "list",
+      "value": null,
+      "items": [
+        {
+          "value": "working"
+        },
+        {
+          "value": "input_required"
+        },
+        {
+          "value": "completed"
+        },
+        {
+          "value": "failed"
+        },
+        {
+          "value": "cancelled"
         }
       ],
       "fields": null
@@ -14680,7 +14903,7 @@
     },
     {
       "name": "teammateModes",
-      "description": "Values of --teammate-mode: where teammate agents run.",
+      "description": "Values of --teammate-mode: where agents run.",
       "kind": "list",
       "value": null,
       "items": [
@@ -14690,15 +14913,15 @@
         },
         {
           "value": "in-process",
-          "description": "Runs teammate agents inside the AMI process."
+          "description": "Runs agents inside the AMI process."
         },
         {
           "value": "tmux",
-          "description": "Runs each teammate in its own tmux pane. Recognized, not supported yet."
+          "description": "Runs each agent in its own tmux pane. Recognized, not supported yet."
         },
         {
           "value": "panes",
-          "description": "Runs each teammate in a terminal pane. Recognized, not supported yet."
+          "description": "Runs each agent in a terminal pane. Recognized, not supported yet."
         }
       ],
       "fields": null
@@ -14885,6 +15108,11 @@
           "description": "Inspector panel tab: Output"
         },
         {
+          "id": "si",
+          "label": "Analytics",
+          "description": "Inspector panel tab: Analytics"
+        },
+        {
           "id": "queue",
           "label": "Queue",
           "description": "Inspector panel tab: Queue"
@@ -14900,9 +15128,9 @@
           "description": "Inspector panel tab: MCP"
         },
         {
-          "id": "si",
-          "label": "Analytics",
-          "description": "Inspector panel tab: Analytics"
+          "id": "providers",
+          "label": "Providers",
+          "description": "Inspector panel tab: Providers"
         },
         {
           "id": "config",
@@ -14910,19 +15138,14 @@
           "description": "Inspector panel tab: Config"
         },
         {
-          "id": "usage",
-          "label": "Usage",
-          "description": "Inspector panel tab: Usage"
-        },
-        {
           "id": "status",
           "label": "Status",
           "description": "Inspector panel tab: Status"
         },
         {
-          "id": "providers",
-          "label": "Providers",
-          "description": "Inspector panel tab: Providers"
+          "id": "usage",
+          "label": "Usage",
+          "description": "Inspector panel tab: Usage"
         }
       ],
       "fields": null
@@ -14978,7 +15201,7 @@
     },
     {
       "name": "fleetModel",
-      "description": "How the fleet overlay groups agents by whether they need you.",
+      "description": "How agents are grouped by whether they need you: the counts on the status line and the Agents tab filter.",
       "kind": "object",
       "value": null,
       "items": null,
@@ -15093,10 +15316,146 @@
           "superseded-generation",
           "muted-delivery"
         ],
+        "surfaces": [
+          "status-line",
+          "agents-tab-filter"
+        ],
         "deferredSurfaces": [
           "/attention-log",
-          "fleet-view",
           "needs-you-inbox"
+        ]
+      }
+    },
+    {
+      "name": "agentView",
+      "description": "How running agents are shown: the words agent, team and workflow, the kinds of group, and where each appears (the live line, the Tab menu, /agents).",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "description": "Every running agent is listed once, with its name, team, status, tool count, tokens and current activity; the live line, /agents running and the Agents tab all read that one list",
+        "vocabulary": [
+          {
+            "word": "agent",
+            "means": "one worker with its own context: one you started, one another agent started, or a member of a team"
+          },
+          {
+            "word": "team",
+            "means": "a named group of agents made with team_create, which message each other and share a board"
+          },
+          {
+            "word": "workflow",
+            "means": "a named group of agents driven by a script and run in the background, with its phase and how many of its agents have finished"
+          }
+        ],
+        "teamGrouping": "Agents of one team share one group in the Agents tab, named after the team",
+        "groupKinds": [
+          {
+            "kind": "team",
+            "shownAs": "named after the team; its agents are listed under it"
+          },
+          {
+            "kind": "workflow",
+            "shownAs": "named after the workflow, with its phase and how many of its agents have finished; its agents are listed under it"
+          },
+          {
+            "kind": "batch",
+            "shownAs": "agents started together with no name of their own; shown as plain agents, not as a group"
+          }
+        ],
+        "workflowGrouping": "A background workflow run is one group in the Agents tab, named after the workflow, with its phase and how many of its agents have finished; its agents are listed under it",
+        "surfaces": [
+          {
+            "id": "liveLine",
+            "where": "under the prompt while agents run",
+            "shows": "the teams and workflow runs that are going and the names of the agents that are working, with how many have finished or failed"
+          },
+          {
+            "id": "agentsTab",
+            "where": "Tab, or /agents running (Tab opens on this tab while an agent or workflow run is working)",
+            "shows": "each team and each workflow run as one group with its agents under it, and each agent by name with its tool count, tokens, elapsed time and current activity; Enter drills into its output, n jumps to the next agent that needs you, 1-9 to a row, and f filters by need you, working, idle or failed"
+          },
+          {
+            "id": "command",
+            "where": "/agents",
+            "shows": "what is running now, then the agents you can start; /agents running lists the agents (and opens the Agents tab) and shows or stops one, /agents workflows manages workflow runs and /agents shells background shell commands and monitors"
+          }
+        ]
+      }
+    },
+    {
+      "name": "managedLanguageServers",
+      "description": "Language servers AMI installs by itself the first time a file of that language is touched, each pinned to an exact version.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "description": "Language servers AMI installs by itself, in the background, the first time a file of that language is touched (policy: `lspAutoInstall`, default `always`). Each is pinned to an exact version and checked against a hash before it runs; npm packages are laid out with their dependencies and no install script runs; a server shipped as one executable is downloaded for the machine it is on. A language with no pinned entry, or a machine with no build, falls back to the first unattended install command of its package manager (never sudo), else the manual command in the notice",
+        "machineHasBuild": true,
+        "servers": [
+          {
+            "language": "python",
+            "server": "Pyright",
+            "version": "1.1.414",
+            "packaging": "npm",
+            "availableHere": true
+          },
+          {
+            "language": "yaml",
+            "server": "YAML Language Server",
+            "version": "2.0.0",
+            "packaging": "npm",
+            "availableHere": true
+          },
+          {
+            "language": "json",
+            "server": "VS Code JSON Language Server",
+            "version": "4.10.0",
+            "packaging": "npm",
+            "availableHere": true
+          },
+          {
+            "language": "html",
+            "server": "VS Code HTML Language Server",
+            "version": "4.10.0",
+            "packaging": "npm",
+            "availableHere": true
+          },
+          {
+            "language": "css",
+            "server": "VS Code CSS Language Server",
+            "version": "4.10.0",
+            "packaging": "npm",
+            "availableHere": true
+          },
+          {
+            "language": "bash",
+            "server": "Bash Language Server",
+            "version": "5.8.1",
+            "packaging": "npm",
+            "availableHere": true
+          },
+          {
+            "language": "dockerfile",
+            "server": "Dockerfile Language Server",
+            "version": "0.15.0",
+            "packaging": "npm",
+            "availableHere": true
+          },
+          {
+            "language": "markdown",
+            "server": "Marksman",
+            "version": "2026-12-18",
+            "packaging": "executable",
+            "availableHere": true
+          },
+          {
+            "language": "toml",
+            "server": "Taplo",
+            "version": "0.10.0",
+            "packaging": "executable",
+            "availableHere": true
+          }
         ]
       }
     },
@@ -15397,16 +15756,85 @@
       "value": null,
       "items": [
         {
+          "value": "bash"
+        },
+        {
+          "value": "c"
+        },
+        {
+          "value": "csharp"
+        },
+        {
+          "value": "css"
+        },
+        {
+          "value": "dart"
+        },
+        {
+          "value": "dockerfile"
+        },
+        {
+          "value": "elixir"
+        },
+        {
           "value": "go"
+        },
+        {
+          "value": "haskell"
+        },
+        {
+          "value": "html"
+        },
+        {
+          "value": "java"
+        },
+        {
+          "value": "json"
+        },
+        {
+          "value": "kotlin"
+        },
+        {
+          "value": "lua"
+        },
+        {
+          "value": "markdown"
+        },
+        {
+          "value": "ocaml"
+        },
+        {
+          "value": "php"
         },
         {
           "value": "python"
         },
         {
+          "value": "ruby"
+        },
+        {
           "value": "rust"
         },
         {
+          "value": "scala"
+        },
+        {
+          "value": "swift"
+        },
+        {
+          "value": "terraform"
+        },
+        {
+          "value": "toml"
+        },
+        {
           "value": "typescript"
+        },
+        {
+          "value": "yaml"
+        },
+        {
+          "value": "zig"
         }
       ],
       "fields": null
@@ -15590,12 +16018,37 @@
         {
           "flag": "AMI_PERMISSION_AUTO_ANSWER",
           "affects": "permissions,auto-answer",
-          "description": "What happens to a permission prompt nobody answers: `allow` (DEFAULT), `deny`, or `off` (wait forever). Applies to every permission prompt the TUI shows, including those routed to it from subagents, hooks and background tasks (detached runs never open a prompt: an ask decision there is denied at once). The prompt shows a live countdown; any key stops it, and a prompt the user is interacting with is never auto-answered. Overrides the `permissionAutoAnswer.answer` config key. Rules that deny never prompt, so they are unaffected."
+          "description": "What happens to a permission prompt nobody answers: `allow` (DEFAULT), `deny`, or `off` (wait forever). Applies to every permission prompt the TUI shows, including those routed to it from agents, hooks and background tasks (detached runs never open a prompt: an ask decision there is denied at once). The prompt shows a live countdown; any key stops it, and a prompt the user is interacting with is never auto-answered. With `allow`, a model-posed question that marks exactly one option \"(Recommended)\" is answered with that option by the same countdown (shown on the question card); a question with no recommended option is never answered for the user. Overrides the `permissionAutoAnswer.answer` config key. Rules that deny never prompt, so they are unaffected."
         },
         {
           "flag": "AMI_LSP_AUTO_INSTALL",
           "affects": "lsp,managed-install,auto-answer",
-          "description": "Policy for a missing language server: `ask` (DEFAULT — a background offer with a countdown; when it ends the permission auto-answer applies, default allow after 120 s), `always` (install immediately) or `never`. The install is the pinned, integrity-verified catalog entry only and never blocks a turn. Overrides the `lspAutoInstall` config key. `AMI_LSP=off` disables language servers (and this flow) entirely."
+          "description": "Policy for a missing language server: `always` (DEFAULT — install in the background), `ask` (a background offer with a countdown; when it ends the permission auto-answer applies, default allow after 120 s) or `never`. The install is the pinned, integrity-verified catalog entry when there is one, else the first unattended per-OS install command (allowlisted package managers only, never sudo); it never blocks a turn. Overrides the `lspAutoInstall` config key. `AMI_LSP=off` disables language servers (and this flow) entirely."
+        },
+        {
+          "flag": "AMI_RIPGREP_AUTO_INSTALL",
+          "affects": "search,ripgrep,managed-install",
+          "description": "Install ripgrep when the machine has none. Default ON: the first search downloads the pinned official release (SHA-256 verified) into ~/.ami/bin, never onto PATH. Set 0/false (or `ripgrepAutoInstall: false` in config) to keep the slower grep and in-process fallbacks. `/doctor` shows the ripgrep state."
+        },
+        {
+          "flag": "AMI_STREAM_IDLE_TIMEOUT_MS",
+          "affects": "provider,retry,stream-idle",
+          "description": "Milliseconds a model response may go without sending anything (before or after its first token) before AMI aborts it and retries the request, reported as a `stream idle` retry. Default 180000 (3 minutes); 0 turns the watchdog off, leaving only the total request timeout (SUPERINFERENCE_API_TIMEOUT_MS)."
+        },
+        {
+          "flag": "AMI_TEAM_TEST_COMMAND",
+          "affects": "teams,tester,ci-gate",
+          "description": "Turns on the team's independent tester: every AMI_TEAM_TEST_INTERVAL_SECONDS (default 900) the team runs this command in the project directory (no model involved; exit code 0 is a pass, anything else a fail, and a run that cannot start or exceeds 5 minutes changes nothing). A failure is pinned on the team board and sent to every agent, a recovery is announced once, and an agent that starts a turn while the check is failing is told once. Off when unset."
+        },
+        {
+          "flag": "AMI_TEAM_TEST_INTERVAL_SECONDS",
+          "affects": "teams,tester",
+          "description": "Seconds between the tester's checks (1-86400, default 900). Only used with AMI_TEAM_TEST_COMMAND; anything else is ignored."
+        },
+        {
+          "flag": "AMI_TEAM_DIGEST_INTERVAL_SECONDS",
+          "affects": "teams,progress-digest",
+          "description": "Turns on the team progress digest: every this many seconds (1-86400; a bad value means 1800) one note on the team board lists each live agent (working, waiting or idle), the number of claims, and the tester's standing. Off when unset."
         },
         {
           "flag": "AMI_PERMISSION_TIMEOUT_SECONDS",
@@ -15605,7 +16058,7 @@
         {
           "flag": "AMI_LEADER_PERMISSION_POLL_INTERVAL_MS",
           "affects": "permissions,leader-bridge",
-          "description": "How often, in milliseconds, a teammate waiting to send a permission prompt to the team leader checks whether the leader can take it (a positive integer; anything else is ignored). Default 500."
+          "description": "How often, in milliseconds, an agent waiting to send a permission prompt to the team leader checks whether the leader can take it (a positive integer; anything else is ignored). Default 500."
         },
         {
           "flag": "AMI_SUPPRESS_SESSION_STATE_EVENTS",
@@ -15665,17 +16118,17 @@
         {
           "flag": "SUPERINFERENCE_TEAMMATE_MODE",
           "affects": "teammates",
-          "description": "Where teammate agents run (also accepts CLAUDE_CODE_TEAMMATE_MODE and the teammateExecutionMode setting): auto, tmux, panes or in-process. auto picks a detected pane backend (tmux, iTerm2), else in-process; tmux forces tmux; panes takes whichever pane backend is present; detached runs always use in-process. AMI currently runs teammates in-process, so a detected pane backend is reported as not supported (see --introspect teammateExecution). Unset (default): auto."
+          "description": "Where agents run (also accepts CLAUDE_CODE_TEAMMATE_MODE and the teammateExecutionMode setting): auto, tmux, panes or in-process. auto picks a detected pane backend (tmux, iTerm2), else in-process; tmux forces tmux; panes takes whichever pane backend is present; detached runs always use in-process. AMI currently runs agents in-process, so a detected pane backend is reported as not supported (see --introspect teammateExecution). Unset (default): auto."
         },
         {
           "flag": "AMI_PREFER_TMUX",
           "affects": "teammates",
-          "description": "Set truthy (1/true/yes/on) to prefer tmux panes over iTerm2 when choosing where teammates run (also accepts CLAUDE_CODE_PREFER_TMUX and the preferTmuxOverIterm2 setting). Only matters in iTerm2 outside tmux; inside tmux, tmux is always used. Unset (default): iTerm2 is preferred when detected."
+          "description": "Set truthy (1/true/yes/on) to prefer tmux panes over iTerm2 when choosing where agents run (also accepts CLAUDE_CODE_PREFER_TMUX and the preferTmuxOverIterm2 setting). Only matters in iTerm2 outside tmux; inside tmux, tmux is always used. Unset (default): iTerm2 is preferred when detected."
         },
         {
           "flag": "AMI_TEAMMATE_PLAN_MODE_REQUIRED",
           "affects": "teammates,system-prompt",
-          "description": "Set truthy (1/true/yes/on) to make teammates and subagents state a complete plan before they write or edit code (also accepts CLAUDE_CODE_PLAN_MODE_REQUIRED). An interactive agent is told to use plan mode and get approval; an autonomous subagent states the plan, then proceeds. Reading and investigating are always allowed while forming the plan. Unset (default): no requirement."
+          "description": "Set truthy (1/true/yes/on) to make agents state a complete plan before they write or edit code (also accepts CLAUDE_CODE_PLAN_MODE_REQUIRED). An interactive agent is told to use plan mode and get approval; an autonomous agent states the plan, then proceeds. Reading and investigating are always allowed while forming the plan. Unset (default): no requirement."
         },
         {
           "flag": "AMI_TEAM_NAME",
@@ -15695,7 +16148,7 @@
         {
           "flag": "AMI_RESUME_ALL_PROJECTS",
           "affects": "session,resume",
-          "description": "Set truthy (1/true/yes/on) to make /sessions list, and /resume or /continue find, sessions from every project instead of only this one (also accepts CLAUDE_CODE_SHOW_ALL_PROJECTS), so a conversation started in another directory can be resumed from here. `all` (`/sessions all`, `/resume all <id>`) does the same for one command. Unset (default): this project only."
+          "description": "Set truthy (1/true/yes/on) to make /sessions list, and /resume find, sessions from every project instead of only this one (also accepts CLAUDE_CODE_SHOW_ALL_PROJECTS), so a conversation started in another directory can be resumed from here. `all` (`/sessions all`, `/resume all <id>`) does the same for one command. Unset (default): this project only."
         },
         {
           "flag": "AMI_MOCK_RATE_LIMIT",
@@ -15760,7 +16213,7 @@
         {
           "flag": "TASK_MAX_OUTPUT_LENGTH",
           "affects": "task",
-          "description": "Most characters a subagent can return; a longer result is cut and the full text saved to a file, so one talkative subagent cannot fill the parent's context. The taskOutputMaxChars setting wins; otherwise this value; otherwise the default 32000 (a positive integer, capped at 160000; an invalid value keeps the default)."
+          "description": "Most characters an agent can return; a longer result is cut and the full text saved to a file, so one talkative agent cannot fill the parent's context. The taskOutputMaxChars setting wins; otherwise this value; otherwise the default 32000 (a positive integer, capped at 160000; an invalid value keeps the default)."
         },
         {
           "flag": "AMI_DISABLE_BACKGROUND_TASKS",
@@ -15790,7 +16243,7 @@
         {
           "flag": "AMI_SUBAGENT_PLAN_REQUIRED",
           "affects": "task,permissions",
-          "description": "Set truthy to make every subagent and teammate start in plan mode: it can explore and must return an implementation plan, and edits, writes and changing shell commands are denied until the plan is reviewed (also accepts CLAUDE_CODE_PLAN_MODE_REQUIRED). The task tool's `plan_mode_required` argument overrides this for one spawn; a stricter deny-all mode is never loosened."
+          "description": "Set truthy to make every agent start in plan mode: it can explore and must return an implementation plan, and edits, writes and changing shell commands are denied until the plan is reviewed (also accepts CLAUDE_CODE_PLAN_MODE_REQUIRED). The task tool's `plan_mode_required` argument overrides this for one spawn; a stricter deny-all mode is never loosened."
         },
         {
           "flag": "AMI_DISABLE_GIT_INSTRUCTIONS",
@@ -15970,7 +16423,7 @@
         {
           "flag": "AMI_PROFILE_TRACE",
           "affects": "profiler-diagnostics",
-          "description": "Whether and where AMI writes a timing profile of each request (also accepts CLAUDE_CODE_PERFETTO_TRACE, and CLAUDE_CODE_PROFILE_STARTUP or AMI_PROFILE_STARTUP as on/off). Falsy (off/0/false/no): not written. Truthy (1/true/yes/on): written to `<cwd>/.ami/profiler/<sessionId>.json`. Any other value is where to write it: a `*.json` file, or a directory to hold `<sessionId>.json`. The profilerTrace setting sets it when the variable is unset. Unset (default): written to the default directory."
+          "description": "Whether and where AMI writes a timing profile of each request (also accepts CLAUDE_CODE_PERFETTO_TRACE, and CLAUDE_CODE_PROFILE_STARTUP or AMI_PROFILE_STARTUP as on/off). Falsy (off/0/false/no): not written. Truthy (1/true/yes/on): written to `projects/<cwd-slug>/profiler/<sessionId>.json` in AMI's config folder, never inside the project. Any other value is where to write it: a `*.json` file, or a directory to hold `<sessionId>.json`. The profilerTrace setting sets it when the variable is unset. Unset (default): written to the default directory."
         },
         {
           "flag": "AMI_PROFILE_QUERY",
@@ -15995,12 +16448,12 @@
         {
           "flag": "AMI_TRANSCRIPT_MODE",
           "affects": "tool-output",
-          "description": "Set truthy to show tool results as a printed transcript would: each starts expanded, with no `▶` toggle and no \"Ctrl+T to expand\" hints, and messages from teammates show in full under the sender instead of as a one-line summary (also accepts CLAUDE_TRANSCRIPT_MODE). AMI_VERBOSE controls how much of a result is shown and AMI_COPY_FRIENDLY the margin; this controls only whether results start expanded. Off by default."
+          "description": "Set truthy to show tool results as a printed transcript would: each starts expanded, with no `▶` toggle and no \"Ctrl+T to expand\" hints, and messages from agents show in full under the sender instead of as a one-line summary (also accepts CLAUDE_TRANSCRIPT_MODE). AMI_VERBOSE controls how much of a result is shown and AMI_COPY_FRIENDLY the margin; this controls only whether results start expanded. Off by default."
         },
         {
           "flag": "AMI_LIVE_OUTPUT_BOUNDARY",
           "affects": "tool-output",
-          "description": "The \"+N lines · <size>\" line under the live preview of a running command, which tells you how much output it has produced and how many lines are above the visible part. With verbose output the line count is left out and only the size is shown. On by default; set falsy (off/0/false/no) to hide it (also accepts CLAUDE_CODE_LIVE_OUTPUT_BOUNDARY)."
+          "description": "The \"+N lines · <size>\" line under the live preview of a running command, which tells you how much output it has produced and how many lines are above the visible part. What a running call is doing (waiting for an agent, still running, a percentage) is its status: one line under the output that the next status replaces, counted in neither. With verbose output the line count is left out and only the size is shown. On by default; set falsy (off/0/false/no) to hide it (also accepts CLAUDE_CODE_LIVE_OUTPUT_BOUNDARY)."
         },
         {
           "flag": "AMI_QUESTION_PANEL_MIN_HEIGHT",
@@ -16035,7 +16488,7 @@
         {
           "flag": "AMI_GROUP_CONSECUTIVE_TOOLS",
           "affects": "tool-output",
-          "description": "Set truthy to merge consecutive calls of a tool that supports it (today todo_write) into one block in the transcript, showing the latest state and \"↳ N updates coalesced\", instead of one row per call (also accepts CLAUDE_CODE_GROUP_CONSECUTIVE_TOOLS). Other tools keep one row per call. Interface only. Off by default."
+          "description": "Set truthy to merge consecutive calls of a tool that supports it (today task_tracker) into one block in the transcript, showing the latest state and \"↳ N updates coalesced\", instead of one row per call (also accepts CLAUDE_CODE_GROUP_CONSECUTIVE_TOOLS). Other tools keep one row per call. Interface only. Off by default."
         },
         {
           "flag": "AMI_DIFF_IGNORE_CASE",
@@ -16115,7 +16568,7 @@
         {
           "flag": "AMI_TEAMMATE_MODE",
           "affects": "teammate-backend",
-          "description": "Bind the session teammate execution backend (the --teammate-mode flag / `teammateMode` --config key also set it; also accepts CLAUDE_CODE_TEAMMATE_MODE): one of auto, in-process, tmux, panes. AMI runs teammates in-process (the protected default), so `auto` resolves to in-process and `tmux`/`panes` are KNOWN values that are not supported yet — selecting either fails fast with a guided message rather than silently running in-process. Precedence: flag > env > config > auto. The resolved backend is reported under the introspect `teammateMode` field; applied identically in the TUI and the detached runner"
+          "description": "Bind the session agent execution backend (the --teammate-mode flag / `teammateMode` --config key also set it; also accepts CLAUDE_CODE_TEAMMATE_MODE): one of auto, in-process, tmux, panes. AMI runs agents in-process (the protected default), so `auto` resolves to in-process and `tmux`/`panes` are KNOWN values that are not supported yet — selecting either fails fast with a guided message rather than silently running in-process. Precedence: flag > env > config > auto. The resolved backend is reported under the introspect `teammateMode` field; applied identically in the TUI and the detached runner"
         },
         {
           "flag": "AMI_THEME",
@@ -16178,16 +16631,6 @@
           "description": "Set to 1|true|yes|on to make a highlight sweep across the working spinner's text, with a smooth color wave on true-color themes. Off by default; never shown with reduced motion or no animation (AMI_REDUCED_MOTION, AMI_NO_ANIMATION, accessibility mode)."
         },
         {
-          "flag": "AMI_IDLE_TIPS",
-          "affects": "amis-idle",
-          "description": "Your own captions for the mascot's speech bubble while the agent is idle: a JSON array of strings (e.g. [\"Ready!\",\"What next?\"]) or a comma-separated list. Replaces the built-in captions; an empty or unusable value keeps them."
-        },
-        {
-          "flag": "AMI_IDLE_SEQUENCE",
-          "affects": "amis-idle",
-          "description": "Set to 1|true|yes|on to rotate idle captions unevenly: the first caption most often, others now and then, with an occasional pause, instead of taking turns equally. Off by default."
-        },
-        {
           "flag": "AMI_DISABLE_TERMINAL_TITLE",
           "affects": "terminal-title",
           "description": "Set to 1|true|yes|on to stop AMI writing the OSC terminal/tab title + activity spinner (also accepts CLAUDE_CODE_DISABLE_TERMINAL_TITLE). Also suppresses clearing the tab title on exit so an externally-managed title is left untouched"
@@ -16225,12 +16668,12 @@
         {
           "flag": "AMI_AGENT_NAME",
           "affects": "theme",
-          "description": "A name for this session, to tell separate `ami` sessions apart in the status line (the `--agent <name>` flag sets it too and wins); shown in --introspect standaloneAgent. Ignored when the session is a teammate in a team."
+          "description": "A name for this session, to tell separate `ami` sessions apart in the status line (the `--agent <name>` flag sets it too and wins); shown in --introspect standaloneAgent. Ignored when the session is an agent in a team."
         },
         {
           "flag": "AMI_AGENT_COLOR",
           "affects": "theme",
-          "description": "The accent color of a named session: an agent color name, a theme color name, or #rrggbb, rgb(), ansi256(n) or ansi:name (the `--agent-color <color>` flag sets it too and wins). Shown in --introspect standaloneAgent. Applies only when AMI_AGENT_NAME or --agent is set and the session is not a teammate."
+          "description": "The accent color of a named session: an agent color name, a theme color name, or #rrggbb, rgb(), ansi256(n) or ansi:name (the `--agent-color <color>` flag sets it too and wins). Shown in --introspect standaloneAgent. Applies only when AMI_AGENT_NAME or --agent is set and the session is not an agent."
         },
         {
           "flag": "AMI_SYNTAX_THEME",
@@ -16305,7 +16748,7 @@
         {
           "flag": "AMI_EXPANDED_VIEW_PERSIST",
           "affects": "expandable-panel",
-          "description": "Set to 1|true|yes|on to remember across sessions whether the tasks or teammates panel (Ctrl+T) was open, and reopen it the same way at startup. Only toggling it yourself is remembered. Off by default: the panel starts closed."
+          "description": "Set to 1|true|yes|on to remember across sessions whether the tasks or agents panel (Ctrl+T) was open, and reopen it the same way at startup. Only toggling it yourself is remembered. Off by default: the panel starts closed."
         },
         {
           "flag": "AMI_PASTE_RETENTION_DAYS",
@@ -16330,7 +16773,7 @@
         {
           "flag": "AMI_COLLAPSE_BG_NOTIFICATIONS",
           "affects": "background-completions",
-          "description": "Whether several background commands that finished successfully one after another are reported to the model as one note instead of one each. On by default; set to 0|false|no|off to report each one. Failed or stopped commands and background agents are always reported on their own, and so is everything in verbose mode."
+          "description": "Whether several background commands that finished successfully one after another are reported to the model as one note instead of one each. On by default; set to 0|false|no|off to report each one. Failed or stopped commands and agents running in the background are always reported on their own, and so is everything in verbose mode."
         },
         {
           "flag": "AMI_SESSION_CONTENT_TRACE",
@@ -16355,7 +16798,7 @@
         {
           "flag": "AMI_TEAMMATE_IDLE_WAIT_MS",
           "affects": "detached,teammates,shutdown",
-          "description": "Milliseconds a --prompt run waits at exit for teammates still working in the background to finish, before stopping them, so their work is not cut off. A non-negative integer; 0 stops them at once; anything else means the default of 30000. No wait when no teammate is working, or when the run is stopped with Ctrl+C or SIGTERM."
+          "description": "Milliseconds a --prompt run waits at exit for agents still working in the background to finish, before stopping them, so their work is not cut off. A non-negative integer; 0 stops them at once; anything else means the default of 30000. No wait when no agent is working, or when the run is stopped with Ctrl+C or SIGTERM."
         },
         {
           "flag": "AMI_CREDENTIAL_CACHE_TTL_MS",
@@ -16705,7 +17148,7 @@
         {
           "flag": "AMI_USAGE_TZ",
           "affects": "usage-stats-chart",
-          "description": "Time zone for the hour-of-day activity chart in the usage view and /stats: PT, ET, London, CET or Tokyo (any case), or a UTC offset such as -8 or +9. The \"By hour\" row names the zone. Unset, blank, \"Local\" or not understood (default): this machine's time zone."
+          "description": "Time zone for the hour-of-day activity chart in /usage and the Stats tab: PT, ET, London, CET or Tokyo (any case), or a UTC offset such as -8 or +9. The \"By hour\" row names the zone. Unset, blank, \"Local\" or not understood (default): this machine's time zone."
         },
         {
           "flag": "SUPERINFERENCE_LANGUAGE",
@@ -16765,39 +17208,29 @@
         "developmentInstall": false,
         "maxVersion": null,
         "requiredVersion": null,
-        "pinnedVersion": null,
-        "updateTarget": {
-          "kind": "channel",
-          "value": "stable"
-        },
         "compatRange": null,
-        "installScope": "unknown",
-        "installScopeReconciliation": {
-          "configured": null,
-          "detected": "unknown",
-          "mismatch": false,
-          "effective": "unknown"
-        },
         "releaseNotesEnabled": false,
         "changelogUrl": "https://raw.githubusercontent.com/superinference/releases/main/CHANGELOG.md",
         "changelogCacheFile": "~/.ami/cache/changelog.md",
         "maxReleaseNotesShown": 5,
-        "installMethod": "curl",
         "userAgentFormat": "superinference-cli/<version>",
         "primaryUrl": "https://api.github.com/repos/superinference/releases/releases/latest",
-        "fallbackUrl": "https://www.superinference.org/version/stable",
         "cacheFile": "~/.ami/cache/update-check.json",
         "checkIntervalMs": 14400000,
-        "noticeCount": 1,
+        "noticeCount": 0,
         "recheckIntervalMs": 1800000,
         "singleFlight": false,
         "updateLockFile": "~/.ami/cache/update.lock",
         "updateInProgress": false,
         "installDiagnostics": [],
         "selfUpdate": {
+          "install": "binary",
+          "binaryPath": "/home/runner/.local/bin/ami",
+          "installDir": "/home/runner/.local/bin",
+          "releasesApi": "https://api.github.com/repos/superinference/releases",
+          "installScript": "https://www.superinference.org/install.sh",
           "command": "curl -fsSL https://www.superinference.org/install.sh | bash",
-          "method": "curl",
-          "spec": "stable"
+          "restart": "/restart"
         },
         "inSessionUpdateStatus": null,
         "envKnobs": [
@@ -16818,8 +17251,12 @@
             "description": "Release channel: 'stable' (default) or 'latest' — overrides the persisted autoUpdatesChannel preference"
           },
           {
-            "flag": "AMI_UPDATE_FALLBACK_URL",
-            "description": "Override the fallback version-discovery URL"
+            "flag": "AMI_UPDATE_URL",
+            "description": "Releases API to check and update from (default https://api.github.com/repos/superinference/releases); point it at a mirror on a closed network"
+          },
+          {
+            "flag": "AMI_INSTALL_SCRIPT_URL",
+            "description": "Install script /update apply runs (default the site's install.sh, or install.ps1 on Windows)"
           },
           {
             "flag": "AMI_SKIP_UPDATE_VERSION",
@@ -16838,16 +17275,8 @@
             "description": "Required minimum version; below it a mandatory-update advisory is shown"
           },
           {
-            "flag": "AMI_UPDATE_PIN",
-            "description": "Pin the advisory to a specific version (targeted install / rollback)"
-          },
-          {
             "flag": "AMI_UPDATE_COMPAT_RANGE",
             "description": "SemVer range the offered latest must satisfy before a notice is shown"
-          },
-          {
-            "flag": "AMI_INSTALL_SCOPE",
-            "description": "Override install-scope detection (local|native|global|unknown)"
           },
           {
             "flag": "AMI_UPDATE_RELEASE_NOTES",
@@ -16858,12 +17287,8 @@
             "description": "Override the raw changelog URL used by the release-notes feed"
           },
           {
-            "flag": "AMI_INSTALL_METHOD",
-            "description": "Override install-method detection (npm|pnpm|yarn|homebrew|curl)"
-          },
-          {
             "flag": "AMI_UPDATE_NOTICE_COUNT",
-            "description": "Times a new version is surfaced across runs before suppression (default 1)"
+            "description": "How many starts may announce the same new version (default: every start)"
           },
           {
             "flag": "AMI_UPDATE_RECHECK_MINUTES",
@@ -16871,7 +17296,7 @@
           },
           {
             "flag": "AMI_UPDATE_VERBOSE",
-            "description": "Always print the current·channel:latest readout"
+            "description": "Also show the versions compared when AMI is current"
           },
           {
             "flag": "AMI_UPDATE_SINGLE_FLIGHT",
@@ -16895,8 +17320,7 @@
       "value": null,
       "items": null,
       "fields": {
-        "method": "curl",
-        "scope": "unknown"
+        "method": "binary"
       }
     },
     {
@@ -16913,7 +17337,7 @@
           "offFlag": "--no-agent-teams",
           "defaultOn": true,
           "resolved": true,
-          "description": "Multi-agent teammate/sub-agent (teams/swarm) subsystem. Default ON; set AMI_AGENT_TEAMS to a falsey token (0/false/no/off) or pass --no-agent-teams to disable it uniformly (drops the teammate tools from the registry). --agent-teams force-enables; precedence: --no-agent-teams > --agent-teams > env"
+          "description": "Multi-agent (teams/swarm) subsystem. Default ON; set AMI_AGENT_TEAMS to a falsey token (0/false/no/off) or pass --no-agent-teams to disable it uniformly (drops the agent tools from the registry). --agent-teams force-enables; precedence: --no-agent-teams > --agent-teams > env"
         },
         {
           "id": "lsp",
@@ -16933,11 +17357,11 @@
         },
         {
           "id": "workflow-scripts",
-          "affects": "workflow, /flows",
+          "affects": "workflow, /agents workflows",
           "env": "AMI_WORKFLOW_SCRIPTS",
           "defaultOn": true,
           "resolved": true,
-          "description": "Background-workflow (deterministic multi-agent orchestration) subsystem. Default ON; set AMI_WORKFLOW_SCRIPTS to a falsey token (0/false/no/off) to disable the workflow tool (and the /flows monitor command) uniformly. The dedicated env var wins; otherwise the generic WORKFLOW_SCRIPTS feature flag decides."
+          "description": "Background-workflow (deterministic multi-agent orchestration) subsystem. Default ON; set AMI_WORKFLOW_SCRIPTS to a falsey token (0/false/no/off) to disable the workflow tool (and the /agents workflows monitor command) uniformly. The dedicated env var wins; otherwise the generic WORKFLOW_SCRIPTS feature flag decides."
         }
       ],
       "fields": null
@@ -17135,7 +17559,7 @@
     },
     {
       "name": "teammateMode",
-      "description": "The teammate backend requested and the one in use.",
+      "description": "The agent backend requested and the one in use.",
       "kind": "object",
       "value": null,
       "items": null,
@@ -17197,12 +17621,12 @@
               {
                 "label": "Use tmux instead",
                 "value": "tmux",
-                "description": "Falls back to tmux for teammate panes"
+                "description": "Falls back to tmux for agent panes"
               },
               {
                 "label": "Cancel",
                 "value": "cancel",
-                "description": "Skip teammate spawning for now"
+                "description": "Skip agent spawning for now"
               }
             ],
             "packageManager": "pipx"

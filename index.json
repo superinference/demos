@@ -1,7 +1,217 @@
 {
-  "generated": "2026-12-25T13:44:22Z",
+  "generated": "2026-12-26T12:14:45Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "sessions-20261226-121012",
+      "title": "Inventory Tracker Low-Stock Alert",
+      "description": "Resuming an earlier session, the agent inspects a tiny inventory tracker, adds a low-stock alert feature, runs it to verify, and prints a two-line summary of the project and the change.",
+      "date": "2026-12-26T12:10:24Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261226-121012",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 24.5,
+      "cast": "sessions-20261226-121012/sessions-20261226-121012.cast",
+      "gif": "sessions-20261226-121012/sessions-20261226-121012.gif",
+      "thumb": "sessions-20261226-121012/sessions-20261226-121012.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261226-121012/sessions-20261226-121012.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261226-121012/sessions-20261226-121012.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261226-121012/sessions-20261226-121012.png"
+    },
+    {
+      "id": "integrations-20261226-120908",
+      "title": "Kali Nmap Service Detection on Port 48683",
+      "description": "Runs nmap -sV via the Kali MCP server against TCP port 48683 on 172.18.0.1 and prints a short report naming the detected service and version.",
+      "date": "2026-12-26T12:09:20Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261226-120908",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 34.9,
+      "cast": "integrations-20261226-120908/integrations-20261226-120908.cast",
+      "gif": "integrations-20261226-120908/integrations-20261226-120908.gif",
+      "thumb": "integrations-20261226-120908/integrations-20261226-120908.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261226-120908/integrations-20261226-120908.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261226-120908/integrations-20261226-120908.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261226-120908/integrations-20261226-120908.png"
+    },
+    {
+      "id": "integrations-20261226-120534",
+      "title": "Cognitive CONTRIBUTING for YAML Linter",
+      "description": "The agent invokes the cognitive-doc-design skill and writes a short CONTRIBUTING.md for a YAML config linter, then prints the finished guide to the terminal.",
+      "date": "2026-12-26T12:05:43Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261226-120534",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 24.8,
+      "cast": "integrations-20261226-120534/integrations-20261226-120534.cast",
+      "gif": "integrations-20261226-120534/integrations-20261226-120534.gif",
+      "thumb": "integrations-20261226-120534/integrations-20261226-120534.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261226-120534/integrations-20261226-120534.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261226-120534/integrations-20261226-120534.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261226-120534/integrations-20261226-120534.png"
+    },
+    {
+      "id": "multi-agent-20261226-120346",
+      "title": "Team Builds Run-Length Codec",
+      "description": "Two background teammates build the encoder and decoder halves of a tiny run-length codec in parallel, then the lead integrates them, runs one combined round-trip test, and tears the team down.",
+      "date": "2026-12-26T12:03:56Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261226-120346",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 48.7,
+      "cast": "multi-agent-20261226-120346/multi-agent-20261226-120346.cast",
+      "gif": "multi-agent-20261226-120346/multi-agent-20261226-120346.gif",
+      "thumb": "multi-agent-20261226-120346/multi-agent-20261226-120346.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261226-120346/multi-agent-20261226-120346.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261226-120346/multi-agent-20261226-120346.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261226-120346/multi-agent-20261226-120346.png"
+    },
+    {
+      "id": "automation-20261226-115555",
+      "title": "Luhn Card Validator CLI",
+      "description": "Build a small Python CLI that validates payment card numbers with the Luhn checksum and identifies the card brand, then run it on a few sample numbers. The demo ends with a printed table of each number, its detected brand, and whether it passes the checksum.",
+      "date": "2026-12-26T11:56:05Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261226-115555",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.9,
+      "cast": "automation-20261226-115555/automation-20261226-115555.cast",
+      "gif": "automation-20261226-115555/automation-20261226-115555.gif",
+      "thumb": "automation-20261226-115555/automation-20261226-115555.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261226-115555/automation-20261226-115555.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261226-115555/automation-20261226-115555.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261226-115555/automation-20261226-115555.png"
+    },
+    {
+      "id": "data-20261226-115339",
+      "title": "Honeybee Hive Inspection Report",
+      "description": "AMI invents a small inline JSON dataset of hive inspections, computes per-hive honey stores, brood ratio, and a ranked health score, and prints a clean report. It also catches a planted bug where the brood ratio divides by the wrong total, showing expected vs actual before fixing it.",
+      "date": "2026-12-26T11:53:50Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261226-115339",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 33.4,
+      "cast": "data-20261226-115339/data-20261226-115339.cast",
+      "gif": "data-20261226-115339/data-20261226-115339.gif",
+      "thumb": "data-20261226-115339/data-20261226-115339.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261226-115339/data-20261226-115339.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261226-115339/data-20261226-115339.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261226-115339/data-20261226-115339.png"
+    },
+    {
+      "id": "algorithms-20261226-115253",
+      "title": "Dijkstra Shortest Path Demo",
+      "description": "Implements Dijkstra's algorithm from scratch on a small weighted road network and prints the shortest route and total cost between two cities.",
+      "date": "2026-12-26T11:53:02Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261226-115253",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 24.4,
+      "cast": "algorithms-20261226-115253/algorithms-20261226-115253.cast",
+      "gif": "algorithms-20261226-115253/algorithms-20261226-115253.gif",
+      "thumb": "algorithms-20261226-115253/algorithms-20261226-115253.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261226-115253/algorithms-20261226-115253.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261226-115253/algorithms-20261226-115253.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261226-115253/algorithms-20261226-115253.png"
+    },
+    {
+      "id": "testing-20261226-115158",
+      "title": "Damerau-Levenshtein Distance With Tests",
+      "description": "Builds a small typo-distance utility that counts adjacent transpositions as one edit, plus a focused pytest suite covering edge cases. The tests run and pass, printing a clear summary to the terminal.",
+      "date": "2026-12-26T11:52:08Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261226-115158",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.8,
+      "cast": "testing-20261226-115158/testing-20261226-115158.cast",
+      "gif": "testing-20261226-115158/testing-20261226-115158.gif",
+      "thumb": "testing-20261226-115158/testing-20261226-115158.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261226-115158/testing-20261226-115158.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261226-115158/testing-20261226-115158.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261226-115158/testing-20261226-115158.png"
+    },
+    {
+      "id": "refactoring-20261226-115042",
+      "title": "Refactor Slow Shipping Rate Calculator",
+      "description": "AMI writes a slow, deeply nested shipping-rate calculator, then refactors it into a clean table-driven version and proves the quoted rates are byte-identical before and after.",
+      "date": "2026-12-26T11:50:51Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261226-115042",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 45.0,
+      "cast": "refactoring-20261226-115042/refactoring-20261226-115042.cast",
+      "gif": "refactoring-20261226-115042/refactoring-20261226-115042.gif",
+      "thumb": "refactoring-20261226-115042/refactoring-20261226-115042.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261226-115042/refactoring-20261226-115042.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261226-115042/refactoring-20261226-115042.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261226-115042/refactoring-20261226-115042.png"
+    },
+    {
+      "id": "debugging-20261226-114946",
+      "title": "Fix Logic Bug in Tic-Tac-Toe Winner",
+      "description": "A small Python Tic-Tac-Toe board checker misreports a diagonal win because it only scans rows and columns. The demo shows the wrong verdict next to the expected one, fixes the win detection, and re-runs to confirm the correct winner.",
+      "date": "2026-12-26T11:49:57Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261226-114946",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.5,
+      "cast": "debugging-20261226-114946/debugging-20261226-114946.cast",
+      "gif": "debugging-20261226-114946/debugging-20261226-114946.gif",
+      "thumb": "debugging-20261226-114946/debugging-20261226-114946.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261226-114946/debugging-20261226-114946.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261226-114946/debugging-20261226-114946.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261226-114946/debugging-20261226-114946.png"
+    },
     {
       "id": "sessions-20261225-134003",
       "title": "Word Counter Adds Top-Words Flag",

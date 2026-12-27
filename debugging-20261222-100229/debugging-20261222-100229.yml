@@ -14,3 +14,10 @@ duration: 200.9
 cast: "debugging-20261222-100229.cast"
 gif: "debugging-20261222-100229.gif"
 thumb: "debugging-20261222-100229.png"
+badges:
+  - kind: "capability"
+    name: "lsp"
+    label: "LSP"
+  - kind: "language"
+    name: "typescript"
+    label: "TypeScript"

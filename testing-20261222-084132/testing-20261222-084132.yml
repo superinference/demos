@@ -14,3 +14,10 @@ duration: 64.9
 cast: "testing-20261222-084132.cast"
 gif: "testing-20261222-084132.gif"
 thumb: "testing-20261222-084132.png"
+badges:
+  - kind: "capability"
+    name: "task-tracking"
+    label: "Task tracking"
+  - kind: "language"
+    name: "python"
+    label: "Python"

@@ -4,7 +4,7 @@ title: "Kali MCP Nmap Service Audit"
 description: "The agent uses the Kali MCP server to run an nmap service-version scan against TCP port 47295 on 172.18.0.1, then writes a short audit report file and prints the port state with a plain-language explanation of what it means."
 date: "2026-12-16T14:32:55Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261216-143242"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,11 @@ duration: 52.9
 cast: "integrations-20261216-143242.cast"
 gif: "integrations-20261216-143242.gif"
 thumb: "integrations-20261216-143242.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

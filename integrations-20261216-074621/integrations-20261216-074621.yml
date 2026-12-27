@@ -4,7 +4,7 @@ title: "RFC for a Task Scheduler"
 description: "AMI invokes its cognitive-doc-design skill and writes a concise RFC for a task scheduler in the current directory, then prints the finished document to the terminal."
 date: "2026-12-16T07:46:30Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261216-074621"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,9 @@ duration: 31.9
 cast: "integrations-20261216-074621.cast"
 gif: "integrations-20261216-074621.gif"
 thumb: "integrations-20261216-074621.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"

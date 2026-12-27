@@ -14,3 +14,13 @@ duration: 201.1
 cast: "multi-agent-20261222-122437.cast"
 gif: "multi-agent-20261222-122437.gif"
 thumb: "multi-agent-20261222-122437.png"
+badges:
+  - kind: "capability"
+    name: "agent-team"
+    label: "Agent team"
+  - kind: "capability"
+    name: "background-agents"
+    label: "Background agents"
+  - kind: "capability"
+    name: "workflow"
+    label: "Workflow"

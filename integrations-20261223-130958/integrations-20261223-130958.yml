@@ -4,7 +4,7 @@ title: "Cognitive Onboarding Guide for TOML Linter"
 description: "AMI invokes its cognitive-doc-design skill to write a short onboarding guide for a tiny TOML config linter, then runs the linter on a sample config and prints the guide's quickstart output."
 date: "2026-12-23T13:10:10Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261223-130958"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,12 @@ duration: 41.1
 cast: "integrations-20261223-130958.cast"
 gif: "integrations-20261223-130958.gif"
 thumb: "integrations-20261223-130958.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"
+  - kind: "language"
+    name: "python"
+    label: "Python"

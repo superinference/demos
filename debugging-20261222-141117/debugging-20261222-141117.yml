@@ -14,3 +14,10 @@ duration: 86.1
 cast: "debugging-20261222-141117.cast"
 gif: "debugging-20261222-141117.gif"
 thumb: "debugging-20261222-141117.png"
+badges:
+  - kind: "capability"
+    name: "checkpoints"
+    label: "Checkpoints"
+  - kind: "language"
+    name: "python"
+    label: "Python"

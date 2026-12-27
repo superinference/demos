@@ -4,7 +4,7 @@ title: "Skill-Driven README Design"
 description: "Invokes the cognitive-doc-design skill to craft a polished README.md for a fictional CLI tool, demonstrating how AMI skills guide document structure for reduced cognitive load."
 date: "2026-11-13T16:28:08Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261113-162713-g4-23"
 provider: "anthropic-vertex"
 model: "claude-opus-4-8"
@@ -14,3 +14,9 @@ duration: 117.5
 cast: "integrations-20261113-162713-g4-23.cast"
 gif: "integrations-20261113-162713-g4-23.gif"
 thumb: "integrations-20261113-162713-g4-23.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"

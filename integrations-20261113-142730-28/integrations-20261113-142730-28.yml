@@ -4,7 +4,7 @@ title: "Nmap port scan via Kali"
 description: "Uses the Kali MCP server to run an nmap scan against a single TCP port on a target host and reports whether the port is open or closed."
 date: "2026-11-13T14:27:52Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261113-142730-28"
 provider: "anthropic-vertex"
 model: "claude-sonnet-4-5"
@@ -14,3 +14,11 @@ duration: 110.9
 cast: "integrations-20261113-142730-28.cast"
 gif: "integrations-20261113-142730-28.gif"
 thumb: "integrations-20261113-142730-28.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

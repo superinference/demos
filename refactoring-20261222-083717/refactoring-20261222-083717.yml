@@ -14,3 +14,10 @@ duration: 39.8
 cast: "refactoring-20261222-083717.cast"
 gif: "refactoring-20261222-083717.gif"
 thumb: "refactoring-20261222-083717.png"
+badges:
+  - kind: "capability"
+    name: "lsp"
+    label: "LSP"
+  - kind: "language"
+    name: "python"
+    label: "Python"

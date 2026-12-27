@@ -14,3 +14,7 @@ duration: 32.1
 cast: "algorithms-20261225-123520.cast"
 gif: "algorithms-20261225-123520.gif"
 thumb: "algorithms-20261225-123520.png"
+badges:
+  - kind: "language"
+    name: "python"
+    label: "Python"

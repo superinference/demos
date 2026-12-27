@@ -14,3 +14,10 @@ duration: 117.2
 cast: "refactoring-20261225-131604.cast"
 gif: "refactoring-20261225-131604.gif"
 thumb: "refactoring-20261225-131604.png"
+badges:
+  - kind: "capability"
+    name: "memory"
+    label: "Memory"
+  - kind: "language"
+    name: "python"
+    label: "Python"

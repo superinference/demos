@@ -14,3 +14,7 @@ duration: 27.8
 cast: "debugging-20261216-135439.cast"
 gif: "debugging-20261216-135439.gif"
 thumb: "debugging-20261216-135439.png"
+badges:
+  - kind: "language"
+    name: "python"
+    label: "Python"

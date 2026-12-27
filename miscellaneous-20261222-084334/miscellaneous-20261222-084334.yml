@@ -14,3 +14,7 @@ duration: 54.5
 cast: "miscellaneous-20261222-084334.cast"
 gif: "miscellaneous-20261222-084334.gif"
 thumb: "miscellaneous-20261222-084334.png"
+badges:
+  - kind: "capability"
+    name: "memory"
+    label: "Memory"

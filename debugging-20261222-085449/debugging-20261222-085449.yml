@@ -14,3 +14,10 @@ duration: 76.0
 cast: "debugging-20261222-085449.cast"
 gif: "debugging-20261222-085449.gif"
 thumb: "debugging-20261222-085449.png"
+badges:
+  - kind: "capability"
+    name: "advisor"
+    label: "Advisor"
+  - kind: "language"
+    name: "python"
+    label: "Python"

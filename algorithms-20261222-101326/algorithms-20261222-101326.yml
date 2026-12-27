@@ -14,3 +14,13 @@ duration: 105.8
 cast: "algorithms-20261222-101326.cast"
 gif: "algorithms-20261222-101326.gif"
 thumb: "algorithms-20261222-101326.png"
+badges:
+  - kind: "capability"
+    name: "notebook"
+    label: "Notebooks"
+  - kind: "capability"
+    name: "task-tracking"
+    label: "Task tracking"
+  - kind: "language"
+    name: "python"
+    label: "Python"

@@ -4,7 +4,7 @@ title: "Cognitive Runbook for Markdown Formatter"
 description: "Invokes the cognitive-doc-design skill to write a concise troubleshooting runbook for a markdown formatter in the current directory, then prints the finished runbook to the terminal."
 date: "2026-12-18T11:43:14Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261218-114305"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,9 @@ duration: 277.5
 cast: "integrations-20261218-114305.cast"
 gif: "integrations-20261218-114305.gif"
 thumb: "integrations-20261218-114305.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"

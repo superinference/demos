@@ -14,3 +14,10 @@ duration: 67.8
 cast: "miscellaneous-20261227-120817.cast"
 gif: "miscellaneous-20261227-120817.gif"
 thumb: "miscellaneous-20261227-120817.png"
+badges:
+  - kind: "capability"
+    name: "memory"
+    label: "Memory"
+  - kind: "language"
+    name: "python"
+    label: "Python"

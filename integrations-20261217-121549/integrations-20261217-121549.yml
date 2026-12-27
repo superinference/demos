@@ -4,7 +4,7 @@ title: "Kali Nmap Port 39249 Probe"
 description: "Uses the Kali MCP server to run an nmap scan against TCP port 39249 on 172.18.0.1, then prints a single-line summary of the port state and detected service."
 date: "2026-12-17T12:16:00Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261217-121549"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,11 @@ duration: 37.1
 cast: "integrations-20261217-121549.cast"
 gif: "integrations-20261217-121549.gif"
 thumb: "integrations-20261217-121549.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

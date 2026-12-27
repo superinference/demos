@@ -14,3 +14,13 @@ duration: 228.7
 cast: "automation-20261222-105750.cast"
 gif: "automation-20261222-105750.gif"
 thumb: "automation-20261222-105750.png"
+badges:
+  - kind: "capability"
+    name: "background-agents"
+    label: "Background agents"
+  - kind: "capability"
+    name: "task-tracking"
+    label: "Task tracking"
+  - kind: "language"
+    name: "python"
+    label: "Python"

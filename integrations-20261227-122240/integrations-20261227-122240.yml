@@ -4,7 +4,7 @@ title: "INI Linter Duplicate Key Fix"
 description: "Builds a tiny INI linter that flags duplicate keys, shows a planted bug misreporting a valid file, then fixes it and prints the corrected report."
 date: "2026-12-27T12:22:50Z"
 categories:
-  - Integrations
+  - Debugging
 scene: "integrations-20261227-122240"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,10 @@ duration: 40.8
 cast: "integrations-20261227-122240.cast"
 gif: "integrations-20261227-122240.gif"
 thumb: "integrations-20261227-122240.png"
+badges:
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"
+  - kind: "language"
+    name: "python"
+    label: "Python"

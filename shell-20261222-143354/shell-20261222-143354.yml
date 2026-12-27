@@ -14,3 +14,7 @@ duration: 54.2
 cast: "shell-20261222-143354.cast"
 gif: "shell-20261222-143354.gif"
 thumb: "shell-20261222-143354.png"
+badges:
+  - kind: "capability"
+    name: "git"
+    label: "Git"

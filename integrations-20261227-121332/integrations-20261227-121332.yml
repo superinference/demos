@@ -4,7 +4,7 @@ title: "Cognitive README for a Tiny HTTP API"
 description: "AMI invokes its cognitive-doc-design skill and writes a README.md for a tiny in-memory HTTP API, then prints the finished file to the terminal."
 date: "2026-12-27T12:13:42Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261227-121332"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,15 @@ duration: 36.8
 cast: "integrations-20261227-121332.cast"
 gif: "integrations-20261227-121332.gif"
 thumb: "integrations-20261227-121332.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"
+  - kind: "language"
+    name: "python"
+    label: "Python"
+  - kind: "language"
+    name: "shell"
+    label: "Shell"

@@ -4,7 +4,7 @@ title: "Design a CLI README"
 description: "This demo invokes the cognitive-doc-design skill to create a clear, well-structured README for a small command-line tool. It then prints the completed README directly to the terminal as a concise final result."
 date: "2026-11-13T08:40:50Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261113-084042"
 provider: "openai"
 model: "gpt-6-sol"
@@ -14,3 +14,9 @@ duration: 50.2
 cast: "integrations-20261113-084042.cast"
 gif: "integrations-20261113-084042.gif"
 thumb: "integrations-20261113-084042.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"

@@ -4,7 +4,7 @@ title: "CSV Sales Report Generator"
 description: "AMI writes a small Python script that parses a sample sales CSV, computes per-region totals and top products, and prints a formatted summary table."
 date: "2026-12-16T02:05:26Z"
 categories:
-  - Integrations
+  - Data
 scene: "integrations-20261216-020504"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,10 @@ duration: 26.0
 cast: "integrations-20261216-020504.cast"
 gif: "integrations-20261216-020504.gif"
 thumb: "integrations-20261216-020504.png"
+badges:
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"
+  - kind: "language"
+    name: "python"
+    label: "Python"

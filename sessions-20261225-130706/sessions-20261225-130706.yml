@@ -14,3 +14,7 @@ duration: 32.4
 cast: "sessions-20261225-130706.cast"
 gif: "sessions-20261225-130706.gif"
 thumb: "sessions-20261225-130706.png"
+badges:
+  - kind: "language"
+    name: "python"
+    label: "Python"

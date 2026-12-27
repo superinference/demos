@@ -4,7 +4,7 @@ title: "Kali Nmap Service Detection"
 description: "Runs nmap -sV against TCP port 34083 on 172.18.0.1 via the Kali MCP server and prints the detected service and version banner."
 date: "2026-12-25T13:05:20Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261225-130458"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,11 @@ duration: 37.0
 cast: "integrations-20261225-130458.cast"
 gif: "integrations-20261225-130458.gif"
 thumb: "integrations-20261225-130458.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

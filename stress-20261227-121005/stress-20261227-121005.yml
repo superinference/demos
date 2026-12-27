@@ -14,3 +14,10 @@ duration: 50.1
 cast: "stress-20261227-121005.cast"
 gif: "stress-20261227-121005.gif"
 thumb: "stress-20261227-121005.png"
+badges:
+  - kind: "capability"
+    name: "lsp"
+    label: "LSP"
+  - kind: "language"
+    name: "typescript"
+    label: "TypeScript"

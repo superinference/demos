@@ -4,7 +4,7 @@ title: "Cognitive Runbook for Task Scheduler"
 description: "AMI invokes its cognitive-doc-design skill to write a concise troubleshooting runbook for a task scheduler, then runs a tiny self-contained check script that prints the runbook's section outline and a sample triage decision to the terminal."
 date: "2026-12-21T13:42:52Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261221-134239"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,12 @@ duration: 33.7
 cast: "integrations-20261221-134239.cast"
 gif: "integrations-20261221-134239.gif"
 thumb: "integrations-20261221-134239.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"
+  - kind: "language"
+    name: "python"
+    label: "Python"

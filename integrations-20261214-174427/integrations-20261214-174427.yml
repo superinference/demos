@@ -4,7 +4,7 @@ title: "Kali MCP Port Probe"
 description: "The agent uses the Kali MCP server to run an nmap scan against TCP port 54377 on 172.18.0.1, then prints a one-line summary of the port state and detected service."
 date: "2026-12-14T17:44:37Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261214-174427"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,11 @@ duration: 34.0
 cast: "integrations-20261214-174427.cast"
 gif: "integrations-20261214-174427.gif"
 thumb: "integrations-20261214-174427.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

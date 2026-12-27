@@ -4,7 +4,7 @@ title: "Kali Nmap Service Banner Report"
 description: "AMI uses the Kali MCP server to run an nmap -sV scan against TCP port 45023 on 172.18.0.1, then writes the detected service and version into a small report file and prints it to the terminal."
 date: "2026-12-24T16:23:50Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261224-162332"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,11 @@ duration: 81.1
 cast: "integrations-20261224-162332.cast"
 gif: "integrations-20261224-162332.gif"
 thumb: "integrations-20261224-162332.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

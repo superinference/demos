@@ -4,7 +4,7 @@ title: "Cognitive Guide for CSV Metrics Tool"
 description: "AMI invokes its cognitive-doc-design skill to write a concise onboarding guide for a small CSV metrics summarizer, then runs the tool to print a sample summary table."
 date: "2026-12-14T23:21:14Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261214-232059"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,12 @@ duration: 31.7
 cast: "integrations-20261214-232059.cast"
 gif: "integrations-20261214-232059.gif"
 thumb: "integrations-20261214-232059.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"
+  - kind: "language"
+    name: "python"
+    label: "Python"

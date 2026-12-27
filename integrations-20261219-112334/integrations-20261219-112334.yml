@@ -4,7 +4,7 @@ title: "Kali Nmap Port 59255 Probe"
 description: "Uses the Kali MCP server to run an nmap TCP scan of port 59255 on 172.18.0.1 and prints a clear open/closed verdict."
 date: "2026-12-19T11:23:43Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261219-112334"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,11 @@ duration: 32.7
 cast: "integrations-20261219-112334.cast"
 gif: "integrations-20261219-112334.gif"
 thumb: "integrations-20261219-112334.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

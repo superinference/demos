@@ -14,3 +14,10 @@ duration: 165.0
 cast: "refactoring-20261113-174231-g5-5.cast"
 gif: "refactoring-20261113-174231-g5-5.gif"
 thumb: "refactoring-20261113-174231-g5-5.png"
+badges:
+  - kind: "capability"
+    name: "subagents"
+    label: "Subagents"
+  - kind: "language"
+    name: "python"
+    label: "Python"

@@ -14,3 +14,10 @@ duration: 51.5
 cast: "multi-agent-20261221-210606.cast"
 gif: "multi-agent-20261221-210606.gif"
 thumb: "multi-agent-20261221-210606.png"
+badges:
+  - kind: "capability"
+    name: "workflow"
+    label: "Workflow"
+  - kind: "language"
+    name: "python"
+    label: "Python"

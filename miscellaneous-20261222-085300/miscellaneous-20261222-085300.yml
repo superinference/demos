@@ -14,3 +14,10 @@ duration: 53.1
 cast: "miscellaneous-20261222-085300.cast"
 gif: "miscellaneous-20261222-085300.gif"
 thumb: "miscellaneous-20261222-085300.png"
+badges:
+  - kind: "skill"
+    name: "coding-discipline"
+    label: "coding-discipline"
+  - kind: "language"
+    name: "python"
+    label: "Python"

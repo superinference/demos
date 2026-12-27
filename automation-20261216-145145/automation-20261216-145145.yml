@@ -14,3 +14,7 @@ duration: 26.2
 cast: "automation-20261216-145145.cast"
 gif: "automation-20261216-145145.gif"
 thumb: "automation-20261216-145145.png"
+badges:
+  - kind: "language"
+    name: "python"
+    label: "Python"

@@ -14,3 +14,7 @@ duration: 482.6
 cast: "miscellaneous-20261222-122735.cast"
 gif: "miscellaneous-20261222-122735.gif"
 thumb: "miscellaneous-20261222-122735.png"
+badges:
+  - kind: "language"
+    name: "typescript"
+    label: "TypeScript"

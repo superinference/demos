@@ -14,3 +14,7 @@ duration: 222.7
 cast: "refactoring-20261113-114841-6.cast"
 gif: "refactoring-20261113-114841-6.gif"
 thumb: "refactoring-20261113-114841-6.png"
+badges:
+  - kind: "language"
+    name: "python"
+    label: "Python"

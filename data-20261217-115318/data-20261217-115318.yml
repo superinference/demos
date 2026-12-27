@@ -14,3 +14,13 @@ duration: 197.8
 cast: "data-20261217-115318.cast"
 gif: "data-20261217-115318.gif"
 thumb: "data-20261217-115318.png"
+badges:
+  - kind: "capability"
+    name: "subagents"
+    label: "Subagents"
+  - kind: "capability"
+    name: "task-tracking"
+    label: "Task tracking"
+  - kind: "language"
+    name: "python"
+    label: "Python"

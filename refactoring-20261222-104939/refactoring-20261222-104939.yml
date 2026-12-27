@@ -14,3 +14,10 @@ duration: 49.7
 cast: "refactoring-20261222-104939.cast"
 gif: "refactoring-20261222-104939.gif"
 thumb: "refactoring-20261222-104939.png"
+badges:
+  - kind: "capability"
+    name: "git"
+    label: "Git"
+  - kind: "capability"
+    name: "worktree"
+    label: "Worktrees"

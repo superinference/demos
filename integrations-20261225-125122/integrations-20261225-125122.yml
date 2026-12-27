@@ -4,7 +4,7 @@ title: "Cognitive CONTRIBUTING for Parquet Exporter"
 description: "AMI invokes its cognitive-doc-design skill and writes a CONTRIBUTING guide for a Parquet data-export tool, then prints the finished guide to the terminal."
 date: "2026-12-25T12:51:32Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261225-125122"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,12 @@ duration: 32.2
 cast: "integrations-20261225-125122.cast"
 gif: "integrations-20261225-125122.gif"
 thumb: "integrations-20261225-125122.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"
+  - kind: "language"
+    name: "python"
+    label: "Python"

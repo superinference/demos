@@ -4,7 +4,7 @@ title: "Kali Nmap Port 48227 Probe"
 description: "Uses the Kali MCP server to run an nmap scan of TCP port 48227 on 172.18.0.1 and prints a one-line summary of the port state and detected service."
 date: "2026-12-25T13:04:08Z"
 categories:
-  - Integrations
+  - MCP
 scene: "integrations-20261225-130356"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,11 @@ duration: 33.4
 cast: "integrations-20261225-130356.cast"
 gif: "integrations-20261225-130356.gif"
 thumb: "integrations-20261225-130356.png"
+badges:
+  - kind: "mcp"
+    name: "kali"
+    label: "Kali"
+    url: "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+  - kind: "skill"
+    name: "pentest"
+    label: "Pentest"

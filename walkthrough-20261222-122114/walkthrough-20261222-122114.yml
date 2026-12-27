@@ -14,3 +14,7 @@ duration: 220.1
 cast: "walkthrough-20261222-122114.cast"
 gif: "walkthrough-20261222-122114.gif"
 thumb: "walkthrough-20261222-122114.png"
+badges:
+  - kind: "language"
+    name: "python"
+    label: "Python"

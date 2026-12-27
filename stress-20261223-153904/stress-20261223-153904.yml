@@ -14,3 +14,10 @@ duration: 85.2
 cast: "stress-20261223-153904.cast"
 gif: "stress-20261223-153904.gif"
 thumb: "stress-20261223-153904.png"
+badges:
+  - kind: "capability"
+    name: "lsp"
+    label: "LSP"
+  - kind: "language"
+    name: "python"
+    label: "Python"

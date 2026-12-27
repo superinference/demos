@@ -14,3 +14,10 @@ duration: 41.5
 cast: "refactoring-20261222-100108.cast"
 gif: "refactoring-20261222-100108.gif"
 thumb: "refactoring-20261222-100108.png"
+badges:
+  - kind: "capability"
+    name: "lsp"
+    label: "LSP"
+  - kind: "language"
+    name: "typescript"
+    label: "TypeScript"

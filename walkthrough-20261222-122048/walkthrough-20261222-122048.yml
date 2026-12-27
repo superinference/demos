@@ -14,3 +14,10 @@ duration: 146.0
 cast: "walkthrough-20261222-122048.cast"
 gif: "walkthrough-20261222-122048.gif"
 thumb: "walkthrough-20261222-122048.png"
+badges:
+  - kind: "capability"
+    name: "compaction"
+    label: "Context compaction"
+  - kind: "language"
+    name: "python"
+    label: "Python"

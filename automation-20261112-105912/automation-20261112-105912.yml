@@ -14,3 +14,7 @@ duration: 45.7
 cast: "automation-20261112-105912.cast"
 gif: "automation-20261112-105912.gif"
 thumb: "automation-20261112-105912.png"
+badges:
+  - kind: "capability"
+    name: "git"
+    label: "Git"

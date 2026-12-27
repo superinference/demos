@@ -14,3 +14,10 @@ duration: 37.6
 cast: "automation-20261222-104857.cast"
 gif: "automation-20261222-104857.gif"
 thumb: "automation-20261222-104857.png"
+badges:
+  - kind: "capability"
+    name: "git"
+    label: "Git"
+  - kind: "language"
+    name: "python"
+    label: "Python"

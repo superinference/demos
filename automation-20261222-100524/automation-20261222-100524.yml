@@ -14,3 +14,7 @@ duration: 47.4
 cast: "automation-20261222-100524.cast"
 gif: "automation-20261222-100524.gif"
 thumb: "automation-20261222-100524.png"
+badges:
+  - kind: "capability"
+    name: "scheduling"
+    label: "Scheduled jobs"

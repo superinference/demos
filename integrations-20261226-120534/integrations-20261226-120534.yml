@@ -4,7 +4,7 @@ title: "Cognitive CONTRIBUTING for YAML Linter"
 description: "The agent invokes the cognitive-doc-design skill and writes a short CONTRIBUTING.md for a YAML config linter, then prints the finished guide to the terminal."
 date: "2026-12-26T12:05:43Z"
 categories:
-  - Integrations
+  - Skills
 scene: "integrations-20261226-120534"
 provider: "deepseek"
 model: "deepseek-chat"
@@ -14,3 +14,9 @@ duration: 24.8
 cast: "integrations-20261226-120534.cast"
 gif: "integrations-20261226-120534.gif"
 thumb: "integrations-20261226-120534.png"
+badges:
+  - kind: "skill"
+    name: "cognitive-doc-design"
+    label: "Cognitive Doc Design"
+    url: "https://github.com/ccamacho/gentle-ai"
+    source: "Gentle-AI"

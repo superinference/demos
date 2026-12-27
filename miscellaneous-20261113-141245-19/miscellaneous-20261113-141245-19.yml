@@ -14,3 +14,10 @@ duration: 249.9
 cast: "miscellaneous-20261113-141245-19.cast"
 gif: "miscellaneous-20261113-141245-19.gif"
 thumb: "miscellaneous-20261113-141245-19.png"
+badges:
+  - kind: "language"
+    name: "python"
+    label: "Python"
+  - kind: "language"
+    name: "shell"
+    label: "Shell"

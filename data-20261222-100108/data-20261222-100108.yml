@@ -14,3 +14,10 @@ duration: 44.1
 cast: "data-20261222-100108.cast"
 gif: "data-20261222-100108.gif"
 thumb: "data-20261222-100108.png"
+badges:
+  - kind: "capability"
+    name: "notebook"
+    label: "Notebooks"
+  - kind: "language"
+    name: "python"
+    label: "Python"

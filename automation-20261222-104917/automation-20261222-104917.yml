@@ -14,3 +14,10 @@ duration: 32.8
 cast: "automation-20261222-104917.cast"
 gif: "automation-20261222-104917.gif"
 thumb: "automation-20261222-104917.png"
+badges:
+  - kind: "capability"
+    name: "background-agents"
+    label: "Background agents"
+  - kind: "language"
+    name: "python"
+    label: "Python"

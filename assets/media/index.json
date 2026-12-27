@@ -1,0 +1,56 @@
+{
+  "license": "CC0-1.0",
+  "generator": "recorder/scripts/demo-media.sh",
+  "files": [
+    {
+      "name": "chart.png",
+      "mediaType": "image/png",
+      "bytes": 11442,
+      "sha256": "21ad758186163b63fa00238dc1d1395c03c9842b32e9e76b8217e85537b8e30f",
+      "shows": "A bar chart, 'Requests per day': Mon 42, Tue 67, Wed 55, Thu 89, Fri 73.",
+      "width": 360,
+      "height": 220
+    },
+    {
+      "name": "landscape.jpg",
+      "mediaType": "image/jpeg",
+      "bytes": 14355,
+      "sha256": "93ef34102cd2aa05c75fc16fef9d739bbcf41a914e4d1bb903441f3d707f22a0",
+      "shows": "A drawn landscape: blue sky, a yellow sun at the top right, grey and green mountains, a lake and a grassy shore.",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "name": "bounce.gif",
+      "mediaType": "image/gif",
+      "bytes": 3218,
+      "sha256": "adb553f0f7af7118ce9aaeb955bd306a852473311f05890c948b59605fa5c78d",
+      "shows": "An animated red ball bouncing from left to right over a grey floor.",
+      "width": 160,
+      "height": 120,
+      "frames": 16
+    },
+    {
+      "name": "clip.webm",
+      "mediaType": "video/webm",
+      "bytes": 16007,
+      "sha256": "1e9f745bc560daba741593018450c690cb09e258721205bef6e7a3dfd6d23e75",
+      "shows": "A 3-second clip: a yellow square crossing a dark blue frame, with a frame counter at the bottom left.",
+      "width": 320,
+      "height": 180,
+      "frames": 30,
+      "seconds": 3
+    },
+    {
+      "name": "clip.mp4",
+      "mediaType": "video/mp4",
+      "bytes": 14161,
+      "sha256": "ccea05af1ba22eae38c2147eb7e542b27fd73d320a24bedcd02ec5ea0050cc03",
+      "shows": "The same 3-second clip as clip.webm, encoded as H.264.",
+      "width": 320,
+      "height": 180,
+      "frames": 30,
+      "seconds": 3
+    }
+  ]
+}

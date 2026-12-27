@@ -31,6 +31,34 @@
       "frames": 16
     },
     {
+      "name": "landscape.webp",
+      "mediaType": "image/webp",
+      "bytes": 4454,
+      "sha256": "841b7f54816c46ff872ead28715d03b0ae252f0b842e4f8b0de4ada54e821d84",
+      "shows": "The drawn landscape of landscape.jpg, as a WebP.",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "name": "bounce.webp",
+      "mediaType": "image/webp",
+      "bytes": 5646,
+      "sha256": "9be16f55c4efbf41fef4e6b7c35e670f27ccc3ab8b08e09b07e9aa21d4be16d9",
+      "shows": "The bouncing red ball of bounce.gif, as an animated WebP.",
+      "width": 160,
+      "height": 120,
+      "frames": 16
+    },
+    {
+      "name": "chart.bmp",
+      "mediaType": "image/bmp",
+      "bytes": 237654,
+      "sha256": "c9840e51652c2f2eb8fc69ec85b10cdd46bbba692f59e0ae9835f8b80ffc0813",
+      "shows": "The bar chart of chart.png, as a BMP: Mon 42, Tue 67, Wed 55, Thu 89, Fri 73.",
+      "width": 360,
+      "height": 220
+    },
+    {
       "name": "clip.webm",
       "mediaType": "video/webm",
       "bytes": 16007,

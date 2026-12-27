@@ -1,7 +1,238 @@
 {
-  "generated": "2026-12-26T12:14:45Z",
+  "generated": "2026-12-27T12:28:22Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "sessions-20261227-122351",
+      "title": "Resume Todo CLI: Add Due Dates",
+      "description": "Resumes an existing JSON-backed todo list manager, inspects the code, adds a small due-date feature, and runs the CLI to verify it. Ends with a two-line summary of the project and this session's change.",
+      "date": "2026-12-27T12:24:01Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261227-122351",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.1,
+      "cast": "sessions-20261227-122351/sessions-20261227-122351.cast",
+      "gif": "sessions-20261227-122351/sessions-20261227-122351.gif",
+      "thumb": "sessions-20261227-122351/sessions-20261227-122351.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261227-122351/sessions-20261227-122351.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261227-122351/sessions-20261227-122351.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261227-122351/sessions-20261227-122351.png"
+    },
+    {
+      "id": "integrations-20261227-122240",
+      "title": "INI Linter Duplicate Key Fix",
+      "description": "Builds a tiny INI linter that flags duplicate keys, shows a planted bug misreporting a valid file, then fixes it and prints the corrected report.",
+      "date": "2026-12-27T12:22:50Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261227-122240",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 40.8,
+      "cast": "integrations-20261227-122240/integrations-20261227-122240.cast",
+      "gif": "integrations-20261227-122240/integrations-20261227-122240.gif",
+      "thumb": "integrations-20261227-122240/integrations-20261227-122240.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261227-122240/integrations-20261227-122240.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261227-122240/integrations-20261227-122240.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261227-122240/integrations-20261227-122240.png"
+    },
+    {
+      "id": "integrations-20261227-121332",
+      "title": "Cognitive README for a Tiny HTTP API",
+      "description": "AMI invokes its cognitive-doc-design skill and writes a README.md for a tiny in-memory HTTP API, then prints the finished file to the terminal.",
+      "date": "2026-12-27T12:13:42Z",
+      "categories": [
+        "Integrations"
+      ],
+      "scene": "integrations-20261227-121332",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 36.8,
+      "cast": "integrations-20261227-121332/integrations-20261227-121332.cast",
+      "gif": "integrations-20261227-121332/integrations-20261227-121332.gif",
+      "thumb": "integrations-20261227-121332/integrations-20261227-121332.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261227-121332/integrations-20261227-121332.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261227-121332/integrations-20261227-121332.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/integrations-20261227-121332/integrations-20261227-121332.png"
+    },
+    {
+      "id": "multi-agent-20261227-121133",
+      "title": "Team Builds CSV Column Sorter",
+      "description": "Two background teammates each build one half of a tiny CSV tool: one writes a CSV row parser, the other a column sorter. The lead integrates both, runs one combined test on a small sample, prints the sorted table, and tears the team down.",
+      "date": "2026-12-27T12:11:43Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261227-121133",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 58.8,
+      "cast": "multi-agent-20261227-121133/multi-agent-20261227-121133.cast",
+      "gif": "multi-agent-20261227-121133/multi-agent-20261227-121133.gif",
+      "thumb": "multi-agent-20261227-121133/multi-agent-20261227-121133.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261227-121133/multi-agent-20261227-121133.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261227-121133/multi-agent-20261227-121133.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261227-121133/multi-agent-20261227-121133.png"
+    },
+    {
+      "id": "stress-20261227-121005",
+      "title": "LSP Rename in a Transit Fare Engine",
+      "description": "Builds a small multi-module TypeScript transit fare engine, then uses the language server to rename a widely used fare symbol across every module and confirms with tsc that nothing broke.",
+      "date": "2026-12-27T12:10:15Z",
+      "categories": [
+        "Stress"
+      ],
+      "scene": "stress-20261227-121005",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 50.1,
+      "cast": "stress-20261227-121005/stress-20261227-121005.cast",
+      "gif": "stress-20261227-121005/stress-20261227-121005.gif",
+      "thumb": "stress-20261227-121005/stress-20261227-121005.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261227-121005/stress-20261227-121005.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261227-121005/stress-20261227-121005.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261227-121005/stress-20261227-121005.png"
+    },
+    {
+      "id": "miscellaneous-20261227-120817",
+      "title": "Tiny Forth Interpreter With Bug",
+      "description": "Build a small stack-based Forth interpreter in Python with a planted bug in its word definitions, show the wrong output next to the expected one, then fix it and print a final run of a short program.",
+      "date": "2026-12-27T12:08:27Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261227-120817",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 67.8,
+      "cast": "miscellaneous-20261227-120817/miscellaneous-20261227-120817.cast",
+      "gif": "miscellaneous-20261227-120817/miscellaneous-20261227-120817.gif",
+      "thumb": "miscellaneous-20261227-120817/miscellaneous-20261227-120817.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261227-120817/miscellaneous-20261227-120817.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261227-120817/miscellaneous-20261227-120817.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261227-120817/miscellaneous-20261227-120817.png"
+    },
+    {
+      "id": "automation-20261227-120702",
+      "title": "ISBN-13 Check Digit CLI",
+      "description": "Build a small ISBN-13 validator and check-digit calculator CLI in a fresh directory, then run it on a few sample ISBNs to print each one's validity and computed check digit.",
+      "date": "2026-12-27T12:07:13Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261227-120702",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 41.1,
+      "cast": "automation-20261227-120702/automation-20261227-120702.cast",
+      "gif": "automation-20261227-120702/automation-20261227-120702.gif",
+      "thumb": "automation-20261227-120702/automation-20261227-120702.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261227-120702/automation-20261227-120702.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261227-120702/automation-20261227-120702.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261227-120702/automation-20261227-120702.png"
+    },
+    {
+      "id": "data-20261227-120542",
+      "title": "Radio Telescope Observation Log",
+      "description": "Invent a small JSON log of radio telescope observations, then compute per-source detection statistics and a ranked summary table. The script plants an off-by-one bug in the signal-to-noise threshold that misclassifies one detection, printing expected vs actual before the fix.",
+      "date": "2026-12-27T12:05:53Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261227-120542",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 44.5,
+      "cast": "data-20261227-120542/data-20261227-120542.cast",
+      "gif": "data-20261227-120542/data-20261227-120542.gif",
+      "thumb": "data-20261227-120542/data-20261227-120542.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261227-120542/data-20261227-120542.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261227-120542/data-20261227-120542.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261227-120542/data-20261227-120542.png"
+    },
+    {
+      "id": "algorithms-20261227-120430",
+      "title": "LRU Cache From Scratch",
+      "description": "Implements a fixed-capacity LRU cache with O(1) get/put using a hash map plus doubly linked list, then replays a short access trace and prints the eviction order and final cache contents.",
+      "date": "2026-12-27T12:04:46Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261227-120430",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.2,
+      "cast": "algorithms-20261227-120430/algorithms-20261227-120430.cast",
+      "gif": "algorithms-20261227-120430/algorithms-20261227-120430.gif",
+      "thumb": "algorithms-20261227-120430/algorithms-20261227-120430.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261227-120430/algorithms-20261227-120430.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261227-120430/algorithms-20261227-120430.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261227-120430/algorithms-20261227-120430.png"
+    },
+    {
+      "id": "testing-20261227-120328",
+      "title": "Balanced Parentheses Checker With Tests",
+      "description": "AMI writes a small bracket-matching validator for (), [], and {} plus a pytest suite covering nesting, mismatches, and stray closers, then runs the tests to show them pass.",
+      "date": "2026-12-27T12:03:39Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261227-120328",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 26.4,
+      "cast": "testing-20261227-120328/testing-20261227-120328.cast",
+      "gif": "testing-20261227-120328/testing-20261227-120328.gif",
+      "thumb": "testing-20261227-120328/testing-20261227-120328.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261227-120328/testing-20261227-120328.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261227-120328/testing-20261227-120328.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261227-120328/testing-20261227-120328.png"
+    },
+    {
+      "id": "refactoring-20261227-120019",
+      "title": "Refactor Slow Elevator Dispatch Simulator",
+      "description": "Writes a messy, deeply nested elevator dispatch simulator, then refactors it into clean helpers and proves the per-floor stop sequence is byte-identical before and after.",
+      "date": "2026-12-27T12:00:32Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261227-120019",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 119.4,
+      "cast": "refactoring-20261227-120019/refactoring-20261227-120019.cast",
+      "gif": "refactoring-20261227-120019/refactoring-20261227-120019.gif",
+      "thumb": "refactoring-20261227-120019/refactoring-20261227-120019.png",
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261227-120019/refactoring-20261227-120019.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261227-120019/refactoring-20261227-120019.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261227-120019/refactoring-20261227-120019.png"
+    },
     {
       "id": "sessions-20261226-121012",
       "title": "Inventory Tracker Low-Stock Alert",

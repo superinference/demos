@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T18:42:09Z",
+  "generated": "2026-12-27T20:11:07Z",
   "repo": "superinference/demos",
   "demos": [
     {
@@ -7084,6 +7084,11 @@
       "gif": "automation-20261113-141246-17/automation-20261113-141246-17.gif",
       "thumb": "automation-20261113-141246-17/automation-20261113-141246-17.png",
       "badges": [
+        {
+          "kind": "capability",
+          "name": "git",
+          "label": "Git"
+        },
         {
           "kind": "language",
           "name": "python",

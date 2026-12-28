@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T07:02:52Z",
+  "generated": "2026-12-28T09:14:20Z",
   "repo": "superinference/demos",
   "demos": [
     {
@@ -3298,6 +3298,7 @@
       "rows": 30,
       "duration": 150.0,
       "cast": "walkthrough-20261222-122715/walkthrough-20261222-122715.cast",
+      "script": "walkthrough-20261222-122715/walkthrough-20261222-122715.txt",
       "gif": "walkthrough-20261222-122715/walkthrough-20261222-122715.gif",
       "thumb": "walkthrough-20261222-122715/walkthrough-20261222-122715.png",
       "badges": [
@@ -3309,7 +3310,8 @@
       ],
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122715/walkthrough-20261222-122715.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122715/walkthrough-20261222-122715.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122715/walkthrough-20261222-122715.png"
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122715/walkthrough-20261222-122715.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122715/walkthrough-20261222-122715.txt"
     },
     {
       "id": "multi-agent-20261222-122437",
@@ -3392,6 +3394,7 @@
       "rows": 30,
       "duration": 220.1,
       "cast": "walkthrough-20261222-122114/walkthrough-20261222-122114.cast",
+      "script": "walkthrough-20261222-122114/walkthrough-20261222-122114.txt",
       "gif": "walkthrough-20261222-122114/walkthrough-20261222-122114.gif",
       "thumb": "walkthrough-20261222-122114/walkthrough-20261222-122114.png",
       "badges": [
@@ -3403,7 +3406,8 @@
       ],
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122114/walkthrough-20261222-122114.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122114/walkthrough-20261222-122114.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122114/walkthrough-20261222-122114.png"
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122114/walkthrough-20261222-122114.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122114/walkthrough-20261222-122114.txt"
     },
     {
       "id": "walkthrough-20261222-122048",
@@ -3420,6 +3424,7 @@
       "rows": 30,
       "duration": 146.0,
       "cast": "walkthrough-20261222-122048/walkthrough-20261222-122048.cast",
+      "script": "walkthrough-20261222-122048/walkthrough-20261222-122048.txt",
       "gif": "walkthrough-20261222-122048/walkthrough-20261222-122048.gif",
       "thumb": "walkthrough-20261222-122048/walkthrough-20261222-122048.png",
       "badges": [
@@ -3436,7 +3441,8 @@
       ],
       "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122048/walkthrough-20261222-122048.cast",
       "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122048/walkthrough-20261222-122048.gif",
-      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122048/walkthrough-20261222-122048.png"
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122048/walkthrough-20261222-122048.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/walkthrough-20261222-122048/walkthrough-20261222-122048.txt"
     },
     {
       "id": "miscellaneous-20261222-110207",

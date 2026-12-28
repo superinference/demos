@@ -1,0 +1,5 @@
+/config
+/permissions
+/statusline
+Create a tiny Python script stats.py in the current directory that reads numbers from a small file data.txt and prints the minimum, maximum and mean, then run it and show the output.
+Extend stats.py with a median function and a --median flag, run it on data.txt again, and print the new output next to the previous results.

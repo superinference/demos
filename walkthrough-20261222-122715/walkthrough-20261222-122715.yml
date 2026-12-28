@@ -12,6 +12,7 @@ cols: 100
 rows: 30
 duration: 150.0
 cast: "walkthrough-20261222-122715.cast"
+script: "walkthrough-20261222-122715.txt"
 gif: "walkthrough-20261222-122715.gif"
 thumb: "walkthrough-20261222-122715.png"
 badges:

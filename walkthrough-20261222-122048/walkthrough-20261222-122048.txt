@@ -1,0 +1,7 @@
+Create wordcount.py in the current directory: it contains a short built-in sample sentence and prints the top 5 words by frequency. Run it with python3 and show the output.
+Update wordcount.py so counting ignores case and skips the stop words the, a, and and, then run it again and show the new top 5.
+Add a --top N option to wordcount.py, run python3 wordcount.py --top 3 on the same sample, and show the output.
+/context
+/compact
+/context
+From what we discussed so far, explain what wordcount.py currently does and how its behavior changed across the edits, without opening the file.

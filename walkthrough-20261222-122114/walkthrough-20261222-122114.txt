@@ -1,0 +1,9 @@
+Write a tiny hello.py in the current directory that prints 'Hello from AMI!' and run it so the output is visible.
+/status
+/context
+/cost
+/usage
+/model
+/effort
+/thinking
+Summarise in one line what this session has done.

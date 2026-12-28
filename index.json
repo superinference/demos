@@ -1,7 +1,52 @@
 {
-  "generated": "2026-12-28T09:14:20Z",
+  "generated": "2026-12-28T13:26:32Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "multi-agent-20261228-130056",
+      "title": "Parallel Team Charts With Pillow",
+      "description": "Two named background teammate agents each write and run a tiny Pillow script to render a different 640x360 PNG chart in parallel, then the coordinator collects chart A before chart B, lists the output, and tears the team down.",
+      "date": "2026-12-28T13:01:04Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261228-130056",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 71.7,
+      "cast": "multi-agent-20261228-130056/multi-agent-20261228-130056.cast",
+      "script": "multi-agent-20261228-130056/multi-agent-20261228-130056.txt",
+      "gif": "multi-agent-20261228-130056/multi-agent-20261228-130056.gif",
+      "thumb": "multi-agent-20261228-130056/multi-agent-20261228-130056.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "agent-team",
+          "label": "Agent team"
+        },
+        {
+          "kind": "capability",
+          "name": "background-agents",
+          "label": "Background agents"
+        },
+        {
+          "kind": "capability",
+          "name": "subagents",
+          "label": "Subagents"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261228-130056/multi-agent-20261228-130056.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261228-130056/multi-agent-20261228-130056.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261228-130056/multi-agent-20261228-130056.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261228-130056/multi-agent-20261228-130056.txt"
+    },
     {
       "id": "multimedia-20261228-070152",
       "title": "Describe downloaded chart and landscape images",

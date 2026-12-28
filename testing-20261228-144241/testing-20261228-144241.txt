@@ -1,0 +1,1 @@
+Write a small Python module `cardexpiry.py` that validates credit-card expiry dates (MM/YY, accepting the current month as valid and rejecting past months, month 00, and month 13+), plus a pytest suite covering those edge cases. Run `python3 -m pytest -q` and finish by printing a short summary of the test results.

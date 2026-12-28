@@ -1,0 +1,1 @@
+Use your cognitive-doc-design skill to write a CONTRIBUTING.md in the current directory for a small syslog-parsing utility, then print the finished guide to the terminal.

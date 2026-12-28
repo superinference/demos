@@ -1,7 +1,335 @@
 {
-  "generated": "2026-12-28T14:02:08Z",
+  "generated": "2026-12-28T15:10:54Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "skills-20261228-150015",
+      "title": "Cognitive CONTRIBUTING for Syslog Parser",
+      "description": "AMI invokes its cognitive-doc-design skill to write a CONTRIBUTING guide for a syslog-parsing utility, then prints the finished guide to the terminal.",
+      "date": "2026-12-28T15:00:26Z",
+      "categories": [
+        "Skills"
+      ],
+      "scene": "skills-20261228-150015",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 32.4,
+      "cast": "skills-20261228-150015/skills-20261228-150015.cast",
+      "script": "skills-20261228-150015/skills-20261228-150015.txt",
+      "gif": "skills-20261228-150015/skills-20261228-150015.gif",
+      "thumb": "skills-20261228-150015/skills-20261228-150015.png",
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "cognitive-doc-design",
+          "label": "Cognitive Doc Design",
+          "url": "https://github.com/ccamacho/gentle-ai",
+          "source": "Gentle-AI"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261228-150015/skills-20261228-150015.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261228-150015/skills-20261228-150015.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261228-150015/skills-20261228-150015.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261228-150015/skills-20261228-150015.txt"
+    },
+    {
+      "id": "mcp-20261228-145724",
+      "title": "Nmap Service Detection via Kali MCP",
+      "description": "Uses the Kali MCP server to run nmap -sV against TCP port 60635 on 172.18.0.1 and prints a short report naming the service and version it detects.",
+      "date": "2026-12-28T14:57:35Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "mcp-20261228-145724",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 41.4,
+      "cast": "mcp-20261228-145724/mcp-20261228-145724.cast",
+      "script": "mcp-20261228-145724/mcp-20261228-145724.txt",
+      "gif": "mcp-20261228-145724/mcp-20261228-145724.gif",
+      "thumb": "mcp-20261228-145724/mcp-20261228-145724.png",
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "kali",
+          "label": "Kali",
+          "url": "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+        },
+        {
+          "kind": "skill",
+          "name": "pentest",
+          "label": "Pentest"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261228-145724/mcp-20261228-145724.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261228-145724/mcp-20261228-145724.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261228-145724/mcp-20261228-145724.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261228-145724/mcp-20261228-145724.txt"
+    },
+    {
+      "id": "stress-20261228-145049",
+      "title": "LSP Rename in a Library Loan System",
+      "description": "Builds a small multi-module TypeScript library-loan system with shared types, then uses the language server to rename a widely used symbol across every module and confirms with tsc that the build still passes.",
+      "date": "2026-12-28T14:51:00Z",
+      "categories": [
+        "Stress"
+      ],
+      "scene": "stress-20261228-145049",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 61.9,
+      "cast": "stress-20261228-145049/stress-20261228-145049.cast",
+      "script": "stress-20261228-145049/stress-20261228-145049.txt",
+      "gif": "stress-20261228-145049/stress-20261228-145049.gif",
+      "thumb": "stress-20261228-145049/stress-20261228-145049.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "lsp",
+          "label": "LSP"
+        },
+        {
+          "kind": "language",
+          "name": "javascript",
+          "label": "JavaScript"
+        },
+        {
+          "kind": "language",
+          "name": "typescript",
+          "label": "TypeScript"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261228-145049/stress-20261228-145049.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261228-145049/stress-20261228-145049.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261228-145049/stress-20261228-145049.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/stress-20261228-145049/stress-20261228-145049.txt"
+    },
+    {
+      "id": "miscellaneous-20261228-144831",
+      "title": "Tiny Lambda Calculus Evaluator",
+      "description": "Builds a small untyped lambda-calculus evaluator with Church numerals and a planted capture bug, shows expected vs actual output on a triggering term, then fixes it and prints the evaluated results.",
+      "date": "2026-12-28T14:48:42Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261228-144831",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 83.0,
+      "cast": "miscellaneous-20261228-144831/miscellaneous-20261228-144831.cast",
+      "script": "miscellaneous-20261228-144831/miscellaneous-20261228-144831.txt",
+      "gif": "miscellaneous-20261228-144831/miscellaneous-20261228-144831.gif",
+      "thumb": "miscellaneous-20261228-144831/miscellaneous-20261228-144831.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "memory",
+          "label": "Memory"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261228-144831/miscellaneous-20261228-144831.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261228-144831/miscellaneous-20261228-144831.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261228-144831/miscellaneous-20261228-144831.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261228-144831/miscellaneous-20261228-144831.txt"
+    },
+    {
+      "id": "automation-20261228-144724",
+      "title": "EAN-13 Barcode Check Digit CLI",
+      "description": "Builds a small Python CLI that validates and completes EAN-13 barcodes, then runs it on a few sample codes to print check digits and pass/fail results.",
+      "date": "2026-12-28T14:47:35Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261228-144724",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.6,
+      "cast": "automation-20261228-144724/automation-20261228-144724.cast",
+      "script": "automation-20261228-144724/automation-20261228-144724.txt",
+      "gif": "automation-20261228-144724/automation-20261228-144724.gif",
+      "thumb": "automation-20261228-144724/automation-20261228-144724.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261228-144724/automation-20261228-144724.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261228-144724/automation-20261228-144724.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261228-144724/automation-20261228-144724.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261228-144724/automation-20261228-144724.txt"
+    },
+    {
+      "id": "data-20261228-144423",
+      "title": "Wildfire Containment Response Report",
+      "description": "Creates a small inline JSON dataset of wildfire incidents and prints a ranked containment report with acreage totals and average response times.",
+      "date": "2026-12-28T14:44:32Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261228-144423",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 27.0,
+      "cast": "data-20261228-144423/data-20261228-144423.cast",
+      "script": "data-20261228-144423/data-20261228-144423.txt",
+      "gif": "data-20261228-144423/data-20261228-144423.gif",
+      "thumb": "data-20261228-144423/data-20261228-144423.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261228-144423/data-20261228-144423.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261228-144423/data-20261228-144423.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261228-144423/data-20261228-144423.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261228-144423/data-20261228-144423.txt"
+    },
+    {
+      "id": "algorithms-20261228-144331",
+      "title": "Fenwick Tree Range Update Demo",
+      "description": "Implements a Fenwick (binary indexed) tree from scratch supporting point updates and prefix sums, then runs a small worked example of range additions and range-sum queries and prints the resulting array and query answers.",
+      "date": "2026-12-28T14:43:40Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261228-144331",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.0,
+      "cast": "algorithms-20261228-144331/algorithms-20261228-144331.cast",
+      "script": "algorithms-20261228-144331/algorithms-20261228-144331.txt",
+      "gif": "algorithms-20261228-144331/algorithms-20261228-144331.gif",
+      "thumb": "algorithms-20261228-144331/algorithms-20261228-144331.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261228-144331/algorithms-20261228-144331.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261228-144331/algorithms-20261228-144331.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261228-144331/algorithms-20261228-144331.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261228-144331/algorithms-20261228-144331.txt"
+    },
+    {
+      "id": "testing-20261228-144241",
+      "title": "Bank Card Expiry Validator",
+      "description": "AMI writes a small credit-card expiry validator with a focused pytest suite, runs the tests, and prints a clear pass summary.",
+      "date": "2026-12-28T14:42:50Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261228-144241",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.2,
+      "cast": "testing-20261228-144241/testing-20261228-144241.cast",
+      "script": "testing-20261228-144241/testing-20261228-144241.txt",
+      "gif": "testing-20261228-144241/testing-20261228-144241.gif",
+      "thumb": "testing-20261228-144241/testing-20261228-144241.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261228-144241/testing-20261228-144241.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261228-144241/testing-20261228-144241.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261228-144241/testing-20261228-144241.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261228-144241/testing-20261228-144241.txt"
+    },
+    {
+      "id": "refactoring-20261228-144139",
+      "title": "Refactor Slow Coin Change Counter",
+      "description": "AMI writes a slow, deeply nested coin-change counter, refactors it into a clean dynamic-programming version, and proves the results match on several inputs while showing the speedup.",
+      "date": "2026-12-28T14:41:48Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261228-144139",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 36.2,
+      "cast": "refactoring-20261228-144139/refactoring-20261228-144139.cast",
+      "script": "refactoring-20261228-144139/refactoring-20261228-144139.txt",
+      "gif": "refactoring-20261228-144139/refactoring-20261228-144139.gif",
+      "thumb": "refactoring-20261228-144139/refactoring-20261228-144139.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261228-144139/refactoring-20261228-144139.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261228-144139/refactoring-20261228-144139.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261228-144139/refactoring-20261228-144139.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261228-144139/refactoring-20261228-144139.txt"
+    },
+    {
+      "id": "debugging-20261228-144045",
+      "title": "Fix Logic Bug in Poker Hand Ranker",
+      "description": "A small Python poker hand evaluator misranks a hand because of a wrong comparison in its straight detection. The demo shows the wrong rank next to the expected one, fixes the comparison, and re-runs to confirm the correct result.",
+      "date": "2026-12-28T14:40:56Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261228-144045",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.2,
+      "cast": "debugging-20261228-144045/debugging-20261228-144045.cast",
+      "script": "debugging-20261228-144045/debugging-20261228-144045.txt",
+      "gif": "debugging-20261228-144045/debugging-20261228-144045.gif",
+      "thumb": "debugging-20261228-144045/debugging-20261228-144045.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261228-144045/debugging-20261228-144045.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261228-144045/debugging-20261228-144045.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261228-144045/debugging-20261228-144045.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261228-144045/debugging-20261228-144045.txt"
+    },
     {
       "id": "multimedia-20261228-135742",
       "title": "Matplotlib Charts Drawn in the Terminal",

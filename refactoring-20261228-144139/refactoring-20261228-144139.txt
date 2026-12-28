@@ -1,0 +1,1 @@
+Write a slow, deeply nested recursive coin-change counter in Python that counts the ways to make an amount from a list of coin denominations, then refactor it into a clean dynamic-programming version. Prove the refactor is correct by printing the old and new results side by side for a few small inputs (including one where the naive version is visibly slow) and timing both.

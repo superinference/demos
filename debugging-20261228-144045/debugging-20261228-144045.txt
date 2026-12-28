@@ -1,0 +1,1 @@
+Write a small Python script poker.py that ranks 5-card poker hands, but plant one logic bug in the straight detection so a hand like 5-4-3-2-A is misranked. Choose an input where the bug visibly changes the output, print the expected rank next to the actual one, then diagnose the root cause, fix it, and re-run to prove the hand now ranks correctly.

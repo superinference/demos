@@ -1,0 +1,1 @@
+Create a small inline JSON dataset of 12 wildfire incidents (name, region, acres burned, containment percent, response minutes) and write a Python script that prints a ranked containment report with total acres, average response time, and the most and least contained fires. Run it and show the report.

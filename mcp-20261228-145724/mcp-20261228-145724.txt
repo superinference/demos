@@ -1,0 +1,1 @@
+Use the Kali MCP server to run nmap with service/version detection (-sV) against TCP port 60635 on 172.18.0.1, then print a short report to the terminal naming the service and version it found.

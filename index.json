@@ -1,7 +1,134 @@
 {
-  "generated": "2026-12-27T20:41:23Z",
+  "generated": "2026-12-28T07:02:52Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "multimedia-20261228-070152",
+      "title": "Describe downloaded chart and landscape images",
+      "description": "Downloads the chart and landscape demo images with curl, opens each in the terminal to describe what it shows, and reads the chart's bar values to answer a question about them.",
+      "date": "2026-12-28T07:02:02Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261228-070152",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 29.0,
+      "cast": "multimedia-20261228-070152/multimedia-20261228-070152.cast",
+      "gif": "multimedia-20261228-070152/multimedia-20261228-070152.gif",
+      "thumb": "multimedia-20261228-070152/multimedia-20261228-070152.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-070152/multimedia-20261228-070152.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-070152/multimedia-20261228-070152.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-070152/multimedia-20261228-070152.png"
+    },
+    {
+      "id": "multimedia-20261228-065653",
+      "title": "Filmstrip Clip Motion And Frame",
+      "description": "Shows AMI curling a short MP4 clip into the current directory, opening it with file_read to see its frames and timestamps as a filmstrip, describing what moves and which way, then grabbing one chosen moment with ffmpeg and opening that frame too.",
+      "date": "2026-12-28T06:57:00Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261228-065653",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 31.6,
+      "cast": "multimedia-20261228-065653/multimedia-20261228-065653.cast",
+      "gif": "multimedia-20261228-065653/multimedia-20261228-065653.gif",
+      "thumb": "multimedia-20261228-065653/multimedia-20261228-065653.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "capability",
+          "name": "video",
+          "label": "Video"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065653/multimedia-20261228-065653.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065653/multimedia-20261228-065653.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065653/multimedia-20261228-065653.png"
+    },
+    {
+      "id": "multimedia-20261228-065537",
+      "title": "Compare Animated GIF and WebP",
+      "description": "Downloads a shared animated GIF and animated WebP, plays both in the terminal, and reports frame count, loop duration, and ball motion direction side by side.",
+      "date": "2026-12-28T06:55:43Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261228-065537",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 50.9,
+      "cast": "multimedia-20261228-065537/multimedia-20261228-065537.cast",
+      "gif": "multimedia-20261228-065537/multimedia-20261228-065537.gif",
+      "thumb": "multimedia-20261228-065537/multimedia-20261228-065537.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065537/multimedia-20261228-065537.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065537/multimedia-20261228-065537.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065537/multimedia-20261228-065537.png"
+    },
+    {
+      "id": "multimedia-20261228-065422",
+      "title": "Invert a shared demo image",
+      "description": "AMI downloads a shared demo image with curl, uses a short Pillow script to make an inverted copy plus a thumbnail and a color-swatch palette, then opens both the original and the result in the terminal to explain what changed.",
+      "date": "2026-12-28T06:54:29Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261228-065422",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 46.9,
+      "cast": "multimedia-20261228-065422/multimedia-20261228-065422.cast",
+      "gif": "multimedia-20261228-065422/multimedia-20261228-065422.gif",
+      "thumb": "multimedia-20261228-065422/multimedia-20261228-065422.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065422/multimedia-20261228-065422.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065422/multimedia-20261228-065422.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-065422/multimedia-20261228-065422.png"
+    },
     {
       "id": "sessions-20261227-122351",
       "title": "Resume Todo CLI: Add Due Dates",

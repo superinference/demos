@@ -1,7 +1,42 @@
 {
-  "generated": "2026-12-28T13:26:32Z",
+  "generated": "2026-12-28T14:02:08Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "multimedia-20261228-135742",
+      "title": "Matplotlib Charts Drawn in the Terminal",
+      "description": "Asked for a few matplotlib figures on a machine without matplotlib, the agent installs it into a virtualenv by itself and draws them one command at a time, each chart shown right in the terminal.",
+      "date": "2026-12-28T13:57:42Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261228-135742",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 55.6,
+      "cast": "multimedia-20261228-135742/multimedia-20261228-135742.cast",
+      "script": "multimedia-20261228-135742/multimedia-20261228-135742.txt",
+      "gif": "multimedia-20261228-135742/multimedia-20261228-135742.gif",
+      "thumb": "multimedia-20261228-135742/multimedia-20261228-135742.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-135742/multimedia-20261228-135742.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-135742/multimedia-20261228-135742.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-135742/multimedia-20261228-135742.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261228-135742/multimedia-20261228-135742.txt"
+    },
     {
       "id": "multi-agent-20261228-130056",
       "title": "Parallel Team Charts With Pillow",

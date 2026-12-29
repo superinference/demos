@@ -1,0 +1,1 @@
+Use your cognitive-doc-design skill to write a short, structure-first RFC.md in the current directory for a tiny backup script that prunes snapshots by a daily/weekly retention policy. Keep it concise and self-contained, and finish by printing the complete RFC.md to the terminal so I can read it.

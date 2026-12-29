@@ -1,7 +1,365 @@
 {
-  "generated": "2026-12-29T00:17:34Z",
+  "generated": "2026-12-29T14:27:27Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "skills-20261229-141644",
+      "title": "Cognitive RFC for Backup Retention",
+      "description": "The agent invokes the cognitive-doc-design skill to write a concise RFC.md in the empty working directory describing a tiny snapshot-retention backup script, then prints the finished document to the terminal.",
+      "date": "2026-12-29T14:16:55Z",
+      "categories": [
+        "Skills"
+      ],
+      "scene": "skills-20261229-141644",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.4,
+      "cast": "skills-20261229-141644/skills-20261229-141644.cast",
+      "script": "skills-20261229-141644/skills-20261229-141644.txt",
+      "gif": "skills-20261229-141644/skills-20261229-141644.gif",
+      "thumb": "skills-20261229-141644/skills-20261229-141644.png",
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "cognitive-doc-design",
+          "label": "Cognitive Doc Design",
+          "url": "https://github.com/ccamacho/gentle-ai",
+          "source": "Gentle-AI"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261229-141644/skills-20261229-141644.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261229-141644/skills-20261229-141644.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261229-141644/skills-20261229-141644.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261229-141644/skills-20261229-141644.txt"
+    },
+    {
+      "id": "sessions-20261229-141411",
+      "title": "Temperature Comfort Bands",
+      "description": "Resume an existing temperature-conversion project and add a small comfort-band classification feature without duplicating the usual Kelvin conversion demo. The agent inspects the prior module and tests, implements the feature, runs the checks, and prints a concise two-line summary.",
+      "date": "2026-12-29T14:14:27Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20261229-141411",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 44.0,
+      "cast": "sessions-20261229-141411/sessions-20261229-141411.cast",
+      "script": "sessions-20261229-141411/sessions-20261229-141411.txt",
+      "gif": "sessions-20261229-141411/sessions-20261229-141411.gif",
+      "thumb": "sessions-20261229-141411/sessions-20261229-141411.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "session-resume",
+          "label": "session-resume"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261229-141411/sessions-20261229-141411.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261229-141411/sessions-20261229-141411.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261229-141411/sessions-20261229-141411.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20261229-141411/sessions-20261229-141411.txt"
+    },
+    {
+      "id": "mcp-20261229-141236",
+      "title": "Nmap Policy Conformance Check",
+      "description": "Runs a one-shot Kali MCP nmap TCP probe of port 44605 on 172.18.0.1, saves the raw result to a local JSON file, and compares it against a locally authored baseline policy file to print a single-line open/closed, service, and match verdict.",
+      "date": "2026-12-29T14:12:51Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "mcp-20261229-141236",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 53.6,
+      "cast": "mcp-20261229-141236/mcp-20261229-141236.cast",
+      "script": "mcp-20261229-141236/mcp-20261229-141236.txt",
+      "gif": "mcp-20261229-141236/mcp-20261229-141236.gif",
+      "thumb": "mcp-20261229-141236/mcp-20261229-141236.png",
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "kali",
+          "label": "Kali",
+          "url": "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+        },
+        {
+          "kind": "skill",
+          "name": "pentest",
+          "label": "Pentest"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261229-141236/mcp-20261229-141236.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261229-141236/mcp-20261229-141236.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261229-141236/mcp-20261229-141236.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261229-141236/mcp-20261229-141236.txt"
+    },
+    {
+      "id": "multi-agent-20261229-140833",
+      "title": "Team Builds Cron Schedule Explainer",
+      "description": "Two background teammates build a cron expression expander and a human-readable cron describer in parallel, then the lead integrates both into one combined test. The demo ends with a printed schedule summary and next five fire times, nicely showing team creation, collection, and cleanup.",
+      "date": "2026-12-29T14:08:45Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261229-140833",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 126.0,
+      "cast": "multi-agent-20261229-140833/multi-agent-20261229-140833.cast",
+      "script": "multi-agent-20261229-140833/multi-agent-20261229-140833.txt",
+      "gif": "multi-agent-20261229-140833/multi-agent-20261229-140833.gif",
+      "thumb": "multi-agent-20261229-140833/multi-agent-20261229-140833.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "agent-team",
+          "label": "Agent team"
+        },
+        {
+          "kind": "capability",
+          "name": "background-agents",
+          "label": "Background agents"
+        },
+        {
+          "kind": "capability",
+          "name": "subagents",
+          "label": "Subagents"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261229-140833/multi-agent-20261229-140833.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261229-140833/multi-agent-20261229-140833.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261229-140833/multi-agent-20261229-140833.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261229-140833/multi-agent-20261229-140833.txt"
+    },
+    {
+      "id": "automation-20261229-135941",
+      "title": "Sensitive Data Redactor",
+      "description": "Build a tiny self-contained CLI that scans text for common sensitive values such as email addresses, phone numbers, and API-key-like tokens, replacing them with readable placeholders. The demo creates a small sample input, runs the redactor, and prints the sanitized result clearly in the terminal.",
+      "date": "2026-12-29T13:59:55Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261229-135941",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 45.9,
+      "cast": "automation-20261229-135941/automation-20261229-135941.cast",
+      "script": "automation-20261229-135941/automation-20261229-135941.txt",
+      "gif": "automation-20261229-135941/automation-20261229-135941.gif",
+      "thumb": "automation-20261229-135941/automation-20261229-135941.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261229-135941/automation-20261229-135941.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261229-135941/automation-20261229-135941.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261229-135941/automation-20261229-135941.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261229-135941/automation-20261229-135941.txt"
+    },
+    {
+      "id": "multimedia-20261229-135830",
+      "title": "Bar Numbers Audit Plus Photo",
+      "description": "Downloads a BMP chart and a WebP photo into the empty directory and opens both so they render in the terminal. Reads every bar value off the chart to answer an invented comparison question, describes the photo, and prints a one-line verdict.",
+      "date": "2026-12-29T13:58:44Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261229-135830",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.4,
+      "cast": "multimedia-20261229-135830/multimedia-20261229-135830.cast",
+      "script": "multimedia-20261229-135830/multimedia-20261229-135830.txt",
+      "gif": "multimedia-20261229-135830/multimedia-20261229-135830.gif",
+      "thumb": "multimedia-20261229-135830/multimedia-20261229-135830.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261229-135830/multimedia-20261229-135830.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261229-135830/multimedia-20261229-135830.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261229-135830/multimedia-20261229-135830.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261229-135830/multimedia-20261229-135830.txt"
+    },
+    {
+      "id": "data-20261229-135734",
+      "title": "Wind Farm Turbine Output Report",
+      "description": "Creates an invented small wind-farm CSV and runs a Python script that prints a clean aligned report with total energy, farm capacity factor, and turbines ranked by capacity factor and output share.",
+      "date": "2026-12-29T13:57:45Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261229-135734",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 30.1,
+      "cast": "data-20261229-135734/data-20261229-135734.cast",
+      "script": "data-20261229-135734/data-20261229-135734.txt",
+      "gif": "data-20261229-135734/data-20261229-135734.gif",
+      "thumb": "data-20261229-135734/data-20261229-135734.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261229-135734/data-20261229-135734.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261229-135734/data-20261229-135734.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261229-135734/data-20261229-135734.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261229-135734/data-20261229-135734.txt"
+    },
+    {
+      "id": "algorithms-20261229-135316",
+      "title": "Manacher Longest Palindrome Demo",
+      "description": "Implements Manacher's linear-time algorithm from scratch to find the longest palindromic substring, cross-checked against brute force. Prints the winning substring, its length, and the comparison on small test strings.",
+      "date": "2026-12-29T13:53:26Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261229-135316",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 64.3,
+      "cast": "algorithms-20261229-135316/algorithms-20261229-135316.cast",
+      "script": "algorithms-20261229-135316/algorithms-20261229-135316.txt",
+      "gif": "algorithms-20261229-135316/algorithms-20261229-135316.gif",
+      "thumb": "algorithms-20261229-135316/algorithms-20261229-135316.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261229-135316/algorithms-20261229-135316.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261229-135316/algorithms-20261229-135316.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261229-135316/algorithms-20261229-135316.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261229-135316/algorithms-20261229-135316.txt"
+    },
+    {
+      "id": "testing-20261229-135128",
+      "title": "Human-Readable Size Parser",
+      "description": "Build a tiny utility that parses strings like \"1.5 MiB\" into exact byte counts and formats byte counts back into readable binary units. The demo shows focused pytest coverage for whitespace, case-insensitivity, fractional values, zero, invalid units, and malformed input, followed by a concise passing result.",
+      "date": "2026-12-29T13:51:42Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261229-135128",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 57.7,
+      "cast": "testing-20261229-135128/testing-20261229-135128.cast",
+      "script": "testing-20261229-135128/testing-20261229-135128.txt",
+      "gif": "testing-20261229-135128/testing-20261229-135128.gif",
+      "thumb": "testing-20261229-135128/testing-20261229-135128.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261229-135128/testing-20261229-135128.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261229-135128/testing-20261229-135128.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261229-135128/testing-20261229-135128.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261229-135128/testing-20261229-135128.txt"
+    },
+    {
+      "id": "refactoring-20261229-135019",
+      "title": "Optimize Sensor Gap Matching",
+      "description": "AMI builds a deliberately slow sensor-reading matcher, then refactors it to use indexed lookups instead of repeated scans. It proves the report is unchanged by printing matching before/after results and an equality check.",
+      "date": "2026-12-29T13:50:35Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261229-135019",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 34.5,
+      "cast": "refactoring-20261229-135019/refactoring-20261229-135019.cast",
+      "script": "refactoring-20261229-135019/refactoring-20261229-135019.txt",
+      "gif": "refactoring-20261229-135019/refactoring-20261229-135019.gif",
+      "thumb": "refactoring-20261229-135019/refactoring-20261229-135019.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261229-135019/refactoring-20261229-135019.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261229-135019/refactoring-20261229-135019.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261229-135019/refactoring-20261229-135019.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261229-135019/refactoring-20261229-135019.txt"
+    },
+    {
+      "id": "debugging-20261229-134842",
+      "title": "Fix Shipping Threshold Logic",
+      "description": "This demo fixes a logic bug in an e-commerce delivery-fee calculator where free shipping is decided from the pre-discount subtotal. It shows the incorrect and expected fee side by side, diagnoses the cause, applies the fix, and reruns the program.",
+      "date": "2026-12-29T13:49:01Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261229-134842",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 40.4,
+      "cast": "debugging-20261229-134842/debugging-20261229-134842.cast",
+      "script": "debugging-20261229-134842/debugging-20261229-134842.txt",
+      "gif": "debugging-20261229-134842/debugging-20261229-134842.gif",
+      "thumb": "debugging-20261229-134842/debugging-20261229-134842.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261229-134842/debugging-20261229-134842.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261229-134842/debugging-20261229-134842.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261229-134842/debugging-20261229-134842.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261229-134842/debugging-20261229-134842.txt"
+    },
     {
       "id": "blender-20261228-225402",
       "title": "From street photos to a 3D Menina in Blender",

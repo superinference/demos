@@ -1,7 +1,59 @@
 {
-  "generated": "2026-12-28T15:10:54Z",
+  "generated": "2026-12-29T00:17:34Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "blender-20261228-225402",
+      "title": "From street photos to a 3D Menina in Blender",
+      "description": "AMI reads photos of Madrid's Menina statues, measures their outline, models the figure in Blender over MCP and renders it.",
+      "date": "2026-12-28T22:54:02Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "blender-20261228-225402",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 500.8,
+      "cast": "blender-20261228-225402/blender-20261228-225402.cast",
+      "script": "blender-20261228-225402/blender-20261228-225402.txt",
+      "gif": null,
+      "thumb": "blender-20261228-225402/blender-20261228-225402.png",
+      "outputs": [
+        "blender-20261228-225402/blender-20261228-225402-menina.png"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "blender",
+          "label": "Blender",
+          "url": "https://www.blender.org/lab/mcp-server/"
+        },
+        {
+          "kind": "skill",
+          "name": "blender",
+          "label": "Blender"
+        },
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-20261228-225402/blender-20261228-225402.cast",
+      "gifUrl": null,
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-20261228-225402/blender-20261228-225402.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-20261228-225402/blender-20261228-225402.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-20261228-225402/blender-20261228-225402-menina.png"
+      ]
+    },
     {
       "id": "skills-20261228-150015",
       "title": "Cognitive CONTRIBUTING for Syslog Parser",

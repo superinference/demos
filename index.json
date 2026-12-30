@@ -1,7 +1,49 @@
 {
-  "generated": "2026-12-30T13:44:57Z",
+  "generated": "2026-12-30T14:57:42Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "mcp-20261230-145526",
+      "title": "Kali MCP quick web triage",
+      "description": "A ~75-second autonomous demo where AMI uses the Kali MCP server for a small, fast, non-destructive set of web checks against the throwaway server on 192.168.1.128:52831. It reports what it probed, then prints findings ranked by severity with concrete fixes.",
+      "date": "2026-12-30T14:55:33Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "mcp-20261230-145526",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 73.9,
+      "cast": "mcp-20261230-145526/mcp-20261230-145526.cast",
+      "script": "mcp-20261230-145526/mcp-20261230-145526.txt",
+      "gif": "mcp-20261230-145526/mcp-20261230-145526.gif",
+      "thumb": "mcp-20261230-145526/mcp-20261230-145526.png",
+      "outputs": [
+        "mcp-20261230-145526/mcp-20261230-145526-pentest-report-192.168.1.128.md"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "kali",
+          "label": "Kali",
+          "url": "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+        },
+        {
+          "kind": "skill",
+          "name": "pentest",
+          "label": "Pentest"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261230-145526/mcp-20261230-145526.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261230-145526/mcp-20261230-145526.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261230-145526/mcp-20261230-145526.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261230-145526/mcp-20261230-145526.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261230-145526/mcp-20261230-145526-pentest-report-192.168.1.128.md"
+      ]
+    },
     {
       "id": "miscellaneous-20261230-132116",
       "title": "Dependency Ledger",

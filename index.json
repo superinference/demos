@@ -1,7 +1,117 @@
 {
-  "generated": "2026-12-29T14:27:27Z",
+  "generated": "2026-12-30T13:44:57Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "miscellaneous-20261230-132116",
+      "title": "Dependency Ledger",
+      "description": "Build a tiny spreadsheet-style dependency engine that parses formulas, evaluates cells in dependency order, and identifies circular references. The demo shows the agent designing a mini language, implementing it, testing it, and producing a compact human-readable report.",
+      "date": "2026-12-30T13:21:32Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261230-132116",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 71.0,
+      "cast": "miscellaneous-20261230-132116/miscellaneous-20261230-132116.cast",
+      "script": "miscellaneous-20261230-132116/miscellaneous-20261230-132116.txt",
+      "gif": "miscellaneous-20261230-132116/miscellaneous-20261230-132116.gif",
+      "thumb": "miscellaneous-20261230-132116/miscellaneous-20261230-132116.png",
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261230-132116/miscellaneous-20261230-132116.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261230-132116/miscellaneous-20261230-132116.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261230-132116/miscellaneous-20261230-132116.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261230-132116/miscellaneous-20261230-132116.txt"
+    },
+    {
+      "id": "automation-20261230-131947",
+      "title": "Study Session Planner",
+      "description": "Build a small command-line planner that turns prioritized study tasks into a time-boxed schedule. The demo shows the tool being created and run on a tiny local example, ending with a readable scheduled agenda and remaining work.",
+      "date": "2026-12-30T13:20:04Z",
+      "categories": [
+        "Automation"
+      ],
+      "scene": "automation-20261230-131947",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 45.2,
+      "cast": "automation-20261230-131947/automation-20261230-131947.cast",
+      "script": "automation-20261230-131947/automation-20261230-131947.txt",
+      "gif": "automation-20261230-131947/automation-20261230-131947.gif",
+      "thumb": "automation-20261230-131947/automation-20261230-131947.png",
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261230-131947/automation-20261230-131947.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261230-131947/automation-20261230-131947.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261230-131947/automation-20261230-131947.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/automation-20261230-131947/automation-20261230-131947.txt"
+    },
+    {
+      "id": "multimedia-20261230-131720",
+      "title": "Visual Field Report",
+      "description": "A fast terminal demo that turns two downloaded images into a concise visual field report, including a chart-based calculation and a final readable status line.",
+      "date": "2026-12-30T13:17:35Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261230-131720",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 93.9,
+      "cast": "multimedia-20261230-131720/multimedia-20261230-131720.cast",
+      "script": "multimedia-20261230-131720/multimedia-20261230-131720.txt",
+      "gif": "multimedia-20261230-131720/multimedia-20261230-131720.gif",
+      "thumb": "multimedia-20261230-131720/multimedia-20261230-131720.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "agent-team",
+          "label": "Agent team"
+        },
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "capability",
+          "name": "subagents",
+          "label": "Subagents"
+        },
+        {
+          "kind": "language",
+          "name": "shell",
+          "label": "Shell"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261230-131720/multimedia-20261230-131720.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261230-131720/multimedia-20261230-131720.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261230-131720/multimedia-20261230-131720.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261230-131720/multimedia-20261230-131720.txt"
+    },
     {
       "id": "skills-20261229-141644",
       "title": "Cognitive RFC for Backup Retention",

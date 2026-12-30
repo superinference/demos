@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T16:06:09Z",
+  "generated": "2026-12-30T16:32:55Z",
   "repo": "superinference/demos",
   "demos": [
     {
@@ -23,6 +23,7 @@
       "outputs": [
         "blender-community-20261230-154910/blender-community-20261230-154910-scene.png",
         "blender-community-20261230-154910/blender-community-20261230-154910-scene.stl",
+        "blender-community-20261230-154910/blender-community-20261230-154910-scene.blend",
         "blender-community-20261230-154910/blender-community-20261230-154910-p1.png",
         "blender-community-20261230-154910/blender-community-20261230-154910-p2.png",
         "blender-community-20261230-154910/blender-community-20261230-154910-p3.png"
@@ -68,6 +69,7 @@
       "outputUrls": [
         "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-scene.png",
         "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-scene.stl",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-scene.blend",
         "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-p1.png",
         "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-p2.png",
         "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-p3.png"
@@ -94,6 +96,7 @@
       "outputs": [
         "blender-scene-20261230-153221/blender-scene-20261230-153221-scene.png",
         "blender-scene-20261230-153221/blender-scene-20261230-153221-scene.stl",
+        "blender-scene-20261230-153221/blender-scene-20261230-153221-scene.blend",
         "blender-scene-20261230-153221/blender-scene-20261230-153221-build_scene.py"
       ],
       "badges": [
@@ -126,6 +129,7 @@
       "outputUrls": [
         "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221-scene.png",
         "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221-scene.stl",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221-scene.blend",
         "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221-build_scene.py"
       ]
     },

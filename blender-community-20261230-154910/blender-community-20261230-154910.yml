@@ -18,6 +18,7 @@ thumb: "blender-community-20261230-154910.png"
 outputs:
   - "blender-community-20261230-154910-scene.png"
   - "blender-community-20261230-154910-scene.stl"
+  - "blender-community-20261230-154910-scene.blend"
   - "blender-community-20261230-154910-p1.png"
   - "blender-community-20261230-154910-p2.png"
   - "blender-community-20261230-154910-p3.png"

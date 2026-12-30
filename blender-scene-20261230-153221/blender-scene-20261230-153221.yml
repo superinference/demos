@@ -18,6 +18,7 @@ thumb: "blender-scene-20261230-153221.png"
 outputs:
   - "blender-scene-20261230-153221-scene.png"
   - "blender-scene-20261230-153221-scene.stl"
+  - "blender-scene-20261230-153221-scene.blend"
   - "blender-scene-20261230-153221-build_scene.py"
 badges:
   - kind: "mcp"

@@ -1,7 +1,68 @@
 {
-  "generated": "2026-12-30T16:32:55Z",
+  "generated": "2026-12-30T23:43:11Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "blender-20261230-203519",
+      "title": "A Menina of Madrid, modelled in Blender from photos",
+      "description": "AMI studies photos of the statues and models their shared shape in Blender over MCP, as one watertight STL with a plain render.",
+      "date": "2026-12-30T20:35:19Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "blender-20261230-203519",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 1285.8,
+      "cast": "blender-20261230-203519/blender-20261230-203519.cast",
+      "script": "blender-20261230-203519/blender-20261230-203519.txt",
+      "gif": null,
+      "thumb": "blender-20261230-203519/blender-20261230-203519.png",
+      "outputs": [
+        "blender-20261230-203519/blender-20261230-203519-menina.png",
+        "blender-20261230-203519/blender-20261230-203519-menina.stl",
+        "blender-20261230-203519/blender-20261230-203519-menina.blend"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "blender",
+          "label": "Blender",
+          "url": "https://www.blender.org/lab/mcp-server/"
+        },
+        {
+          "kind": "skill",
+          "name": "blender",
+          "label": "Blender"
+        },
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "capability",
+          "name": "memory",
+          "label": "Memory"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-20261230-203519/blender-20261230-203519.cast",
+      "gifUrl": null,
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-20261230-203519/blender-20261230-203519.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-20261230-203519/blender-20261230-203519.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-20261230-203519/blender-20261230-203519-menina.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-20261230-203519/blender-20261230-203519-menina.stl",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-20261230-203519/blender-20261230-203519-menina.blend"
+      ]
+    },
     {
       "id": "blender-community-20261230-154910",
       "title": "AMI invents a 3D scene with MCP for Blender",

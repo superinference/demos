@@ -1,7 +1,78 @@
 {
-  "generated": "2026-12-30T15:43:50Z",
+  "generated": "2026-12-30T16:06:09Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "blender-community-20261230-154910",
+      "title": "AMI invents a 3D scene with MCP for Blender",
+      "description": "Using the community MCP for Blender server, AMI decides what to make, builds it, looks at it from several angles, and exports an STL.",
+      "date": "2026-12-30T15:49:10Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "blender-community-20261230-154910",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 92.9,
+      "cast": "blender-community-20261230-154910/blender-community-20261230-154910.cast",
+      "script": "blender-community-20261230-154910/blender-community-20261230-154910.txt",
+      "gif": null,
+      "thumb": "blender-community-20261230-154910/blender-community-20261230-154910.png",
+      "outputs": [
+        "blender-community-20261230-154910/blender-community-20261230-154910-scene.png",
+        "blender-community-20261230-154910/blender-community-20261230-154910-scene.stl",
+        "blender-community-20261230-154910/blender-community-20261230-154910-p1.png",
+        "blender-community-20261230-154910/blender-community-20261230-154910-p2.png",
+        "blender-community-20261230-154910/blender-community-20261230-154910-p3.png"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "blender",
+          "label": "Blender",
+          "url": "https://www.blender.org/lab/mcp-server/"
+        },
+        {
+          "kind": "mcp",
+          "name": "blender_community",
+          "label": "MCP for Blender",
+          "url": "https://github.com/ahujasid/mcp-for-blender"
+        },
+        {
+          "kind": "skill",
+          "name": "blender",
+          "label": "Blender"
+        },
+        {
+          "kind": "skill",
+          "name": "mcp-for-blender",
+          "label": "MCP for Blender"
+        },
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910.cast",
+      "gifUrl": null,
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-scene.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-scene.stl",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-p1.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-p2.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20261230-154910/blender-community-20261230-154910-p3.png"
+      ]
+    },
     {
       "id": "blender-scene-20261230-153221",
       "title": "AMI invents and builds its own 3D scene in Blender",

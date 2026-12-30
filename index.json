@@ -1,7 +1,63 @@
 {
-  "generated": "2026-12-30T15:28:16Z",
+  "generated": "2026-12-30T15:43:50Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "blender-scene-20261230-153221",
+      "title": "AMI invents and builds its own 3D scene in Blender",
+      "description": "With no reference pictures, AMI decides what to make, builds it in Blender over MCP, checks its own render, and exports an STL.",
+      "date": "2026-12-30T15:32:21Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "blender-scene-20261230-153221",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 75.2,
+      "cast": "blender-scene-20261230-153221/blender-scene-20261230-153221.cast",
+      "script": "blender-scene-20261230-153221/blender-scene-20261230-153221.txt",
+      "gif": null,
+      "thumb": "blender-scene-20261230-153221/blender-scene-20261230-153221.png",
+      "outputs": [
+        "blender-scene-20261230-153221/blender-scene-20261230-153221-scene.png",
+        "blender-scene-20261230-153221/blender-scene-20261230-153221-scene.stl",
+        "blender-scene-20261230-153221/blender-scene-20261230-153221-build_scene.py"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "blender",
+          "label": "Blender",
+          "url": "https://www.blender.org/lab/mcp-server/"
+        },
+        {
+          "kind": "skill",
+          "name": "blender",
+          "label": "Blender"
+        },
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221.cast",
+      "gifUrl": null,
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221-scene.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221-scene.stl",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20261230-153221/blender-scene-20261230-153221-build_scene.py"
+      ]
+    },
     {
       "id": "mcp-20261230-151915",
       "title": "Brick-breaker bug caught in browser",

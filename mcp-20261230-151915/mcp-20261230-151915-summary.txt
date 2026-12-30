@@ -1,0 +1,12 @@
+==================== BRICK BREAKER SUMMARY ====================
+Files       : index.html, game.js (pure scoreBounce exported on window)
+Server      : http://127.0.0.1:8123/index.html  (python3 http.server, no deps)
+Rule        : inner hit 10, edge hit 20 when edgeDist <= 8px (inclusive)
+Bug         : game.js:31  "edgeDist < EDGE"  -> boundary (8px) scored 10
+Smallest    : ball (257, 162, r=6) vs brick {x:249,y:148,w:68,h:20} row 5 col 4
+              edgeDist = 8 -> expected 20 | actual 10  (MISMATCH)
+Live (bug)  : browser bounce #1  row 5 col 4  inner hit +10  score=10
+Fix         : game.js:31  changed "<" to "<="
+Live (fixed): reload -> bounce #1 row 5 col 4  edge hit +20  score=20
+Screenshot  : brickbreaker-fixed.png (Score 80, edge-hit log visible)
+==============================================================

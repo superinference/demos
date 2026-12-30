@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Breaker</title>
+<style>
+  html, body { margin: 0; background: #0f1220; color: #d8dcef; font: 14px/1.4 system-ui, sans-serif; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 16px; gap: 10px; }
+  #hud { display: flex; gap: 18px; align-items: baseline; width: 640px; }
+  #score { font-size: 22px; font-weight: 700; color: #ffd166; }
+  .rule { color: #7d86ad; font-size: 12px; }
+  canvas { background: #171b2e; border-radius: 8px; box-shadow: 0 0 0 2px #2a3152; display: block; }
+  #log { list-style: none; padding: 0; margin: 0; width: 640px; height: 112px; overflow: hidden; font-family: ui-monospace, monospace; font-size: 12px; color: #9aa3c7; }
+  #log li { padding: 1px 0; }
+  #log li.edge { color: #7ee787; }
+</style>
+</head>
+<body>
+  <div id="hud">
+    <div>Score <span id="score">0</span></div>
+    <div class="rule">inner hit 10 · edge hit (within 8px of a brick's left/right edge) 20 · ← → move paddle · Space launch</div>
+  </div>
+  <canvas id="game" width="640" height="420"></canvas>
+  <ul id="log"></ul>
+  <script src="game.js"></script>
+</body>
+</html>

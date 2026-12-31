@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#eef1ec">
+<meta name="description" content="Compare Starter, Growth, and Scale: monthly price, seats, projects, audit history, API requests, and support.">
+<title>Plans and pricing</title>
+<style>
+  :root {
+    --paper: #eef1ec;
+    --sheet: #f7f9f5;
+    --ink: #16211d;
+    --muted: #46564f;
+    --pine: #0d4a3b;
+    --pine-deep: #0a3a2e;
+    --on-pine: #eff5f0;
+    --on-pine-muted: #c2d6cc;
+    --line: #d2d9d1;
+    --line-strong: #aab7b0;
+    --row-hover: #e6ebe4;
+    --focus: #0d4a3b;
+    --radius: 14px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection { background: var(--pine); color: var(--on-pine); }
+  input, textarea { caret-color: var(--pine); }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  main {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 7vw, 6rem) clamp(1rem, 4vw, 2.5rem) clamp(3rem, 8vw, 6rem);
+  }
+
+  .masthead {
+    max-width: 44rem;
+    margin-bottom: clamp(2rem, 5vw, 3.5rem);
+  }
+
+  h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  .lede {
+    margin: 0;
+    max-width: 60ch;
+    color: var(--muted);
+    font-size: clamp(1rem, 1.6vw, 1.15rem);
+    text-wrap: pretty;
+  }
+
+  .section-title {
+    margin: 0 0 1rem;
+    font-size: clamp(1.15rem, 2vw, 1.35rem);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+  }
+
+  .sheet {
+    overflow-x: auto;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--sheet);
+    box-shadow:
+      0 1px 2px rgba(22, 33, 29, 0.05),
+      0 24px 48px -28px rgba(13, 74, 59, 0.4);
+    scrollbar-color: var(--line-strong) transparent;
+    scrollbar-width: thin;
+    animation: rise 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .sheet::-webkit-scrollbar { height: 10px; }
+  .sheet::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border-radius: 999px;
+    border: 3px solid var(--sheet);
+  }
+
+  .sheet:focus-visible { outline-offset: 4px; }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sheet { animation: none; }
+  }
+
+  table {
+    width: 100%;
+    min-width: 42rem;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  thead th {
+    vertical-align: top;
+    text-align: left;
+    font-weight: 400;
+    padding: 1.75rem 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--line);
+    background: var(--sheet);
+  }
+
+  thead th.corner {
+    width: 30%;
+    padding-left: 1.5rem;
+  }
+
+  thead th.plan { width: 23.33%; }
+  thead th.plan h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.35rem;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  .price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0 0 1.35rem;
+  }
+
+  .amount {
+    font-size: clamp(2rem, 3.4vw, 2.5rem);
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .unit {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0 1.15rem;
+    border: 2px solid var(--pine);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--pine);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: -0.005em;
+    text-decoration: none;
+    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  }
+  .cta:hover { background: var(--pine); color: var(--on-pine); }
+
+  tbody th,
+  tbody td {
+    padding: 1rem 1.25rem;
+    border-top: 1px solid var(--line);
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  tbody tr:first-child > * { border-top: 0; }
+
+  tbody th {
+    padding-left: 1.5rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  tbody td {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .growth { background: var(--pine); color: var(--on-pine); }
+
+  thead th.growth {
+    border-bottom-color: rgba(239, 245, 240, 0.18);
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+
+  tbody .growth { border-top-color: rgba(239, 245, 240, 0.18); }
+  tbody tr:last-child .growth { border-radius: 0 0 var(--radius) var(--radius); }
+
+  .growth .unit { color: var(--on-pine-muted); }
+
+  .growth .cta {
+    background: var(--on-pine);
+    border-color: var(--on-pine);
+    color: var(--pine);
+  }
+  .growth .cta:hover { background: #ffffff; border-color: #ffffff; color: var(--pine); }
+
+  .growth :focus-visible { outline-color: var(--on-pine); }
+
+  tbody tr:hover > :not(.growth) { background: var(--row-hover); }
+  tbody tr:hover > .growth { background: var(--pine-deep); }
+
+  .contact {
+    margin-top: clamp(2.5rem, 6vw, 4rem);
+    max-width: 44rem;
+    scroll-margin-top: 2rem;
+  }
+
+  .contact h2 {
+    margin: 0 0 0.6rem;
+    font-size: 1.35rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+  }
+
+  .contact p {
+    margin: 0;
+    max-width: 60ch;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+
+  .contact a {
+    color: var(--pine);
+    font-weight: 600;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.2em;
+  }
+  .contact a:hover { color: var(--pine-deep); text-decoration-thickness: 0.14em; }
+
+  @media (max-width: 640px) {
+    .sheet { padding: 0.75rem; }
+    thead th { padding: 1.35rem 0.9rem 1.2rem; }
+    thead th.corner { padding-left: 1rem; }
+    tbody th, tbody td { padding: 0.85rem 0.9rem; }
+    tbody th { padding-left: 1rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <h1>Plans and pricing</h1>
+    <p class="lede">Three tiers, priced per month in USD. Every plan includes the core workspace, full data export, and no per-seat surprises.</p>
+  </header>
+
+  <section aria-labelledby="compare-plans">
+    <h2 id="compare-plans" class="section-title">Compare plans</h2>
+    <div class="sheet" role="region" aria-labelledby="compare-plans" tabindex="0">
+      <table>
+        <caption class="sr-only">Monthly price, seats, projects, audit history, API requests, and support for Starter, Growth, and Scale.</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="corner"><span class="sr-only">Feature</span></th>
+            <th scope="col" class="plan">
+              <h3>Starter</h3>
+              <p class="price"><span class="amount">$0</span><span class="unit">/ month</span></p>
+              <a class="cta" href="#contact">Start free</a>
+            </th>
+            <th scope="col" class="plan growth">
+              <h3>Growth</h3>
+              <p class="price"><span class="amount">$24</span><span class="unit">/ month</span></p>
+              <a class="cta" href="#contact">Choose Growth</a>
+            </th>
+            <th scope="col" class="plan">
+              <h3>Scale</h3>
+              <p class="price"><span class="amount">$96</span><span class="unit">/ month</span></p>
+              <a class="cta" href="#contact">Talk to us</a>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Seats</th>
+            <td>1</td>
+            <td class="growth">10</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <th scope="row">Projects</th>
+            <td>3</td>
+            <td class="growth">25</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <th scope="row">Audit history</th>
+            <td>7 days</td>
+            <td class="growth">90 days</td>
+            <td>3 years</td>
+          </tr>
+          <tr>
+            <th scope="row">API requests</th>
+            <td>10,000</td>
+            <td class="growth">250,000</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <th scope="row">Support</th>
+            <td>Community</td>
+            <td class="growth">Email, 1 business day</td>
+            <td>Dedicated, 1 hour</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="contact" id="contact">
+    <h2>Questions about a plan?</h2>
+    <p>Write to <a href="mailto:sales@example.com">sales@example.com</a> with your team size and the plan you are weighing. We reply within one business day.</p>
+  </footer>
+</main>
+</body>
+</html>

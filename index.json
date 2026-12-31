@@ -1,7 +1,437 @@
 {
-  "generated": "2026-12-30T23:43:11Z",
+  "generated": "2026-12-31T14:16:15Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "skills-20261231-140552",
+      "title": "Impeccable Pricing Table Restyle",
+      "description": "Invokes the impeccable skill to turn a tiny, inaccessible pricing table into a polished, WCAG-friendly HTML component. Writes a single index.html and prints a one-line summary of the restyle.",
+      "date": "2026-12-31T14:06:05Z",
+      "categories": [
+        "Skills"
+      ],
+      "scene": "skills-20261231-140552",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 260.8,
+      "cast": "skills-20261231-140552/skills-20261231-140552.cast",
+      "script": "skills-20261231-140552/skills-20261231-140552.txt",
+      "gif": "skills-20261231-140552/skills-20261231-140552.gif",
+      "thumb": "skills-20261231-140552/skills-20261231-140552.png",
+      "outputs": [
+        "skills-20261231-140552/skills-20261231-140552-index.html"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "impeccable",
+          "label": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "kind": "language",
+          "name": "html",
+          "label": "HTML"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261231-140552/skills-20261231-140552.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261231-140552/skills-20261231-140552.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261231-140552/skills-20261231-140552.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20261231-140552/skills-20261231-140552.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/skills-20261231-140552/skills-20261231-140552-index.html"
+      ]
+    },
+    {
+      "id": "mcp-20261231-135658",
+      "title": "HTTP Header Hygiene Audit",
+      "description": "Uses the Kali MCP server to audit only TCP port 46553 on 172.18.0.1, checking the demo web server's response headers for missing security controls, version leaks, and weak cookie flags. Prints a severity-ranked findings table with an expected-vs-actual verdict and a one-line fix for each issue.",
+      "date": "2026-12-31T13:57:12Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "mcp-20261231-135658",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 186.2,
+      "cast": "mcp-20261231-135658/mcp-20261231-135658.cast",
+      "script": "mcp-20261231-135658/mcp-20261231-135658.txt",
+      "gif": "mcp-20261231-135658/mcp-20261231-135658.gif",
+      "thumb": "mcp-20261231-135658/mcp-20261231-135658.png",
+      "outputs": [
+        "mcp-20261231-135658/mcp-20261231-135658-header_audit_report.md",
+        "mcp-20261231-135658/mcp-20261231-135658-header_audit.py"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "kali",
+          "label": "Kali",
+          "url": "https://hub.docker.com/r/cyberillo/kali-mcp-server"
+        },
+        {
+          "kind": "skill",
+          "name": "pentest",
+          "label": "Pentest"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261231-135658/mcp-20261231-135658.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261231-135658/mcp-20261231-135658.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261231-135658/mcp-20261231-135658.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261231-135658/mcp-20261231-135658.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261231-135658/mcp-20261231-135658-header_audit_report.md",
+        "https://raw.githubusercontent.com/superinference/demos/main/mcp-20261231-135658/mcp-20261231-135658-header_audit.py"
+      ]
+    },
+    {
+      "id": "multi-agent-20261231-133616",
+      "title": "Team Builds Currency Amount Formatter",
+      "description": "Creates a team, spawns two named background agents to independently build a dollars-to-cents parser and a cents-to-dollar formatter, then the lead integrates both modules, runs a tiny round-trip test with printed results, and deletes the team.",
+      "date": "2026-12-31T13:36:29Z",
+      "categories": [
+        "Multi-agent"
+      ],
+      "scene": "multi-agent-20261231-133616",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 69.0,
+      "cast": "multi-agent-20261231-133616/multi-agent-20261231-133616.cast",
+      "script": "multi-agent-20261231-133616/multi-agent-20261231-133616.txt",
+      "gif": "multi-agent-20261231-133616/multi-agent-20261231-133616.gif",
+      "thumb": "multi-agent-20261231-133616/multi-agent-20261231-133616.png",
+      "outputs": [
+        "multi-agent-20261231-133616/multi-agent-20261231-133616-format_cents.py",
+        "multi-agent-20261231-133616/multi-agent-20261231-133616-main.py",
+        "multi-agent-20261231-133616/multi-agent-20261231-133616-parse_cents.py"
+      ],
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "agent-team",
+          "label": "Agent team"
+        },
+        {
+          "kind": "capability",
+          "name": "background-agents",
+          "label": "Background agents"
+        },
+        {
+          "kind": "capability",
+          "name": "subagents",
+          "label": "Subagents"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261231-133616/multi-agent-20261231-133616.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261231-133616/multi-agent-20261231-133616.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261231-133616/multi-agent-20261231-133616.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261231-133616/multi-agent-20261231-133616.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261231-133616/multi-agent-20261231-133616-format_cents.py",
+        "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261231-133616/multi-agent-20261231-133616-main.py",
+        "https://raw.githubusercontent.com/superinference/demos/main/multi-agent-20261231-133616/multi-agent-20261231-133616-parse_cents.py"
+      ]
+    },
+    {
+      "id": "miscellaneous-20261231-133022",
+      "title": "Paper Synthesizer",
+      "description": "Build a tiny self-contained music-score tool that parses a compact note sequence, validates it, renders an ASCII piano roll, and identifies its harmonic pattern. The demo ends with a readable score, analysis, and checksum printed in the terminal.",
+      "date": "2026-12-31T13:30:39Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20261231-133022",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 64.8,
+      "cast": "miscellaneous-20261231-133022/miscellaneous-20261231-133022.cast",
+      "script": "miscellaneous-20261231-133022/miscellaneous-20261231-133022.txt",
+      "gif": "miscellaneous-20261231-133022/miscellaneous-20261231-133022.gif",
+      "thumb": "miscellaneous-20261231-133022/miscellaneous-20261231-133022.png",
+      "outputs": [
+        "miscellaneous-20261231-133022/miscellaneous-20261231-133022-paper_synthesizer.py"
+      ],
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261231-133022/miscellaneous-20261231-133022.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261231-133022/miscellaneous-20261231-133022.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261231-133022/miscellaneous-20261231-133022.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261231-133022/miscellaneous-20261231-133022.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20261231-133022/miscellaneous-20261231-133022-paper_synthesizer.py"
+      ]
+    },
+    {
+      "id": "multimedia-20261231-132747",
+      "title": "Budget Cap Verdict From Chart Bars",
+      "description": "Downloads a BMP chart and a WebP landscape, opens both with file_read, reads every bar value to compute a total against a $2,000 budget cap, and prints a clear verdict plus a one-line summary of both images.",
+      "date": "2026-12-31T13:28:00Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20261231-132747",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 37.9,
+      "cast": "multimedia-20261231-132747/multimedia-20261231-132747.cast",
+      "script": "multimedia-20261231-132747/multimedia-20261231-132747.txt",
+      "gif": "multimedia-20261231-132747/multimedia-20261231-132747.gif",
+      "thumb": "multimedia-20261231-132747/multimedia-20261231-132747.png",
+      "outputs": [
+        "multimedia-20261231-132747/multimedia-20261231-132747-chart.png",
+        "multimedia-20261231-132747/multimedia-20261231-132747-landscape.webp",
+        "multimedia-20261231-132747/multimedia-20261231-132747-budget_calc.py"
+      ],
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261231-132747/multimedia-20261231-132747.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261231-132747/multimedia-20261231-132747.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261231-132747/multimedia-20261231-132747.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261231-132747/multimedia-20261231-132747.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261231-132747/multimedia-20261231-132747-chart.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261231-132747/multimedia-20261231-132747-landscape.webp",
+        "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20261231-132747/multimedia-20261231-132747-budget_calc.py"
+      ]
+    },
+    {
+      "id": "data-20261231-132611",
+      "title": "Indie Film Festival Jury Scorecard",
+      "description": "Generates a tiny inline JSON dataset of festival films with three jury scores each and computes a ranked, aligned scorecard table with averages. The run finishes by printing per-film mean scores, the festival winner, and the average runtime of the top three films.",
+      "date": "2026-12-31T13:26:25Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20261231-132611",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 56.2,
+      "cast": "data-20261231-132611/data-20261231-132611.cast",
+      "script": "data-20261231-132611/data-20261231-132611.txt",
+      "gif": "data-20261231-132611/data-20261231-132611.gif",
+      "thumb": "data-20261231-132611/data-20261231-132611.png",
+      "outputs": [
+        "data-20261231-132611/data-20261231-132611-films.json",
+        "data-20261231-132611/data-20261231-132611-rank_films.py"
+      ],
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261231-132611/data-20261231-132611.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261231-132611/data-20261231-132611.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261231-132611/data-20261231-132611.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20261231-132611/data-20261231-132611.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/data-20261231-132611/data-20261231-132611-films.json",
+        "https://raw.githubusercontent.com/superinference/demos/main/data-20261231-132611/data-20261231-132611-rank_films.py"
+      ]
+    },
+    {
+      "id": "algorithms-20261231-132516",
+      "title": "Bloom Filter Membership Demo",
+      "description": "Implements a Bloom filter from scratch with a bit array and multiple hash functions, then runs a small worked example to show zero false negatives alongside a few false positives and how bit-array size affects the false-positive rate.",
+      "date": "2026-12-31T13:25:28Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20261231-132516",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "cols": 100,
+      "rows": 30,
+      "duration": 28.4,
+      "cast": "algorithms-20261231-132516/algorithms-20261231-132516.cast",
+      "script": "algorithms-20261231-132516/algorithms-20261231-132516.txt",
+      "gif": "algorithms-20261231-132516/algorithms-20261231-132516.gif",
+      "thumb": "algorithms-20261231-132516/algorithms-20261231-132516.png",
+      "outputs": [
+        "algorithms-20261231-132516/algorithms-20261231-132516-bloom_filter.py"
+      ],
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261231-132516/algorithms-20261231-132516.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261231-132516/algorithms-20261231-132516.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261231-132516/algorithms-20261231-132516.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261231-132516/algorithms-20261231-132516.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20261231-132516/algorithms-20261231-132516-bloom_filter.py"
+      ]
+    },
+    {
+      "id": "testing-20261231-132334",
+      "title": "Dice Expression Parser",
+      "description": "Builds a deterministic parser for tabletop dice expressions and verifies valid inputs, whitespace, modifiers, and malformed notation with focused tests.",
+      "date": "2026-12-31T13:23:48Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20261231-132334",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 52.3,
+      "cast": "testing-20261231-132334/testing-20261231-132334.cast",
+      "script": "testing-20261231-132334/testing-20261231-132334.txt",
+      "gif": "testing-20261231-132334/testing-20261231-132334.gif",
+      "thumb": "testing-20261231-132334/testing-20261231-132334.png",
+      "outputs": [
+        "testing-20261231-132334/testing-20261231-132334-dice_expression.py",
+        "testing-20261231-132334/testing-20261231-132334-test_dice_expression.py"
+      ],
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261231-132334/testing-20261231-132334.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261231-132334/testing-20261231-132334.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261231-132334/testing-20261231-132334.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20261231-132334/testing-20261231-132334.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/testing-20261231-132334/testing-20261231-132334-dice_expression.py",
+        "https://raw.githubusercontent.com/superinference/demos/main/testing-20261231-132334/testing-20261231-132334-test_dice_expression.py"
+      ]
+    },
+    {
+      "id": "refactoring-20261231-132148",
+      "title": "Optimize DNA Motif Scanner",
+      "description": "This demo starts with a slow repeated-scan DNA motif finder and refactors it into a single-pass indexed approach. It runs both versions on the same tiny sequence, diffs their match reports, and prints a concise unchanged-results confirmation.",
+      "date": "2026-12-31T13:22:03Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20261231-132148",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 56.9,
+      "cast": "refactoring-20261231-132148/refactoring-20261231-132148.cast",
+      "script": "refactoring-20261231-132148/refactoring-20261231-132148.txt",
+      "gif": "refactoring-20261231-132148/refactoring-20261231-132148.gif",
+      "thumb": "refactoring-20261231-132148/refactoring-20261231-132148.png",
+      "outputs": [
+        "refactoring-20261231-132148/refactoring-20261231-132148-fast_results.txt",
+        "refactoring-20261231-132148/refactoring-20261231-132148-slow_results.txt",
+        "refactoring-20261231-132148/refactoring-20261231-132148-motif_scan.py"
+      ],
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261231-132148/refactoring-20261231-132148.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261231-132148/refactoring-20261231-132148.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261231-132148/refactoring-20261231-132148.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261231-132148/refactoring-20261231-132148.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261231-132148/refactoring-20261231-132148-fast_results.txt",
+        "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261231-132148/refactoring-20261231-132148-slow_results.txt",
+        "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20261231-132148/refactoring-20261231-132148-motif_scan.py"
+      ]
+    },
+    {
+      "id": "debugging-20261231-132015",
+      "title": "Fix SQL Injection Search",
+      "description": "The demo builds a tiny user-search program with an SQL injection flaw, exposes it using a malicious search term, then diagnoses and fixes the query with parameters. It prints the expected and actual match counts before the fix, then reruns the same input and prints the corrected result.",
+      "date": "2026-12-31T13:20:33Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20261231-132015",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 47.0,
+      "cast": "debugging-20261231-132015/debugging-20261231-132015.cast",
+      "script": "debugging-20261231-132015/debugging-20261231-132015.txt",
+      "gif": "debugging-20261231-132015/debugging-20261231-132015.gif",
+      "thumb": "debugging-20261231-132015/debugging-20261231-132015.png",
+      "outputs": [
+        "debugging-20261231-132015/debugging-20261231-132015-user_search.py"
+      ],
+      "badges": [
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261231-132015/debugging-20261231-132015.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261231-132015/debugging-20261231-132015.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261231-132015/debugging-20261231-132015.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261231-132015/debugging-20261231-132015.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/debugging-20261231-132015/debugging-20261231-132015-user_search.py"
+      ]
+    },
     {
       "id": "blender-20261230-203519",
       "title": "A Menina of Madrid, modelled in Blender from photos",

@@ -1,0 +1,78 @@
+{
+  "festival": "Harborlight Indie Shorts Festival",
+  "jury": ["Ada Lindqvist", "Bruno Adeyemi", "Chloe Marchetti"],
+  "films": [
+    {
+      "title": "Paper Lanterns",
+      "director": "Mira Okafor",
+      "runtime_minutes": 14,
+      "scores": {"Ada Lindqvist": 8.5, "Bruno Adeyemi": 9.0, "Chloe Marchetti": 8.0}
+    },
+    {
+      "title": "The Last Bus to Kestrel",
+      "director": "Jonas Veldt",
+      "runtime_minutes": 22,
+      "scores": {"Ada Lindqvist": 7.0, "Bruno Adeyemi": 8.0, "Chloe Marchetti": 6.5}
+    },
+    {
+      "title": "Salt & Static",
+      "director": "Priya Raghunathan",
+      "runtime_minutes": 11,
+      "scores": {"Ada Lindqvist": 9.0, "Bruno Adeyemi": 8.5, "Chloe Marchetti": 9.5}
+    },
+    {
+      "title": "Mothlight Hours",
+      "director": "Tomas Ferreira",
+      "runtime_minutes": 18,
+      "scores": {"Ada Lindqvist": 6.5, "Bruno Adeyemi": 7.5, "Chloe Marchetti": 7.0}
+    },
+    {
+      "title": "Tiny Revolutions",
+      "director": "Hana Sato",
+      "runtime_minutes": 9,
+      "scores": {"Ada Lindqvist": 8.0, "Bruno Adeyemi": 7.5, "Chloe Marchetti": 8.5}
+    },
+    {
+      "title": "Dirt Road Sonata",
+      "director": "Elliot Marchetti",
+      "runtime_minutes": 25,
+      "scores": {"Ada Lindqvist": 7.5, "Bruno Adeyemi": 6.5, "Chloe Marchetti": 7.0}
+    },
+    {
+      "title": "Glasshouse",
+      "director": "Amara Deng",
+      "runtime_minutes": 16,
+      "scores": {"Ada Lindqvist": 8.0, "Bruno Adeyemi": 8.5, "Chloe Marchetti": 7.5}
+    },
+    {
+      "title": "After the Floodlights",
+      "director": "Sienna Park",
+      "runtime_minutes": 20,
+      "scores": {"Ada Lindqvist": 9.5, "Bruno Adeyemi": 9.0, "Chloe Marchetti": 9.5}
+    },
+    {
+      "title": "Cicada Summer",
+      "director": "Rafael Nunez",
+      "runtime_minutes": 13,
+      "scores": {"Ada Lindqvist": 6.0, "Bruno Adeyemi": 7.0, "Chloe Marchetti": 6.5}
+    },
+    {
+      "title": "The Quiet Hours",
+      "director": "Ingrid Halvorsen",
+      "runtime_minutes": 15,
+      "scores": {"Ada Lindqvist": 8.5, "Bruno Adeyemi": 7.5, "Chloe Marchetti": 8.0}
+    },
+    {
+      "title": "Neon Orchard",
+      "director": "Kenji Nakamura",
+      "runtime_minutes": 12,
+      "scores": {"Ada Lindqvist": 7.0, "Bruno Adeyemi": 6.5, "Chloe Marchetti": 7.5}
+    },
+    {
+      "title": "Frost on the Window",
+      "director": "Lucia Herrera",
+      "runtime_minutes": 17,
+      "scores": {"Ada Lindqvist": 9.0, "Bruno Adeyemi": 8.5, "Chloe Marchetti": 9.0}
+    }
+  ]
+}

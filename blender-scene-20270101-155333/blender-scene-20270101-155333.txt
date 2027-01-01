@@ -1,0 +1,2 @@
+Be creative: invent your own demo of what you can do in Blender. Pick an idea that would surprise someone watching, not the first one that comes to mind: it could be a mechanism, a place, a printable object, a character, a piece of science or anything else. Say what you chose and why it is a good showcase, then build it, check your own render and improve it, in three rounds at most. Export the result as renders/scene.stl, save scene.blend and render it to renders/scene.png, 1600x1000, with Cycles.
+@show-mcp

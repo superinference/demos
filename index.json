@@ -1,7 +1,570 @@
 {
-  "generated": "2026-12-31T14:16:15Z",
+  "generated": "2027-01-01T16:36:28Z",
   "repo": "superinference/demos",
   "demos": [
+    {
+      "id": "skills-20270101-162641",
+      "title": "Impeccable Ferry Departures Board",
+      "description": "AMI uses the Impeccable skill to transform a plain ferry timetable into a polished, accessible departures board with readable times, clear status labels, and responsive styling.",
+      "date": "2027-01-01T16:27:16Z",
+      "categories": [
+        "Skills"
+      ],
+      "scene": "skills-20270101-162641",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 123.3,
+      "cast": "skills-20270101-162641/skills-20270101-162641.cast",
+      "script": "skills-20270101-162641/skills-20270101-162641.txt",
+      "gif": "skills-20270101-162641/skills-20270101-162641.gif",
+      "thumb": "skills-20270101-162641/skills-20270101-162641.png",
+      "outputs": [
+        "skills-20270101-162641/skills-20270101-162641-index.html"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "impeccable",
+          "label": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        },
+        {
+          "kind": "language",
+          "name": "html",
+          "label": "HTML"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162641/skills-20270101-162641.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162641/skills-20270101-162641.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162641/skills-20270101-162641.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162641/skills-20270101-162641.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162641/skills-20270101-162641-index.html"
+      ]
+    },
+    {
+      "id": "skills-20270101-162358",
+      "title": "Cognitive Runbook for Disk Usage",
+      "description": "Create a tiny disk-usage CLI and a symptom-first troubleshooting runbook using cognitive document design.",
+      "date": "2027-01-01T16:24:20Z",
+      "categories": [
+        "Skills"
+      ],
+      "scene": "skills-20270101-162358",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 68.7,
+      "cast": "skills-20270101-162358/skills-20270101-162358.cast",
+      "script": "skills-20270101-162358/skills-20270101-162358.txt",
+      "gif": "skills-20270101-162358/skills-20270101-162358.gif",
+      "thumb": "skills-20270101-162358/skills-20270101-162358.png",
+      "outputs": [
+        "skills-20270101-162358/skills-20270101-162358-TROUBLESHOOTING.md",
+        "skills-20270101-162358/skills-20270101-162358-dir_size.py"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "skill",
+          "name": "cognitive-doc-design",
+          "label": "Cognitive Doc Design",
+          "url": "https://github.com/ccamacho/gentle-ai",
+          "source": "Gentle-AI"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162358/skills-20270101-162358.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162358/skills-20270101-162358.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162358/skills-20270101-162358.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162358/skills-20270101-162358.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162358/skills-20270101-162358-TROUBLESHOOTING.md",
+        "https://raw.githubusercontent.com/superinference/demos/main/skills-20270101-162358/skills-20270101-162358-dir_size.py"
+      ]
+    },
+    {
+      "id": "sessions-20270101-162045",
+      "title": "Resume Word Counter Reading Time",
+      "description": "Resume the existing command-line word counter and add an optional reading-time estimate based on a clear words-per-minute rate. Run it on a tiny local input, then finish with a two-line summary of the project and this session’s change.",
+      "date": "2027-01-01T16:21:04Z",
+      "categories": [
+        "Sessions"
+      ],
+      "scene": "sessions-20270101-162045",
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 50.5,
+      "cast": "sessions-20270101-162045/sessions-20270101-162045.cast",
+      "script": "sessions-20270101-162045/sessions-20270101-162045.txt",
+      "gif": "sessions-20270101-162045/sessions-20270101-162045.gif",
+      "thumb": "sessions-20270101-162045/sessions-20270101-162045.png",
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "session-resume",
+          "label": "session-resume"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20270101-162045/sessions-20270101-162045.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20270101-162045/sessions-20270101-162045.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20270101-162045/sessions-20270101-162045.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/sessions-20270101-162045/sessions-20270101-162045.txt"
+    },
+    {
+      "id": "blender-scene-20270101-155333",
+      "title": "AMI invents and builds its own 3D scene in Blender",
+      "description": "With no reference pictures, AMI decides what to make, builds it in Blender over MCP, checks its own render, and exports an STL.",
+      "date": "2027-01-01T15:53:33Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "blender-scene-20270101-155333",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 68.9,
+      "cast": "blender-scene-20270101-155333/blender-scene-20270101-155333.cast",
+      "script": "blender-scene-20270101-155333/blender-scene-20270101-155333.txt",
+      "gif": null,
+      "thumb": "blender-scene-20270101-155333/blender-scene-20270101-155333.png",
+      "outputs": [
+        "blender-scene-20270101-155333/blender-scene-20270101-155333-scene.png",
+        "blender-scene-20270101-155333/blender-scene-20270101-155333-scene.stl",
+        "blender-scene-20270101-155333/blender-scene-20270101-155333-scene.blend",
+        "blender-scene-20270101-155333/blender-scene-20270101-155333-preview.png",
+        "blender-scene-20270101-155333/blender-scene-20270101-155333-preview2.png",
+        "blender-scene-20270101-155333/blender-scene-20270101-155333-preview3.png"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "blender",
+          "label": "Blender",
+          "url": "https://www.blender.org/lab/mcp-server/"
+        },
+        {
+          "kind": "skill",
+          "name": "blender",
+          "label": "Blender"
+        },
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333.cast",
+      "gifUrl": null,
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333-scene.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333-scene.stl",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333-scene.blend",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333-preview.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333-preview2.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-scene-20270101-155333/blender-scene-20270101-155333-preview3.png"
+      ]
+    },
+    {
+      "id": "blender-community-20270101-154422",
+      "title": "AMI invents a 3D scene with MCP for Blender",
+      "description": "Using the community MCP for Blender server, AMI decides what to make, builds it, looks at it from several angles, and exports an STL.",
+      "date": "2027-01-01T15:44:22Z",
+      "categories": [
+        "MCP"
+      ],
+      "scene": "blender-community-20270101-154422",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 62.0,
+      "cast": "blender-community-20270101-154422/blender-community-20270101-154422.cast",
+      "script": "blender-community-20270101-154422/blender-community-20270101-154422.txt",
+      "gif": null,
+      "thumb": "blender-community-20270101-154422/blender-community-20270101-154422.png",
+      "outputs": [
+        "blender-community-20270101-154422/blender-community-20270101-154422-scene.png",
+        "blender-community-20270101-154422/blender-community-20270101-154422-scene.stl",
+        "blender-community-20270101-154422/blender-community-20270101-154422-scene.blend",
+        "blender-community-20270101-154422/blender-community-20270101-154422-preview.png"
+      ],
+      "badges": [
+        {
+          "kind": "mcp",
+          "name": "blender",
+          "label": "Blender",
+          "url": "https://www.blender.org/lab/mcp-server/"
+        },
+        {
+          "kind": "mcp",
+          "name": "blender_community",
+          "label": "MCP for Blender",
+          "url": "https://github.com/ahujasid/mcp-for-blender"
+        },
+        {
+          "kind": "skill",
+          "name": "blender",
+          "label": "Blender"
+        },
+        {
+          "kind": "skill",
+          "name": "mcp-for-blender",
+          "label": "MCP for Blender"
+        },
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        },
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20270101-154422/blender-community-20270101-154422.cast",
+      "gifUrl": null,
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20270101-154422/blender-community-20270101-154422.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20270101-154422/blender-community-20270101-154422.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20270101-154422/blender-community-20270101-154422-scene.png",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20270101-154422/blender-community-20270101-154422-scene.stl",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20270101-154422/blender-community-20270101-154422-scene.blend",
+        "https://raw.githubusercontent.com/superinference/demos/main/blender-community-20270101-154422/blender-community-20270101-154422-preview.png"
+      ]
+    },
+    {
+      "id": "miscellaneous-20270101-152213",
+      "title": "Museum Label Detective",
+      "description": "Build a tiny provenance auditor that follows a museum object's ownership history and reveals gaps and overlaps. The demo finishes with a readable timeline and audit summary.",
+      "date": "2027-01-01T15:22:35Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "scene": "miscellaneous-20270101-152213",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 48.4,
+      "cast": "miscellaneous-20270101-152213/miscellaneous-20270101-152213.cast",
+      "script": "miscellaneous-20270101-152213/miscellaneous-20270101-152213.txt",
+      "gif": "miscellaneous-20270101-152213/miscellaneous-20270101-152213.gif",
+      "thumb": "miscellaneous-20270101-152213/miscellaneous-20270101-152213.png",
+      "outputs": [
+        "miscellaneous-20270101-152213/miscellaneous-20270101-152213-museum_audit.py"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20270101-152213/miscellaneous-20270101-152213.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20270101-152213/miscellaneous-20270101-152213.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20270101-152213/miscellaneous-20270101-152213.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20270101-152213/miscellaneous-20270101-152213.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/miscellaneous-20270101-152213/miscellaneous-20270101-152213-museum_audit.py"
+      ]
+    },
+    {
+      "id": "multimedia-20270101-151905",
+      "title": "Ranger Station Readout",
+      "description": "AMI inspects two downloaded images to produce a concise ranger-station brief. It reads the chart’s bar values, answers a comparison question, and describes only what is visibly present in the landscape image.",
+      "date": "2027-01-01T15:19:26Z",
+      "categories": [
+        "Multimedia"
+      ],
+      "scene": "multimedia-20270101-151905",
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "cols": 100,
+      "rows": 30,
+      "duration": 35.4,
+      "cast": "multimedia-20270101-151905/multimedia-20270101-151905.cast",
+      "script": "multimedia-20270101-151905/multimedia-20270101-151905.txt",
+      "gif": "multimedia-20270101-151905/multimedia-20270101-151905.gif",
+      "thumb": "multimedia-20270101-151905/multimedia-20270101-151905.png",
+      "outputs": [
+        "multimedia-20270101-151905/multimedia-20270101-151905-landscape.webp"
+      ],
+      "badges": [
+        {
+          "kind": "capability",
+          "name": "images",
+          "label": "Images"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20270101-151905/multimedia-20270101-151905.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20270101-151905/multimedia-20270101-151905.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20270101-151905/multimedia-20270101-151905.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20270101-151905/multimedia-20270101-151905.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/multimedia-20270101-151905/multimedia-20270101-151905-landscape.webp"
+      ]
+    },
+    {
+      "id": "data-20270101-151704",
+      "title": "Recording Studio Double-Booking Detector",
+      "description": "AMI creates a fictional recording studio schedule and detects overlapping sessions. It prints a conflict report showing which artists are affected and how many minutes overlap.",
+      "date": "2027-01-01T15:17:25Z",
+      "categories": [
+        "Data"
+      ],
+      "scene": "data-20270101-151704",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 58.6,
+      "cast": "data-20270101-151704/data-20270101-151704.cast",
+      "script": "data-20270101-151704/data-20270101-151704.txt",
+      "gif": "data-20270101-151704/data-20270101-151704.gif",
+      "thumb": "data-20270101-151704/data-20270101-151704.png",
+      "outputs": [
+        "data-20270101-151704/data-20270101-151704-sessions.csv",
+        "data-20270101-151704/data-20270101-151704-conflicts.py"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20270101-151704/data-20270101-151704.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20270101-151704/data-20270101-151704.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20270101-151704/data-20270101-151704.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/data-20270101-151704/data-20270101-151704.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/data-20270101-151704/data-20270101-151704-sessions.csv",
+        "https://raw.githubusercontent.com/superinference/demos/main/data-20270101-151704/data-20270101-151704-conflicts.py"
+      ]
+    },
+    {
+      "id": "algorithms-20270101-151537",
+      "title": "Largest Rectangle in a Skyline",
+      "description": "A monotonic stack finds the widest usable span at each building height. The demo highlights the maximum-area rectangle in a six-building ASCII skyline.",
+      "date": "2027-01-01T15:15:54Z",
+      "categories": [
+        "Algorithms"
+      ],
+      "scene": "algorithms-20270101-151537",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "cols": 100,
+      "rows": 30,
+      "duration": 40.5,
+      "cast": "algorithms-20270101-151537/algorithms-20270101-151537.cast",
+      "script": "algorithms-20270101-151537/algorithms-20270101-151537.txt",
+      "gif": "algorithms-20270101-151537/algorithms-20270101-151537.gif",
+      "thumb": "algorithms-20270101-151537/algorithms-20270101-151537.png",
+      "outputs": [
+        "algorithms-20270101-151537/algorithms-20270101-151537-histogram.py"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20270101-151537/algorithms-20270101-151537.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20270101-151537/algorithms-20270101-151537.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20270101-151537/algorithms-20270101-151537.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20270101-151537/algorithms-20270101-151537.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/algorithms-20270101-151537/algorithms-20270101-151537-histogram.py"
+      ]
+    },
+    {
+      "id": "testing-20270101-151353",
+      "title": "Meeting Time Slot Merger",
+      "description": "Build a utility that merges overlapping meeting intervals, then verify boundary cases with a focused test suite.",
+      "date": "2027-01-01T15:14:13Z",
+      "categories": [
+        "Testing"
+      ],
+      "scene": "testing-20270101-151353",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 45.8,
+      "cast": "testing-20270101-151353/testing-20270101-151353.cast",
+      "script": "testing-20270101-151353/testing-20270101-151353.txt",
+      "gif": "testing-20270101-151353/testing-20270101-151353.gif",
+      "thumb": "testing-20270101-151353/testing-20270101-151353.png",
+      "outputs": [
+        "testing-20270101-151353/testing-20270101-151353-meeting_intervals.py",
+        "testing-20270101-151353/testing-20270101-151353-test_meeting_intervals.py"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20270101-151353/testing-20270101-151353.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20270101-151353/testing-20270101-151353.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20270101-151353/testing-20270101-151353.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/testing-20270101-151353/testing-20270101-151353.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/testing-20270101-151353/testing-20270101-151353-meeting_intervals.py",
+        "https://raw.githubusercontent.com/superinference/demos/main/testing-20270101-151353/testing-20270101-151353-test_meeting_intervals.py"
+      ]
+    },
+    {
+      "id": "refactoring-20270101-151102",
+      "title": "Streamline Birdwatching Tallies",
+      "description": "Refactor a birdwatching report that repeatedly scans sightings into a single-pass tally. Compare the complete reports before and after to prove the results are unchanged.",
+      "date": "2027-01-01T15:11:25Z",
+      "categories": [
+        "Refactoring"
+      ],
+      "scene": "refactoring-20270101-151102",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "cols": 100,
+      "rows": 30,
+      "duration": 97.1,
+      "cast": "refactoring-20270101-151102/refactoring-20270101-151102.cast",
+      "script": "refactoring-20270101-151102/refactoring-20270101-151102.txt",
+      "gif": "refactoring-20270101-151102/refactoring-20270101-151102.gif",
+      "thumb": "refactoring-20270101-151102/refactoring-20270101-151102.png",
+      "outputs": [
+        "refactoring-20270101-151102/refactoring-20270101-151102-bird_report_after.txt",
+        "refactoring-20270101-151102/refactoring-20270101-151102-bird_report_before.txt",
+        "refactoring-20270101-151102/refactoring-20270101-151102-bird_report.py"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "capability",
+          "name": "task-tracking",
+          "label": "Task tracking"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20270101-151102/refactoring-20270101-151102.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20270101-151102/refactoring-20270101-151102.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20270101-151102/refactoring-20270101-151102.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20270101-151102/refactoring-20270101-151102.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20270101-151102/refactoring-20270101-151102-bird_report_after.txt",
+        "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20270101-151102/refactoring-20270101-151102-bird_report_before.txt",
+        "https://raw.githubusercontent.com/superinference/demos/main/refactoring-20270101-151102/refactoring-20270101-151102-bird_report.py"
+      ]
+    },
+    {
+      "id": "debugging-20270101-150924",
+      "title": "Fix the Audio Peak Meter",
+      "description": "A tiny Python peak meter misses the loudest sample because it compares signed values instead of magnitudes. AMI shows the mismatch, fixes the calculation, and reruns the same check.",
+      "date": "2027-01-01T15:09:45Z",
+      "categories": [
+        "Debugging"
+      ],
+      "scene": "debugging-20270101-150924",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "cols": 100,
+      "rows": 30,
+      "duration": 44.3,
+      "cast": "debugging-20270101-150924/debugging-20270101-150924.cast",
+      "script": "debugging-20270101-150924/debugging-20270101-150924.txt",
+      "gif": "debugging-20270101-150924/debugging-20270101-150924.gif",
+      "thumb": "debugging-20270101-150924/debugging-20270101-150924.png",
+      "outputs": [
+        "debugging-20270101-150924/debugging-20270101-150924-peak_meter.py"
+      ],
+      "badges": [
+        {
+          "kind": "skill",
+          "name": "coding-discipline",
+          "label": "coding-discipline"
+        },
+        {
+          "kind": "language",
+          "name": "python",
+          "label": "Python"
+        }
+      ],
+      "castUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20270101-150924/debugging-20270101-150924.cast",
+      "gifUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20270101-150924/debugging-20270101-150924.gif",
+      "thumbUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20270101-150924/debugging-20270101-150924.png",
+      "scriptUrl": "https://raw.githubusercontent.com/superinference/demos/main/debugging-20270101-150924/debugging-20270101-150924.txt",
+      "outputUrls": [
+        "https://raw.githubusercontent.com/superinference/demos/main/debugging-20270101-150924/debugging-20270101-150924-peak_meter.py"
+      ]
+    },
     {
       "id": "skills-20261231-140552",
       "title": "Impeccable Pricing Table Restyle",

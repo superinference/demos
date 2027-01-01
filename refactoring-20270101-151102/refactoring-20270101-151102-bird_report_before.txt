@@ -1,0 +1,9 @@
+Species	Count	Earliest sighting
+American Robin	158	2027-01-01 18:44
+Barn Swallow	150	2027-01-01 07:56
+Blue Jay	157	2027-01-01 13:46
+European Starling	151	2027-01-01 00:57
+House Sparrow	144	2027-01-01 04:58
+Mourning Dove	138	2027-01-01 01:40
+Northern Cardinal	164	2027-01-01 04:03
+Red-winged Blackbird	138	2027-01-01 00:58

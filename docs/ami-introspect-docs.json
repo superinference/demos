@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "generatedFrom": "ami --introspect",
   "schemaVersion": 2,
-  "dimensionCount": 225,
+  "dimensionCount": 229,
   "commands": [
     {
       "name": "quit",
@@ -2343,6 +2343,21 @@
       ]
     },
     {
+      "id": "blender",
+      "name": "blender MCP server (via the blender skill)",
+      "kind": "skill-mcp",
+      "description": "Build and render 3D scenes in Blender through Blender Lab's MCP server: model objects from reference images, set materials, lights and cameras, render stills and turntables, and inspect .blend files. Use when the user asks for a 3D model, a render, a Blender scene, or wants something in pictures turned into 3D.",
+      "skill": "blender",
+      "server": {
+        "name": "blender",
+        "image": "ami-blender-mcp",
+        "runtime": null,
+        "builtFromSkill": true,
+        "workspace": "/work"
+      },
+      "toolPattern": "mcp__blender__*"
+    },
+    {
       "id": "browser",
       "name": "browser MCP server (via the browser-automation skill)",
       "kind": "skill-mcp",
@@ -2351,9 +2366,26 @@
       "server": {
         "name": "browser",
         "image": null,
-        "runtime": null
+        "runtime": null,
+        "builtFromSkill": false,
+        "workspace": null
       },
       "toolPattern": "mcp__browser__*"
+    },
+    {
+      "id": "blender_community",
+      "name": "blender_community MCP server (via the mcp-for-blender skill)",
+      "kind": "skill-mcp",
+      "description": "Drive Blender through the community MCP for Blender server (ahujasid), which adds viewport captures to check work from several angles. Use when the user asks for MCP for Blender by name; for other Blender work use the blender skill.",
+      "skill": "mcp-for-blender",
+      "server": {
+        "name": "blender_community",
+        "image": "ami-mcp-for-blender",
+        "runtime": null,
+        "builtFromSkill": true,
+        "workspace": "/work"
+      },
+      "toolPattern": "mcp__blender_community__*"
     },
     {
       "id": "kali",
@@ -2364,7 +2396,9 @@
       "server": {
         "name": "kali",
         "image": "docker.io/cyberillo/kali-mcp-server:latest",
-        "runtime": "auto"
+        "runtime": "auto",
+        "builtFromSkill": false,
+        "workspace": null
       },
       "toolPattern": "mcp__kali__*"
     }
@@ -4193,11 +4227,13 @@
             "accounts/fireworks/models/glm-5p3",
             "accounts/fireworks/models/glm-5p3-flash",
             "accounts/fireworks/models/glm-5p3-spot",
+            "accounts/fireworks/models/glm-5p4",
             "accounts/fireworks/models/gpt-oss-20b",
             "accounts/fireworks/models/gpt-oss-safeguard-120b",
             "accounts/fireworks/models/gpt-oss-safeguard-20b",
             "accounts/fireworks/models/hermes-2-pro-mistral-7b",
             "accounts/fireworks/models/hy4-flash",
+            "accounts/fireworks/models/hy4p1-flash",
             "accounts/fireworks/models/inkling-2-mini",
             "accounts/fireworks/models/inkling-2-small",
             "accounts/fireworks/models/internvl3-38b",
@@ -4212,6 +4248,7 @@
             "accounts/fireworks/models/kimi-k2p5",
             "accounts/fireworks/models/kimi-k3",
             "accounts/fireworks/models/kimi-k3p1-pro",
+            "accounts/fireworks/models/kimi-k3p2-flash",
             "accounts/fireworks/models/llama-v2-13b",
             "accounts/fireworks/models/llama-v2-13b-chat",
             "accounts/fireworks/models/llama-v2-70b",
@@ -4266,6 +4303,7 @@
             "accounts/fireworks/models/muse-spark-open",
             "accounts/fireworks/models/mythomax-l2-13b",
             "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
+            "accounts/fireworks/models/nemotron-3p5-super-vl",
             "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
             "accounts/fireworks/models/nemotron-nano-v2-12b-vl",
             "accounts/fireworks/models/nous-capybara-7b-v1p9",
@@ -4366,6 +4404,7 @@
             "accounts/fireworks/models/toppy-m-7b",
             "accounts/fireworks/models/ultramarine-1-flash",
             "accounts/fireworks/models/ultramarine-1-flash-us",
+            "accounts/fireworks/models/ultramarine-1p5-flash",
             "accounts/fireworks/models/yi-34b",
             "accounts/fireworks/models/yi-34b-200k-capybara",
             "accounts/fireworks/models/yi-34b-chat",
@@ -4405,6 +4444,7 @@
             "accounts/fireworks/routers/glm-5p3-spot",
             "accounts/fireworks/routers/glm-5p3-us",
             "accounts/fireworks/routers/glm-5p3-us-spot",
+            "accounts/fireworks/routers/glm-5p4-spot",
             "accounts/fireworks/routers/glm-fast-latest",
             "accounts/fireworks/routers/glm-flash-latest",
             "accounts/fireworks/routers/glm-latest",
@@ -4415,14 +4455,19 @@
             "accounts/fireworks/routers/kimi-k3-spot",
             "accounts/fireworks/routers/kimi-k3-us",
             "accounts/fireworks/routers/kimi-k3-us-spot",
+            "accounts/fireworks/routers/kimi-k3p1-pro-flex",
             "accounts/fireworks/routers/kimi-k3p1-pro-spot",
             "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
             "accounts/fireworks/routers/kimi-k3p1-pro-us",
             "accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+            "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+            "accounts/fireworks/routers/kimi-k3p2-flash-spot",
+            "accounts/fireworks/routers/kimi-k3p2-flash-us",
             "accounts/fireworks/routers/kimi-latest",
             "accounts/fireworks/routers/minimax-latest",
             "accounts/fireworks/routers/minimax-m3p1-flash-spot",
             "accounts/fireworks/routers/muse-spark-open-spot",
+            "accounts/fireworks/routers/muse-spark-open-ultrafast",
             "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
             "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
             "accounts/fireworks/routers/qwen-max-latest",
@@ -4456,7 +4501,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/fireworks_ai",
           "litellmChatCompletions": true,
-          "description": "AI provider 'fireworks' (API key env: FIREWORKS_API_KEY): 338 built-in model(s), native SDK."
+          "description": "AI provider 'fireworks' (API key env: FIREWORKS_API_KEY): 349 built-in model(s), native SDK."
         },
         {
           "id": "perplexity",
@@ -4476,6 +4521,7 @@
             "anthropic/claude-opus-4-8",
             "anthropic/claude-opus-5",
             "anthropic/claude-opus-5-5",
+            "anthropic/claude-opus-5-6",
             "anthropic/claude-sonnet-4-5",
             "anthropic/claude-sonnet-4-6",
             "anthropic/claude-sonnet-5",
@@ -4497,6 +4543,7 @@
             "google/gemini-4-carbon",
             "google/gemini-4-hydrogen",
             "google/gemini-4-neon",
+            "google/gemini-helium",
             "llama-2-70b-chat",
             "llama-3.1-70b-instruct",
             "llama-3.1-8b-instruct",
@@ -4522,11 +4569,13 @@
             "openai/gpt-6.1-terra",
             "openai/gpt-6.2-astra",
             "openai/gpt-6.2-sol",
+            "openai/gpt-6.3-astra",
             "perplexity/deepseek-v4-flash-0731",
             "perplexity/deepseek-v4-pro-0813",
             "perplexity/glm-5.2",
             "perplexity/glm-5.3",
             "perplexity/glm-5.3-flash",
+            "perplexity/hydra-1-flash",
             "perplexity/kimi-k2.7-code",
             "perplexity/kimi-k3",
             "perplexity/nemotron-3-ultra-550b-a55b",
@@ -4568,7 +4617,7 @@
           ],
           "litellmDocsUrl": "https://docs.litellm.ai/docs/providers/perplexity",
           "litellmChatCompletions": true,
-          "description": "AI provider 'perplexity' (API key env: PERPLEXITY_API_KEY): 93 built-in model(s), OpenAI-compatible."
+          "description": "AI provider 'perplexity' (API key env: PERPLEXITY_API_KEY): 97 built-in model(s), OpenAI-compatible."
         },
         {
           "id": "deepinfra",
@@ -5194,6 +5243,7 @@
             "google.gemma-3-12b-it",
             "google.gemma-3-27b-it",
             "google.gemma-3-4b-it",
+            "in.anthropic.claude-haiku-4-5-20251001-v1:0",
             "in.anthropic.claude-haiku-5-5",
             "in.anthropic.claude-opus-5",
             "in.anthropic.claude-sonnet-5",
@@ -5370,7 +5420,7 @@
             "bedrock",
             "anthropic"
           ],
-          "description": "AI provider 'amazon-bedrock' (API key env: AWS_ACCESS_KEY_ID): 326 built-in model(s), OpenAI-compatible."
+          "description": "AI provider 'amazon-bedrock' (API key env: AWS_ACCESS_KEY_ID): 327 built-in model(s), OpenAI-compatible."
         },
         {
           "id": "anthropic-vertex",
@@ -7449,7 +7499,7 @@
         {
           "name": "config",
           "summary": "Reads, changes or validates AMI settings.",
-          "description": "Read or update AMI configuration. Use action=\"get\" [key] to read, action=\"set\" key=<name> value=<value> to write, or action=\"validate\" to check the config file against the schema (lists every bad value/unknown key + valid keys). Omit value to read a setting; include value to write it. Set value to \"default\" to reset a key to its built-in default.\n## Storage scope\nscope=\"project\" (default) reads/writes the project store .ami/config.json (this repo only); scope=\"global\" reads/writes the user-global store ~/.ami/config.json (applies to every project). Choose \"global\" for machine-wide preferences, \"project\" for repo-specific settings.\nSupported settings:\n  - model (string): Override the default model (e.g. \"claude-opus-4-8\", \"gpt-4o\").\n  - provider (string) [anthropic | openai | google | openrouter | vertex | bedrock]: LLM provider id (e.g. \"anthropic\", \"openai\", \"google\").\n  - baseUrl (string): Override the provider base URL (OpenAI-compatible endpoints).\n  - permissionMode (string) [ask | auto-allow | deny-all]: Default permission mode for tool usage (security-sensitive).\n  - thinkingLevel (string) [off | low | medium | high | max]: Extended-thinking level.\n  - maxEffortLevel (string) [low | medium | high | xhigh | max]: Cap on the reasoning-effort scale for agents/code review.\n  - fallbackModel (string): Model to fall back to on provider errors.\n  - compactionModel (string): Model used for context compaction.\n  - maxTurns (number): Maximum agentic turns before the session stops.\n  - tokenBudget (number): Session token budget.\n  - maxBudgetUsd (number): Hard USD spend cap; the session stops when exceeded.\n  - skill (string): Default skill/stance to activate.\n  - cacheTtl (string) [5m | 1h]: Anthropic prompt-cache TTL.\n  - safeMode (boolean) [true | false]: Skip untrusted project-local hooks/MCP/memory/skills.\n  - deferTools (boolean) [true | false]: Defer long-tail tools until tool_search loads them.\n  - maxWebSearchesPerSession (number): Session-wide cap on web_search tool calls.\n  - bashOutputMaxChars (number): Cap (chars) on inline bash stdout before it is spilled.\n  - taskOutputMaxChars (number): Cap (chars) on inline background task output before spill.\n  - toolOutputMaxChars (number): Global default cap (chars) on a tool result (web_fetch, PDF, …) before spill; AMI_TOOL_OUTPUT_MAX_CHARS overrides.\n  - statusLine (string): Shell command whose stdout renders as a custom status line.\n  - superinference.enforcing (boolean) [true | false]: Enforce the SuperInference reflection gate.\n  - superinference.useLLMCritic (boolean) [true | false]: Use an LLM critic in the SuperInference gate.\n\n## Model\nSet the \"model\" key to a provider model id, or one of these aliases, or \"default\" to use the built-in default. `/model list` shows every id; a few per provider:\n  - openai: gpt-6-luna, gpt-5.6-luna, codex-auto-review, gpt-4.1 (+61 more)\n  - anthropic: claude-haiku-5-5, claude-haiku-4-5, claude-fable-5, claude-fable-5-1 (+24 more)\n  - google: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+34 more)\n  - groq: openai/gpt-oss-20b, openai/gpt-oss-120b, meta-models/muse-spark-open, minimaxai/minimax-m2.7 (+2 more)\n  - mistral: mistral-small-latest, mistral-large-latest, codestral-mamba-latest, deepseek-v4-1-flash-1017 (+40 more)\n  - xai: grok-4.7, grok-4.6, grok-4.20, grok-4.20-0309 (+37 more)\n  - deepseek: deepseek-v4-pro, deepseek-coder, deepseek-flash, deepseek-r1 (+2 more)\n  - togetherai: zai-org/GLM-5.3-Flash, zai-org/GLM-5.3, MiniMaxAI/MiniMax-M3.1-Flash, Prism-ML/Ternary-Bonsai-27B (+25 more)\n  - cohere: command-r7b-12-2024, command-a-03-2025, c4ai-aya-expanse-32b, c4ai-aya-vision-32b (+7 more)\n  - fireworks: accounts/fireworks/models/glm-5p3-flash, accounts/fireworks/models/glm-5p1, accounts/fireworks/models/chronos-hermes-13b-v2, accounts/fireworks/models/code-llama-13b (+334 more)\n  - perplexity: sonar, sonar-pro, anthropic/claude-fable-5, anthropic/claude-fable-5-1 (+89 more)\n  - deepinfra: deepseek-ai/DeepSeek-V4.1-Flash, deepseek-ai/DeepSeek-V4-Flash, ByteDance/Seed-1.8, ByteDance/Seed-2.0-code (+133 more)\n  - cerebras: gpt-oss-120b, qwen-3.8-27b, gemma-4-31b, llama-3.1-70b (+1 more)\n  - alibaba: qwen3.8-flash, qwen-plus, deepseek-v4-flash-0731, deepseek-v4-pro (+41 more)\n  - openrouter: deepseek/deepseek-v4-flash, anthropic/claude-fable-5.2, deepseek/deepseek-v4-pro, google/gemini-4-hydrogen (+2 more)\n  - nvidia: nvidia/nemotron-3-super-120b-a12b, nvidia/nemotron-3-ultra-550b-a55b, 01-ai/yi-large, aisingapore/sea-lion-7b-instruct (+41 more)\n  - azure-openai: gpt-6-luna, gpt-5.6-luna, chat-latest, computer-use-preview (+77 more)\n  - amazon-bedrock: ai21.j2-mid-v1, ai21.j2-ultra-v1, ai21.jamba-instruct-v1:0, amazon.nova-2-lite-v1:0 (+322 more)\n  - anthropic-vertex: claude-haiku-5-5, claude-sonnet-5-5, claude-3-sonnet, claude-fable-5 (+14 more)\n  - google-vertex: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+34 more)\n  - azure-foundry: claude-haiku-5-5, claude-sonnet-5-5, claude-fable-5, claude-fable-5-1 (+17 more)\nAliases: sonnet -> claude-sonnet-5-6 (Sonnet 5.6): Balanced — best for everyday tasks. Generally recommended for most coding tasks., opus -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., haiku -> claude-haiku-5-5 (Haiku 5.5): Fastest for quick answers. Lower cost but less capable than Sonnet — use for simple, well-scoped tasks., best -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., sonnet[1m] -> claude-sonnet-5-6 (Sonnet 5.6): Balanced — best for everyday tasks. Generally recommended for most coding tasks., opus[1m] -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult., opusplan -> claude-opus-5-6 (Opus 5.6): Most capable — best for complex, multi-step work and hard reasoning. Higher cost; prefer it only when a task is genuinely difficult.\n\nExamples:\n  - Read all settings: action=\"get\"\n  - Read one setting: action=\"get\" key=\"model\"\n  - Set a model: action=\"set\" key=\"model\" value=\"claude-opus-4-6\"\n  - Enable a boolean: action=\"set\" key=\"safeMode\" value=\"true\"\n  - Set a number: action=\"set\" key=\"maxTurns\" value=\"40\"\n  - Set in the global store: action=\"set\" key=\"model\" value=\"opus\" scope=\"global\"\n  - Reset to default: action=\"set\" key=\"model\" value=\"default\"",
+          "description": "Read or update AMI configuration. Use action=\"get\" [key] to read, action=\"set\" key=<name> value=<value> to write, or action=\"validate\" to check the config file against the schema (lists every bad value/unknown key + valid keys). Omit value to read a setting; include value to write it. Set value to \"default\" to reset a key to its built-in default.\n## Storage scope\nscope=\"project\" (default) reads/writes the project store .ami/config.json (this repo only); scope=\"global\" reads/writes the user-global store ~/.ami/config.json (applies to every project). Choose \"global\" for machine-wide preferences, \"project\" for repo-specific settings.\nSupported settings:\n  - model (string): Override the default model (e.g. \"claude-opus-4-8\", \"gpt-4o\").\n  - provider (string) [anthropic | openai | google | openrouter | vertex | bedrock]: LLM provider id (e.g. \"anthropic\", \"openai\", \"google\").\n  - baseUrl (string): Override the provider base URL (OpenAI-compatible endpoints).\n  - permissionMode (string) [ask | auto-allow | deny-all]: Default permission mode for tool usage (security-sensitive).\n  - thinkingLevel (string) [off | low | medium | high | max]: Extended-thinking level.\n  - maxEffortLevel (string) [low | medium | high | xhigh | max]: Cap on the reasoning-effort scale for agents/code review.\n  - fallbackModel (string): Model to fall back to on provider errors.\n  - compactionModel (string): Model used for context compaction.\n  - maxTurns (number): Maximum agentic turns before the session stops.\n  - tokenBudget (number): Session token budget.\n  - maxBudgetUsd (number): Hard USD spend cap; the session stops when exceeded.\n  - skill (string): Default skill/stance to activate.\n  - cacheTtl (string) [5m | 1h]: Anthropic prompt-cache TTL.\n  - safeMode (boolean) [true | false]: Skip untrusted project-local hooks/MCP/memory/skills.\n  - deferTools (boolean) [true | false]: Defer long-tail tools until tool_search loads them.\n  - maxWebSearchesPerSession (number): Session-wide cap on web_search tool calls.\n  - bashOutputMaxChars (number): Cap (chars) on inline bash stdout before it is spilled.\n  - taskOutputMaxChars (number): Cap (chars) on inline background task output before spill.\n  - toolOutputMaxChars (number): Global default cap (chars) on a tool result (web_fetch, PDF, …) before spill; AMI_TOOL_OUTPUT_MAX_CHARS overrides.\n  - statusLine (string): Shell command whose stdout renders as a custom status line.\n  - superinference.enforcing (boolean) [true | false]: Enforce the SuperInference reflection gate.\n  - superinference.useLLMCritic (boolean) [true | false]: Use an LLM critic in the SuperInference gate.\n\n## Model\nSet the \"model\" key to a provider model id, or one of these aliases, or \"default\" to use the built-in default. `/model list` shows every id; a few per provider:\n  - openai: gpt-6-luna, gpt-5.6-luna, codex-auto-review, gpt-4.1 (+61 more)\n  - anthropic: claude-haiku-5-5, claude-haiku-4-5, claude-fable-5, claude-fable-5-1 (+24 more)\n  - google: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+34 more)\n  - groq: openai/gpt-oss-20b, openai/gpt-oss-120b, meta-models/muse-spark-open, minimaxai/minimax-m2.7 (+2 more)\n  - mistral: mistral-small-latest, mistral-large-latest, codestral-mamba-latest, deepseek-v4-1-flash-1017 (+40 more)\n  - xai: grok-4.7, grok-4.6, grok-4.20, grok-4.20-0309 (+37 more)\n  - deepseek: deepseek-v4-pro, deepseek-coder, deepseek-flash, deepseek-r1 (+2 more)\n  - togetherai: zai-org/GLM-5.3-Flash, zai-org/GLM-5.3, MiniMaxAI/MiniMax-M3.1-Flash, Prism-ML/Ternary-Bonsai-27B (+25 more)\n  - cohere: command-r7b-12-2024, command-a-03-2025, c4ai-aya-expanse-32b, c4ai-aya-vision-32b (+7 more)\n  - fireworks: accounts/fireworks/models/glm-5p3-flash, accounts/fireworks/models/glm-5p1, accounts/fireworks/models/chronos-hermes-13b-v2, accounts/fireworks/models/code-llama-13b (+345 more)\n  - perplexity: sonar, sonar-pro, anthropic/claude-fable-5, anthropic/claude-fable-5-1 (+93 more)\n  - deepinfra: deepseek-ai/DeepSeek-V4.1-Flash, deepseek-ai/DeepSeek-V4-Flash, ByteDance/Seed-1.8, ByteDance/Seed-2.0-code (+133 more)\n  - cerebras: gpt-oss-120b, qwen-3.8-27b, gemma-4-31b, llama-3.1-70b (+1 more)\n  - alibaba: qwen3.8-flash, qwen-plus, deepseek-v4-flash-0731, deepseek-v4-pro (+41 more)\n  - openrouter: deepseek/deepseek-v4-flash, anthropic/claude-fable-5.2, deepseek/deepseek-v4-pro, google/gemini-4-hydrogen (+2 more)\n  - nvidia: nvidia/nemotron-3-super-120b-a12b, nvidia/nemotron-3-ultra-550b-a55b, 01-ai/yi-large, aisingapore/sea-lion-7b-instruct (+41 more)\n  - azure-openai: gpt-6-luna, gpt-5.6-luna, chat-latest, computer-use-preview (+77 more)\n  - amazon-bedrock: ai21.j2-mid-v1, ai21.j2-ultra-v1, ai21.jamba-instruct-v1:0, amazon.nova-2-lite-v1:0 (+323 more)\n  - anthropic-vertex: claude-haiku-5-5, claude-sonnet-5-5, claude-3-sonnet, claude-fable-5 (+14 more)\n  - google-vertex: gemini-3.5-flash-lite, gemini-3.8-flash, gemini-2.5-computer-use-preview-10-2025, gemini-2.5-flash-lite-preview-09-2025 (+34 more)\n  - azure-foundry: claude-haiku-5-5, claude-sonnet-5-5, claude-fable-5, claude-fable-5-1 (+17 more)\nAliases: sonnet -> claude-sonnet-5-6 (Claude Sonnet 5.6): Costs $2 input / $10 output per million tokens. Context window 1,000,000 tokens. Supports extended reasoning., opus -> claude-opus-5-6 (Claude Opus 5.6): Costs $4 input / $20 output per million tokens. Context window 1,000,000 tokens. Supports extended reasoning., haiku -> claude-haiku-5-5 (Claude Haiku 5.5): Costs $0.10 input / $0.50 output per million tokens. Context window 1,000,000 tokens. Supports extended reasoning., best -> claude-opus-5-6 (Claude Opus 5.6): Costs $4 input / $20 output per million tokens. Context window 1,000,000 tokens. Supports extended reasoning., sonnet[1m] -> claude-sonnet-5-6 (Claude Sonnet 5.6): Costs $2 input / $10 output per million tokens. Context window 1,000,000 tokens. Supports extended reasoning., opus[1m] -> claude-opus-5-6 (Claude Opus 5.6): Costs $4 input / $20 output per million tokens. Context window 1,000,000 tokens. Supports extended reasoning., opusplan -> claude-opus-5-6 (Claude Opus 5.6): Costs $4 input / $20 output per million tokens. Context window 1,000,000 tokens. Supports extended reasoning.\n\nExamples:\n  - Read all settings: action=\"get\"\n  - Read one setting: action=\"get\" key=\"model\"\n  - Set a model: action=\"set\" key=\"model\" value=\"claude-opus-4-6\"\n  - Enable a boolean: action=\"set\" key=\"safeMode\" value=\"true\"\n  - Set a number: action=\"set\" key=\"maxTurns\" value=\"40\"\n  - Set in the global store: action=\"set\" key=\"model\" value=\"opus\" scope=\"global\"\n  - Reset to default: action=\"set\" key=\"model\" value=\"default\"",
           "isReadOnly": false
         },
         {
@@ -8884,6 +8934,121 @@
       }
     },
     {
+      "name": "imagePreview",
+      "description": "How pictures are drawn in the transcript: the terminal protocols used, the text-cell fallback, which files are previewed, and the settings that change or turn off the drawing.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "enabled": false,
+        "renderer": {
+          "protocol": "cells",
+          "cells": "quadrant",
+          "reason": "no graphics support confirmed"
+        },
+        "protocols": [
+          "kitty",
+          "kitty-direct",
+          "iterm2",
+          "sixel",
+          "cells"
+        ],
+        "cellModes": [
+          "half",
+          "quadrant",
+          "octant",
+          "braille",
+          "ascii"
+        ],
+        "formats": [
+          "png",
+          "jpeg",
+          "gif",
+          "webp",
+          "bmp"
+        ],
+        "surfaces": [
+          "tool-result",
+          "attached-image",
+          "pasted-image",
+          "files-a-command-wrote"
+        ],
+        "envVar": "AMI_IMAGE_PREVIEW",
+        "overrides": {
+          "protocol": "AMI_IMAGE_SHARP",
+          "cells": "AMI_IMAGE_CELLS"
+        },
+        "turnedOffBy": [
+          "AMI_IMAGE_PREVIEW=off",
+          "AMI_NO_IMAGES",
+          "TERM=dumb",
+          "copy-friendly view",
+          "condensed view"
+        ],
+        "withoutColor": {
+          "by": "NO_COLOR",
+          "cells": [
+            "braille",
+            "ascii"
+          ]
+        },
+        "screenReader": "INK_SCREEN_READER=true: captions only",
+        "box": {
+          "default": {
+            "maxCols": 56,
+            "maxRows": 14
+          },
+          "tool": {
+            "maxCols": 112,
+            "maxRows": 32,
+            "upscaleCols": 56
+          },
+          "verbose": {
+            "maxRows": 32
+          }
+        },
+        "producedFiles": {
+          "from": [
+            "shell",
+            "agent",
+            "workflow",
+            "mcp",
+            "background tasks"
+          ],
+          "drawn": [
+            "png",
+            "jpeg",
+            "gif",
+            "webp",
+            "bmp"
+          ],
+          "listed": [
+            "svg",
+            "pdf"
+          ],
+          "maxShown": 4
+        },
+        "graphicsEscape": "kitty/iterm2 escape only off the alternate screen, for an image the preview cannot read",
+        "animation": {
+          "enabled": false,
+          "envVar": "AMI_IMAGE_ANIMATION",
+          "formats": [
+            "gif",
+            "webp"
+          ],
+          "maxMs": 60000,
+          "maxLive": 3,
+          "turnedOffBy": [
+            "AMI_IMAGE_ANIMATION=off",
+            "AMI_NO_ANIMATION",
+            "AMI_REDUCED_MOTION",
+            "accessibility mode",
+            "not a terminal"
+          ]
+        }
+      }
+    },
+    {
       "name": "sessionEnvironment",
       "description": "The environment (virtualenv, exports) carried from one shell command to the next.",
       "kind": "object",
@@ -9227,6 +9392,39 @@
       }
     },
     {
+      "name": "mediaTools",
+      "description": "The external programs used for media AMI cannot open itself (ffmpeg for video, an image converter): whether each was found here and the command that installs it.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "ids": [
+          "ffmpeg",
+          "imagemagick"
+        ],
+        "ffmpeg": {
+          "autoInstall": {
+            "default": true,
+            "configKey": "ffmpegAutoInstall",
+            "env": "AMI_FFMPEG_AUTO_INSTALL",
+            "installDir": "~/.ami/bin",
+            "platforms": [
+              "linux-x64",
+              "linux-arm64",
+              "darwin-x64",
+              "darwin-arm64",
+              "win32-x64"
+            ],
+            "verification": "sha256 of the downloaded package, then the binary must identify as ffmpeg",
+            "trigger": "file_read of a video",
+            "fallbackWhenUnavailable": [
+              "the agent is given this OS's install command (apt/dnf/pacman, brew, winget)"
+            ]
+          }
+        }
+      }
+    },
+    {
       "name": "prerequisites",
       "description": "What AMI installs for itself (ripgrep, a language server per language), the states an install can end in, and where a failure is reported with the command to run instead.",
       "kind": "object",
@@ -9235,6 +9433,7 @@
       "fields": {
         "tracked": [
           "ripgrep",
+          "ffmpeg",
           "lsp:<language>"
         ],
         "states": [
@@ -9249,6 +9448,11 @@
           "failed",
           "declined",
           "unavailable"
+        ],
+        "browserSandboxChecks": [
+          "works",
+          "blocked",
+          "unknown"
         ],
         "reportedOn": [
           "tool result (grep/glob, once per session)",
@@ -9654,9 +9858,9 @@
       "value": null,
       "items": [
         {
-          "key": "haiku45",
-          "model": "claude-haiku-4-5",
-          "description": "Model short key: 'haiku45' resolves to claude-haiku-4-5"
+          "key": "sonnet4",
+          "model": "claude-sonnet-4",
+          "description": "Model short key: 'sonnet4' resolves to claude-sonnet-4"
         },
         {
           "key": "sonnet45",
@@ -9669,6 +9873,31 @@
           "description": "Model short key: 'sonnet46' resolves to claude-sonnet-4-6"
         },
         {
+          "key": "sonnet5",
+          "model": "claude-sonnet-5",
+          "description": "Model short key: 'sonnet5' resolves to claude-sonnet-5"
+        },
+        {
+          "key": "sonnet55",
+          "model": "claude-sonnet-5-5",
+          "description": "Model short key: 'sonnet55' resolves to claude-sonnet-5-5"
+        },
+        {
+          "key": "sonnet56",
+          "model": "claude-sonnet-5-6",
+          "description": "Model short key: 'sonnet56' resolves to claude-sonnet-5-6"
+        },
+        {
+          "key": "opus4",
+          "model": "claude-opus-4",
+          "description": "Model short key: 'opus4' resolves to claude-opus-4"
+        },
+        {
+          "key": "opus41",
+          "model": "claude-opus-4-1",
+          "description": "Model short key: 'opus41' resolves to claude-opus-4-1"
+        },
+        {
           "key": "opus45",
           "model": "claude-opus-4-5",
           "description": "Model short key: 'opus45' resolves to claude-opus-4-5"
@@ -9679,6 +9908,11 @@
           "description": "Model short key: 'opus46' resolves to claude-opus-4-6"
         },
         {
+          "key": "opus47",
+          "model": "claude-opus-4-7",
+          "description": "Model short key: 'opus47' resolves to claude-opus-4-7"
+        },
+        {
           "key": "opus48",
           "model": "claude-opus-4-8",
           "description": "Model short key: 'opus48' resolves to claude-opus-4-8"
@@ -9687,6 +9921,26 @@
           "key": "opus5",
           "model": "claude-opus-5",
           "description": "Model short key: 'opus5' resolves to claude-opus-5"
+        },
+        {
+          "key": "opus55",
+          "model": "claude-opus-5-5",
+          "description": "Model short key: 'opus55' resolves to claude-opus-5-5"
+        },
+        {
+          "key": "opus56",
+          "model": "claude-opus-5-6",
+          "description": "Model short key: 'opus56' resolves to claude-opus-5-6"
+        },
+        {
+          "key": "haiku45",
+          "model": "claude-haiku-4-5",
+          "description": "Model short key: 'haiku45' resolves to claude-haiku-4-5"
+        },
+        {
+          "key": "haiku55",
+          "model": "claude-haiku-5-5",
+          "description": "Model short key: 'haiku55' resolves to claude-haiku-5-5"
         }
       ],
       "fields": null
@@ -9698,10 +9952,10 @@
       "value": null,
       "items": [
         {
-          "key": "haiku45",
-          "firstParty": "claude-haiku-4-5",
-          "wireId": "claude-haiku-4-5",
-          "description": "Model 'haiku45': first-party id claude-haiku-4-5, resolves to wire id claude-haiku-4-5."
+          "key": "sonnet4",
+          "firstParty": "claude-sonnet-4",
+          "wireId": "claude-sonnet-4",
+          "description": "Model 'sonnet4': first-party id claude-sonnet-4, resolves to wire id claude-sonnet-4."
         },
         {
           "key": "sonnet45",
@@ -9716,6 +9970,36 @@
           "description": "Model 'sonnet46': first-party id claude-sonnet-4-6, resolves to wire id claude-sonnet-4-6."
         },
         {
+          "key": "sonnet5",
+          "firstParty": "claude-sonnet-5",
+          "wireId": "claude-sonnet-5",
+          "description": "Model 'sonnet5': first-party id claude-sonnet-5, resolves to wire id claude-sonnet-5."
+        },
+        {
+          "key": "sonnet55",
+          "firstParty": "claude-sonnet-5-5",
+          "wireId": "claude-sonnet-5-5",
+          "description": "Model 'sonnet55': first-party id claude-sonnet-5-5, resolves to wire id claude-sonnet-5-5."
+        },
+        {
+          "key": "sonnet56",
+          "firstParty": "claude-sonnet-5-6",
+          "wireId": "claude-sonnet-5-6",
+          "description": "Model 'sonnet56': first-party id claude-sonnet-5-6, resolves to wire id claude-sonnet-5-6."
+        },
+        {
+          "key": "opus4",
+          "firstParty": "claude-opus-4",
+          "wireId": "claude-opus-4",
+          "description": "Model 'opus4': first-party id claude-opus-4, resolves to wire id claude-opus-4."
+        },
+        {
+          "key": "opus41",
+          "firstParty": "claude-opus-4-1",
+          "wireId": "claude-opus-4-1",
+          "description": "Model 'opus41': first-party id claude-opus-4-1, resolves to wire id claude-opus-4-1."
+        },
+        {
           "key": "opus45",
           "firstParty": "claude-opus-4-5",
           "wireId": "claude-opus-4-5",
@@ -9728,6 +10012,12 @@
           "description": "Model 'opus46': first-party id claude-opus-4-6, resolves to wire id claude-opus-4-6."
         },
         {
+          "key": "opus47",
+          "firstParty": "claude-opus-4-7",
+          "wireId": "claude-opus-4-7",
+          "description": "Model 'opus47': first-party id claude-opus-4-7, resolves to wire id claude-opus-4-7."
+        },
+        {
           "key": "opus48",
           "firstParty": "claude-opus-4-8",
           "wireId": "claude-opus-4-8",
@@ -9738,6 +10028,30 @@
           "firstParty": "claude-opus-5",
           "wireId": "claude-opus-5",
           "description": "Model 'opus5': first-party id claude-opus-5, resolves to wire id claude-opus-5."
+        },
+        {
+          "key": "opus55",
+          "firstParty": "claude-opus-5-5",
+          "wireId": "claude-opus-5-5",
+          "description": "Model 'opus55': first-party id claude-opus-5-5, resolves to wire id claude-opus-5-5."
+        },
+        {
+          "key": "opus56",
+          "firstParty": "claude-opus-5-6",
+          "wireId": "claude-opus-5-6",
+          "description": "Model 'opus56': first-party id claude-opus-5-6, resolves to wire id claude-opus-5-6."
+        },
+        {
+          "key": "haiku45",
+          "firstParty": "claude-haiku-4-5",
+          "wireId": "claude-haiku-4-5",
+          "description": "Model 'haiku45': first-party id claude-haiku-4-5, resolves to wire id claude-haiku-4-5."
+        },
+        {
+          "key": "haiku55",
+          "firstParty": "claude-haiku-5-5",
+          "wireId": "claude-haiku-5-5",
+          "description": "Model 'haiku55': first-party id claude-haiku-5-5, resolves to wire id claude-haiku-5-5."
         }
       ],
       "fields": null
@@ -9814,7 +10128,7 @@
         {
           "env": "ANTHROPIC_BEDROCK_BASE_URL",
           "affects": "endpoint",
-          "description": "Override the Bedrock gateway endpoint (custom / proxy gateway); otherwise the bedrock-runtime endpoint of the region is used."
+          "description": "Override the Bedrock gateway endpoint; one ending in /anthropic is spoken to with the Messages API. Otherwise Claude uses the region's bedrock-mantle Messages endpoint and other models bedrock-runtime."
         },
         {
           "env": "AWS_REGION",
@@ -9861,6 +10175,26 @@
           "mcpAutoAllowPatterns": []
         },
         {
+          "name": "blender",
+          "description": "Build and render 3D scenes in Blender through Blender Lab's MCP server: model objects from reference images, set materials, lights and cameras, render stills and turntables, and inspect .blend files. Use when the user asks for a 3D model, a render, a Blender scene, or wants something in pictures turned into 3D.",
+          "tier": "core",
+          "modelInvocable": false,
+          "defaultThinkingLevel": "high",
+          "autoAllowPatterns": [],
+          "mcpServers": [
+            {
+              "name": "blender",
+              "image": "ami-blender-mcp",
+              "runtime": null,
+              "builtFromSkill": true,
+              "workspace": "/work"
+            }
+          ],
+          "mcpAutoAllowPatterns": [
+            "mcp__blender__*"
+          ]
+        },
+        {
           "name": "browser-automation",
           "description": "Automate a real web browser to interact with web pages — clicking elements, filling forms, capturing screenshots, reading console logs, and navigating sites — driven by a containerizable Playwright MCP server (browser_navigate, browser_click, browser_type, browser_snapshot, browser_take_screenshot, browser_console_messages, browser_tab_list, …). Requires site-level permissions before executing. Use when the user wants to interact with web pages, automate a browser task, scrape or read rendered content, capture a screenshot of a page, inspect console/network output, or reproduce a bug in a live site.",
           "tier": "core",
@@ -9871,7 +10205,9 @@
             {
               "name": "browser",
               "image": null,
-              "runtime": null
+              "runtime": null,
+              "builtFromSkill": false,
+              "workspace": null
             }
           ],
           "mcpAutoAllowPatterns": [
@@ -9985,6 +10321,26 @@
           "mcpAutoAllowPatterns": []
         },
         {
+          "name": "mcp-for-blender",
+          "description": "Drive Blender through the community MCP for Blender server (ahujasid), which adds viewport captures to check work from several angles. Use when the user asks for MCP for Blender by name; for other Blender work use the blender skill.",
+          "tier": "core",
+          "modelInvocable": false,
+          "defaultThinkingLevel": "high",
+          "autoAllowPatterns": [],
+          "mcpServers": [
+            {
+              "name": "blender_community",
+              "image": "ami-mcp-for-blender",
+              "runtime": null,
+              "builtFromSkill": true,
+              "workspace": "/work"
+            }
+          ],
+          "mcpAutoAllowPatterns": [
+            "mcp__blender_community__*"
+          ]
+        },
+        {
           "name": "migration-workflow",
           "description": "Drive a large-scale, repetitive code migration (API rename, dependency bump, pattern replacement, framework upgrade) as a three-stage workflow: discover every affected site, transform each one in worktree isolation, then verify the whole change compiles and passes tests. Mirrors AMI's `workflow` tool discover -> transform -> verify pattern. Use when the user wants to apply the same mechanical change across many files, call sites, or packages at once.",
           "tier": "core",
@@ -10044,7 +10400,9 @@
             {
               "name": "kali",
               "image": "docker.io/cyberillo/kali-mcp-server:latest",
-              "runtime": "auto"
+              "runtime": "auto",
+              "builtFromSkill": false,
+              "workspace": null
             }
           ],
           "mcpAutoAllowPatterns": [
@@ -10315,8 +10673,8 @@
       "fields": {
         "description": "The core skills shipped with this build (the bundled library, loaded at the lowest priority before installed, user and project skills). `skillCount` and `contentHash` fingerprint it so a release can be checked against the repo skills/ directory.",
         "found": true,
-        "skillCount": 33,
-        "contentHash": "fe62ff4fd68e9a6b1ca90efb2357dd9c435962150297000cc9a45194a7a262e4"
+        "skillCount": 35,
+        "contentHash": "1405825ef8e44d0bb1c9002a57913e1340f7e8d438ff28ea13e6f2288a573d77"
       }
     },
     {
@@ -13835,6 +14193,10 @@
             "type": "object",
             "description": "Turn named features on (true) or off (false). SUPERINFERENCE_FEATURE_<NAME> environment variables win."
           },
+          "ffmpegAutoInstall": {
+            "type": "boolean",
+            "description": "Install ffmpeg (a pinned, SHA-256-checked static build) into ~/.ami/bin the first time a video is opened and the machine has none, on Linux, macOS and Windows. Default true; false makes the agent ask you to install it."
+          },
           "fileCheckpointingEnabled": {
             "type": "boolean",
             "description": "Snapshot files before changing them, so changes can be undone."
@@ -14492,6 +14854,7 @@
         "bothModes": true,
         "marketplaceOptIn": "forceRemoveDeletedPlugins",
         "persistedStore": "flagged-plugins.json",
+        "marketplaceRevocation": "killList (disables the revoked plugins installed from that marketplace and refuses to install them)",
         "command": "/plugin reconcile"
       }
     },
@@ -14665,6 +15028,9 @@
         },
         {
           "value": "mcp"
+        },
+        {
+          "value": "video"
         }
       ],
       "fields": null
@@ -14712,6 +15078,14 @@
           "value": "cancelled"
         }
       ],
+      "fields": null
+    },
+    {
+      "name": "dynamicImport",
+      "description": "Whether this build can load modules with import(): ok, or the reason it cannot.",
+      "kind": "scalar",
+      "value": "ok",
+      "items": null,
       "fields": null
     },
     {
@@ -15145,6 +15519,40 @@
         }
       ],
       "fields": null
+    },
+    {
+      "name": "agentsTab",
+      "description": "What the Agents tab lists (teams, workflow runs, batches, agents, shell jobs, monitors), what each row shows, and how a line is opened and left.",
+      "kind": "object",
+      "value": null,
+      "items": null,
+      "fields": {
+        "lists": [
+          "team with its description",
+          "workflow run",
+          "batch of two or more",
+          "agent",
+          "shell job",
+          "monitor"
+        ],
+        "rowShows": [
+          "name",
+          "description",
+          "task id",
+          "tool count",
+          "tokens",
+          "elapsed"
+        ],
+        "opens": [
+          "Enter",
+          "click"
+        ],
+        "goesBack": [
+          "←",
+          "click on ←",
+          "Esc (in a running agent's view Esc interrupts it)"
+        ]
+      }
     },
     {
       "name": "usageViews",
@@ -15669,7 +16077,9 @@
           "textPageChars": 16000,
           "listPageSize": 20,
           "downloadMaxBytes": 2900000,
-          "neverSilent": true
+          "neverSilent": true,
+          "json": "never cut: past a limit the whole document is saved to a file and the model is given its path and outline",
+          "pictures": "never cut: sent whole, as pictures"
         },
         "streamBackpressure": {
           "pauseBytes": 4194304,
@@ -16027,6 +16437,11 @@
           "description": "Install ripgrep when the machine has none. Default ON: the first search downloads the pinned official release (SHA-256 verified) into ~/.ami/bin, never onto PATH. Set 0/false (or `ripgrepAutoInstall: false` in config) to keep the slower grep and in-process fallbacks. `/doctor` shows the ripgrep state."
         },
         {
+          "flag": "AMI_FFMPEG_AUTO_INSTALL",
+          "affects": "file_read,video,ffmpeg,managed-install",
+          "description": "Install ffmpeg when the machine has none (Linux, macOS, Windows). Default ON: the first file_read of a video downloads a pinned static build (SHA-256 verified) into ~/.ami/bin, never onto PATH, so the agent can extract frames. Set 0/false (or `ffmpegAutoInstall: false` in config) to have the agent ask you to install it instead."
+        },
+        {
           "flag": "AMI_STREAM_IDLE_TIMEOUT_MS",
           "affects": "provider,retry,stream-idle",
           "description": "Milliseconds a model response may go without sending anything (before or after its first token) before AMI aborts it and retries the request, reported as a `stream idle` retry. Default 180000 (3 minutes); 0 turns the watchdog off, leaving only the total request timeout (SUPERINFERENCE_API_TIMEOUT_MS)."
@@ -16220,6 +16635,11 @@
           "flag": "AMI_BASH_OUTPUT_FILE_MODE",
           "affects": "bash",
           "description": "Set truthy (1/true/yes/on) to write the output of background bash commands straight to their output file instead of passing it through AMI, which saves CPU on very large or fast output. Progress and the output size limit are then checked from the file. stdout and stderr are merged, so task_output shows no separate stderr section. Also applies to long commands moved to the background. Unset (default): output passes through AMI, with stderr kept apart."
+        },
+        {
+          "flag": "AMI_IMAGE_PREVIEW",
+          "affects": "tui,images",
+          "description": "Set off (0/false/no/off) to stop drawing images in the transcript. By default an image a tool returns (a read PNG, a notebook's or an MCP tool's pictures) and an image attached to a message are drawn under their row as colored half-block cells, which works on any color terminal and in recordings. AMI_NO_IMAGES, NO_COLOR and TERM=dumb also turn previews off."
         },
         {
           "flag": "AMI_BASH_HEADLESS_RENDER",
@@ -17896,9 +18316,9 @@
       "items": [
         {
           "id": "home-dir-launch",
-          "condition": "cwd === os.homedir()",
+          "condition": "the working directory is your home directory",
           "message": "You have launched AMI in your home directory. For the best experience, run it in a project directory instead.",
-          "description": "cwd === os.homedir() → You have launched AMI in your home directory. For the best experience, run it in a project directory instead."
+          "description": "the working directory is your home directory → You have launched AMI in your home directory. For the best experience, run it in a project directory instead."
         },
         {
           "id": "sandbox-notice",
